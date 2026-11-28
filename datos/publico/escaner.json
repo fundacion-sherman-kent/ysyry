@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-11-28T15:25:34Z",
+ "obtenido": "2026-11-28T23:38:24Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 37,
+   "items": 32,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 82,
+   "items": 93,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -97,7 +97,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 415: Unsupported Media Type",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 2
   },
   {
    "dominio": "ip.gov.py",
@@ -167,7 +167,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 375,
+   "items": 380,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -178,7 +178,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 500: Internal Server Error",
-   "fallos_seguidos": 87
+   "fallos_seguidos": 88
   },
   {
    "dominio": "senad.gov.py",
@@ -203,7 +203,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 13
+   "fallos_seguidos": 14
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -218,7 +218,7 @@
    "url": "https://www.pontaporainforma.com.br/feed",
    "ok": true,
    "items": 10,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -250,14 +250,14 @@
    "url": "https://www.diarioepoca.com/rss",
    "ok": true,
    "items": 20,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 17,
+   "items": 16,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -288,6 +288,40 @@
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "PM apreende mais de 30 quilos de drogas em veículo de aplicativo em Ponta Porã",
+   "url": "https://www.pontaporainforma.com.br/pm-apreende-mais-de-30-quilos-de-drogas-em-veiculo-de-aplicativo-em-ponta-pora/",
+   "dominio": "pontaporainforma.com.br",
+   "clase": "prensa",
+   "fecha": "2026-11-28",
+   "tipos": [
+    [
+     "decomiso",
+     "Decomiso o incautación"
+    ]
+   ],
+   "lugares": [
+    "Ponta Porã"
+   ],
+   "ubicacion": [
+    -22.54,
+    -55.73
+   ],
+   "zona": "z4",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": false,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "pontaporainforma.com.br",
+     "clase": "prensa",
+     "url": "https://www.pontaporainforma.com.br/pm-apreende-mais-de-30-quilos-de-drogas-em-veiculo-de-aplicativo-em-ponta-pora/"
+    }
+   ],
+   "id": "a456f01522",
+   "verificado": true
+  },
   {
    "titulo": "El río Uruguay superó los 10 metros en Santo Tomé y cerraron el paseo costero",
    "url": "https://www.diarioepoca.com/1396336-el-rio-uruguay-supero-los-10-metros-en-santo-tome-y-cerraron-el-paseo-costero?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
@@ -1638,6 +1672,15 @@
  ],
  "sin_tipo": [
   {
+   "titulo": "Presunto narco brasileño se fugó del Departamento Judicial de la Policía y cinco agentes fueron imputados",
+   "url": "http://www.lanacion.com.py/pais/2026/11/28/presunto-narco-brasileno-se-fugo-del-departamento-judicial-de-la-policia-y-cinco-agentes-fueron-imputados/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-11-28",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
    "titulo": "Aseguran “posturas patrióticas” en negociación por Itaipú",
    "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/11/28/aseguran-posturas-patrioticas-en-negociacion-por-itaipu/",
    "dominio": "lanacion.com.py",
@@ -1647,12 +1690,12 @@
    ]
   },
   {
-   "titulo": "La paradoja del Mercosur: por qué un “hub” privado de Taiwán en Paraguay es la llave para destrabar el comercio con el Río de la Plata",
-   "url": "https://www.infobae.com/opinion/2026/11/28/la-paradoja-del-mercosur-por-que-un-hub-privado-de-taiwan-en-paraguay-es-la-llave-para-destrabar-el-comercio-con-el-rio-de-la-plata/",
-   "dominio": "infobae.com",
+   "titulo": "Argentina y Paraguay reactivan dos proyectos de represas sobre el Paraná con una inversión de US$ 10.000 millones",
+   "url": "https://www.perfil.com/nea/argentina-y-paraguay-reactivan-dos-proyectos-de-represas-sobre-el-parana-con-una-inversion-de-us-10.000-millones-ajCfy3S0lXZP",
+   "dominio": "perfil.com",
    "fecha": "2026-11-28",
    "lugares": [
-    "Asunción"
+    "Corrientes"
    ]
   },
   {
@@ -1662,6 +1705,42 @@
    "fecha": "2026-11-28",
    "lugares": [
     "Porto Murtinho"
+   ]
+  },
+  {
+   "titulo": "Sorprendieron a cuatro hombres cazando en un campo y secuestraron tres armas",
+   "url": "https://www.diarioepoca.com/1396363-sorprendieron-a-cuatro-hombres-cazando-en-un-campo-y-secuestraron-tres-armas?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-11-28",
+   "lugares": [
+    "Paso de los Libres"
+   ]
+  },
+  {
+   "titulo": "Un vecino persiguió y retuvo a un presunto ladrón que robó una bicicleta",
+   "url": "https://www.diarioepoca.com/1396359-un-vecino-persiguio-y-retuvo-a-un-presunto-ladron-que-robo-una-bicicleta?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-11-28",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "Dos allanamientos terminaron con el secuestro de bicicletas, motos y cocaína",
+   "url": "https://www.diarioepoca.com/1396357-dos-allanamientos-terminaron-con-el-secuestro-de-bicicletas-motos-y-cocaina?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-11-28",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "La paradoja del Mercosur: por qué un “hub” privado de Taiwán en Paraguay es la llave para destrabar el comercio con el Río de la Plata",
+   "url": "https://www.infobae.com/opinion/2026/11/28/la-paradoja-del-mercosur-por-que-un-hub-privado-de-taiwan-en-paraguay-es-la-llave-para-destrabar-el-comercio-con-el-rio-de-la-plata/",
+   "dominio": "infobae.com",
+   "fecha": "2026-11-28",
+   "lugares": [
+    "Asunción"
    ]
   },
   {
@@ -1696,22 +1775,6 @@
    "fecha": "2026-11-28",
    "lugares": [
     "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Cuerpo hallado en el río Paraguay es del joven desaparecido en Ñemby",
-   "url": "http://www.lanacion.com.py/pais/2026/11/27/cuerpo-hallado-en-el-rio-paraguay-es-del-joven-desaparecido-en-nemby/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-27",
-   "lugares": []
-  },
-  {
-   "titulo": "Itaipú niega pedido de adelanto de royalties y aclara que solvencia no está comprometida",
-   "url": "http://www.lanacion.com.py/negocios/2026/11/27/itaipu-niega-pedido-de-adelanto-de-royalties-y-aclara-que-solvencia-no-esta-comprometida/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Itaipú"
    ]
   },
   {
@@ -1756,6 +1819,22 @@
    "fecha": "2026-11-27",
    "lugares": [
     "Ayolas"
+   ]
+  },
+  {
+   "titulo": "Cuerpo hallado en el río Paraguay es del joven desaparecido en Ñemby",
+   "url": "http://www.lanacion.com.py/pais/2026/11/27/cuerpo-hallado-en-el-rio-paraguay-es-del-joven-desaparecido-en-nemby/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-11-27",
+   "lugares": []
+  },
+  {
+   "titulo": "Itaipú niega pedido de adelanto de royalties y aclara que solvencia no está comprometida",
+   "url": "http://www.lanacion.com.py/negocios/2026/11/27/itaipu-niega-pedido-de-adelanto-de-royalties-y-aclara-que-solvencia-no-esta-comprometida/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-11-27",
+   "lugares": [
+    "Itaipú"
    ]
   },
   {
@@ -1953,21 +2032,21 @@
    ]
   },
   {
-   "titulo": "Vídeo: desmantelan foco de distribución de drogas en la ciudad de Alberdi",
-   "url": "https://www.abc.com.py/policiales/2026/11/26/desmantelan-un-foco-de-distribucion-de-drogas-en-la-ciudad-de-alberdi/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-26",
-   "lugares": [
-    "Alberdi"
-   ]
-  },
-  {
    "titulo": "VÍDEO: Passarela das Cataratas é interditada após vazão aumentar seis vezes no Paraná",
    "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/26/video-passarela-das-cataratas-e-interditada-parana.ghtml",
    "dominio": "g1.globo.com",
    "fecha": "2026-11-26",
    "lugares": [
     "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Vídeo: desmantelan foco de distribución de drogas en la ciudad de Alberdi",
+   "url": "https://www.abc.com.py/policiales/2026/11/26/desmantelan-un-foco-de-distribucion-de-drogas-en-la-ciudad-de-alberdi/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-11-26",
+   "lugares": [
+    "Alberdi"
    ]
   },
   {
@@ -2668,52 +2747,6 @@
    "fecha": "2026-11-23",
    "lugares": [
     "Asunción"
-   ]
-  },
-  {
-   "titulo": "Asumen nuevos miembros del Consejo de Administración de Itaipú",
-   "url": "http://www.lanacion.com.py/negocios/2026/11/23/asumen-nuevos-miembros-del-consejo-de-administracion-de-itaipu/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-23",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Canciller de Brasil llega a Asunción para tratar la tarifa de Itaipú con Paraguay",
-   "url": "https://www.abc.com.py/economia/2026/11/23/canciller-de-brasil-llega-a-asuncion-para-tratar-la-tarifa-de-itaipu-con-paraguay/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-23",
-   "lugares": [
-    "Asunción",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Itaipú: Nicanor Duarte Frutos y tres ministros asumen en el Consejo, y Cancillería queda sin representante",
-   "url": "https://www.abc.com.py/economia/2026/11/23/itaipu-nicanor-duarte-frutos-y-tres-ministros-asumen-en-el-consejo-y-cancilleria-queda-sin-representante/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-23",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "El río Paraguay sigue en ascenso y supera los dos metros en Asunción",
-   "url": "https://www.abc.com.py/nacionales/2026/11/23/el-rio-paraguay-sigue-en-ascenso-y-supera-los-dos-metros-en-asuncion/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-23",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Fiscalía imputará a joven que agredió a persona con discapacidad en feria de Encarnación",
-   "url": "http://www.lanacion.com.py/pais/2026/11/23/fiscalia-imputara-a-joven-que-agredio-a-persona-con-discapacidad-en-feria-de-encarnacion/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-23",
-   "lugares": [
-    "Encarnación"
    ]
   }
  ]
