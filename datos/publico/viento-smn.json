@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-11-28T15:23:30Z",
+ "obtenido": "2026-11-28T23:34:08Z",
  "fuente": {
   "nombre": "Servicio Meteorológico Nacional (Argentina), estado del tiempo presente",
   "url": "https://www.smn.gob.ar/",
@@ -9,40 +9,40 @@
   {
    "nombre": "La Plata",
    "fecha": "28-noviembre-2026",
-   "hora": "12:00",
-   "direccion": "Noroeste",
-   "kmh": 11,
-   "estado": "Algo nublado"
+   "hora": "20:00",
+   "direccion": "Noreste",
+   "kmh": 5,
+   "estado": "Despejado"
   },
   {
    "nombre": "Punta Indio B.A.",
    "fecha": "28-noviembre-2026",
-   "hora": "12:00",
-   "direccion": "Noroeste",
-   "kmh": 18,
+   "hora": "19:00",
+   "direccion": "Noreste",
+   "kmh": 13,
    "estado": "Despejado"
   },
   {
    "nombre": "San Fernando",
    "fecha": "28-noviembre-2026",
-   "hora": "12:00",
-   "direccion": "Norte",
-   "kmh": 16,
+   "hora": "20:00",
+   "direccion": "Noreste",
+   "kmh": 13,
    "estado": "Despejado"
   },
   {
    "nombre": "Aeroparque Buenos Aires",
    "fecha": "28-noviembre-2026",
-   "hora": "11:00",
-   "direccion": "Norte",
-   "kmh": 14,
+   "hora": "20:00",
+   "direccion": "Noreste",
+   "kmh": 11,
    "estado": "Despejado"
   },
   {
    "nombre": "Buenos Aires",
    "fecha": "28-noviembre-2026",
-   "hora": "12:00",
-   "direccion": "Noroeste",
+   "hora": "19:00",
+   "direccion": "Norte",
    "kmh": 11,
    "estado": "Despejado"
   }
