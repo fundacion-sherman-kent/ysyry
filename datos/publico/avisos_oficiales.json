@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-11-28T17:39:23Z",
+ "obtenido": "2026-11-28T23:46:32Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
@@ -19,7 +19,7 @@
   {
    "nombre": "GDACS",
    "ok": true,
-   "avisos_en_el_corredor": 2
+   "avisos_en_el_corredor": 1
   }
  ],
  "avisos": [
@@ -89,22 +89,6 @@
    "id": "gdacs-&amp;eventid=1104303",
    "lat": -17.4012458,
    "lon": -66.1675681
-  },
-  {
-   "fuente": "GDACS (ONU y Comisión Europea)",
-   "pais": "",
-   "fenomeno": "Green forest fire notification in Bolivia",
-   "severidad": "",
-   "color": "",
-   "inicio": "",
-   "fin": "",
-   "lugares": [
-    "-16.19, -64.75"
-   ],
-   "riesgos": "",
-   "id": "gdacs-&amp;eventid=1034027",
-   "lat": -16.187221307477706,
-   "lon": -64.75325565210554
   }
  ],
  "no_consultadas": [
