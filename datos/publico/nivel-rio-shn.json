@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-11-28T20:37:44Z",
+ "obtenido": "2026-11-29T02:42:13Z",
  "fuente": {
   "nombre": "Servicio de Hidrografía Naval (Argentina), Datos Horarios de Marea",
   "url": "https://www.hidro.gob.ar/oceanografia/alturashorarias.asp",
@@ -10,31 +10,31 @@
    "nombre": "Martín García",
    "lat": -34.183,
    "lon": -58.25,
-   "hora_local": "2026-11-28 16:45",
-   "nivel_m": 1.02,
-   "media_dia_m": 1.2,
-   "dia_media": "2026-11-27",
-   "var_cm": -64
+   "hora_local": "2026-11-28 22:45",
+   "nivel_m": 1.89,
+   "media_dia_m": 1.244,
+   "dia_media": "2026-11-28",
+   "var_cm": 4
   },
   {
    "nombre": "San Fernando",
    "lat": -34.443,
    "lon": -58.53,
-   "hora_local": "2026-11-28 16:45",
-   "nivel_m": 0.67,
-   "media_dia_m": 0.978,
-   "dia_media": "2026-11-27",
-   "var_cm": -89
+   "hora_local": "2026-11-28 22:45",
+   "nivel_m": 1.96,
+   "media_dia_m": 1.095,
+   "dia_media": "2026-11-28",
+   "var_cm": 12
   },
   {
    "nombre": "Buenos Aires",
    "lat": -34.571,
    "lon": -58.366,
-   "hora_local": "2026-11-28 16:45",
-   "nivel_m": 0.56,
-   "media_dia_m": 0.925,
-   "dia_media": "2026-11-27",
-   "var_cm": -90
+   "hora_local": "2026-11-28 22:45",
+   "nivel_m": 1.91,
+   "media_dia_m": 1.098,
+   "dia_media": "2026-11-28",
+   "var_cm": 17
   }
  ]
 }
