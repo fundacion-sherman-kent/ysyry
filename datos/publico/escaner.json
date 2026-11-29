@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-11-28T23:38:24Z",
+ "obtenido": "2026-11-29T07:11:50Z",
  "dias": 14,
  "fuentes": [
   {
@@ -47,7 +47,7 @@
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
    "ok": true,
    "items": 100,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 93,
+   "items": 91,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -93,11 +93,10 @@
   {
    "dominio": "hoy.com.py",
    "url": "https://www.hoy.com.py/feed",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 10,
    "candidatos": 0,
-   "error": "HTTP Error 415: Unsupported Media Type",
-   "fallos_seguidos": 2
+   "fallos_seguidos": 0
   },
   {
    "dominio": "ip.gov.py",
@@ -167,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 380,
+   "items": 382,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -178,7 +177,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 500: Internal Server Error",
-   "fallos_seguidos": 88
+   "fallos_seguidos": 89
   },
   {
    "dominio": "senad.gov.py",
@@ -203,7 +202,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 14
+   "fallos_seguidos": 15
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -218,7 +217,7 @@
    "url": "https://www.pontaporainforma.com.br/feed",
    "ok": true,
    "items": 10,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -288,6 +287,40 @@
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "Sumarán un nuevo centro de evacuación en Santa Fe luego de que alertaran por una nueva crecida en el río Paraná",
+   "url": "https://www.infobae.com/sociedad/2026/11/29/sumaran-un-nuevo-centro-de-evacuacion-en-santa-fe-luego-de-que-alertaran-por-una-nueva-crecida-en-el-rio-parana/",
+   "dominio": "infobae.com",
+   "clase": "prensa",
+   "fecha": "2026-11-29",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Santa Fe"
+   ],
+   "ubicacion": [
+    -31.63,
+    -60.7
+   ],
+   "zona": "z3",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "infobae.com",
+     "clase": "prensa",
+     "url": "https://www.infobae.com/sociedad/2026/11/29/sumaran-un-nuevo-centro-de-evacuacion-en-santa-fe-luego-de-que-alertaran-por-una-nueva-crecida-en-el-rio-parana/"
+    }
+   ],
+   "id": "0d7383953c",
+   "verificado": true
+  },
   {
    "titulo": "PM apreende mais de 30 quilos de drogas em veículo de aplicativo em Ponta Porã",
    "url": "https://www.pontaporainforma.com.br/pm-apreende-mais-de-30-quilos-de-drogas-em-veiculo-de-aplicativo-em-ponta-pora/",
@@ -1672,6 +1705,58 @@
  ],
  "sin_tipo": [
   {
+   "titulo": "¿Defenderá Alliana a la patria en Itaipú?",
+   "url": "https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/11/29/defendera-alliana-a-la-patria-en-itaipu/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Itaipú, Ueno Bank y la visita de Itamaraty",
+   "url": "https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/11/29/itaipu-ueno-bank-y-la-visita-de-itamaraty/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Polícia Militar de Ponta Porã cumpre mandado de prisão no bairro Jardim Ivone",
+   "url": "https://www.pontaporainforma.com.br/policia-militar-de-ponta-pora-cumpre-mandado-de-prisao-no-bairro-jardim-ivone/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "PM e Corpo de Bombeiros garante resgate de criança que caiu em buraco durante obra em Aral Moreira",
+   "url": "https://www.pontaporainforma.com.br/pm-e-corpo-de-bombeiros-garante-resgate-de-crianca-que-caiu-em-buraco-durante-obra-em-aral-moreira/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Aral Moreira"
+   ]
+  },
+  {
+   "titulo": "Cataratas do Iguaçu se moveram 21 quilômetros desde o início da formação das quedas, há 1,5 milhão de anos; entenda",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/29/cataratas-do-iguacu-se-moveram-21-quilometros-desde-o-inicio-da-formacao-das-quedas-ha-15-milhao-de-anos-entenda.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-11-29",
+   "lugares": []
+  },
+  {
+   "titulo": "Ladrón capturado tras robo a local comercial",
+   "url": "https://www.diarioepoca.com/1396398-ladron-capturado-tras-robo-a-local-comercial?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Paso de los Libres"
+   ]
+  },
+  {
    "titulo": "Presunto narco brasileño se fugó del Departamento Judicial de la Policía y cinco agentes fueron imputados",
    "url": "http://www.lanacion.com.py/pais/2026/11/28/presunto-narco-brasileno-se-fugo-del-departamento-judicial-de-la-policia-y-cinco-agentes-fueron-imputados/",
    "dominio": "lanacion.com.py",
@@ -1690,21 +1775,21 @@
    ]
   },
   {
-   "titulo": "Argentina y Paraguay reactivan dos proyectos de represas sobre el Paraná con una inversión de US$ 10.000 millones",
-   "url": "https://www.perfil.com/nea/argentina-y-paraguay-reactivan-dos-proyectos-de-represas-sobre-el-parana-con-una-inversion-de-us-10.000-millones-ajCfy3S0lXZP",
-   "dominio": "perfil.com",
-   "fecha": "2026-11-28",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
    "titulo": "Alta do Rio Paraguai força Porto Murtinho a fechar comportas",
    "url": "https://correiodoestado.com.br/cidades/2026/11/28/alta-do-rio-paraguai-forca-porto-murtinho-a-fechar-comportas.html",
    "dominio": "correiodoestado.com.br",
    "fecha": "2026-11-28",
    "lugares": [
     "Porto Murtinho"
+   ]
+  },
+  {
+   "titulo": "Argentina y Paraguay reactivan dos proyectos de represas sobre el Paraná con una inversión de US$ 10.000 millones",
+   "url": "https://www.perfil.com/nea/argentina-y-paraguay-reactivan-dos-proyectos-de-represas-sobre-el-parana-con-una-inversion-de-us-10.000-millones-ajCfy3S0lXZP",
+   "dominio": "perfil.com",
+   "fecha": "2026-11-28",
+   "lugares": [
+    "Corrientes"
    ]
   },
   {
@@ -2693,60 +2778,6 @@
    "fecha": "2026-11-24",
    "lugares": [
     "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Policial civil é preso com celulares importados sem nota fiscal em Ponta Porã",
-   "url": "https://www.pontaporainforma.com.br/policial-civil-e-preso-com-celulares-importados-sem-nota-fiscal-em-ponta-pora/",
-   "dominio": "pontaporainforma.com.br",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Un oficial de Policía resultó gravemente herido al ser atacado por delincuentes mientras realizaba tareas de prevención en Posadas",
-   "url": "https://misionesonline.net/2026/11/23/atacado-por-delincuentes-cv/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Playas, tereré y tardes en familia: vecinos y turistas disfrutaron del calor durante el fin de semana largo en Posadas",
-   "url": "https://misionesonline.net/2026/11/23/fin-de-semana-largo-fg/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Dos policías terminaron hospitalizados tras ser atacados a piedrazos en Posadas",
-   "url": "https://www.primeraedicion.com.ar/nota/101162916/dos-policias-terminaron-hospitalizados-tras-ser-atacados-a-piedrazos-en-posadas/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Suspeito de matar homem com barra de ferro dentro de academia no Paraná se apresenta à polícia e é liberado",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/23/suspeito-de-matar-homem-academia-liberado.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-11-23",
-   "lugares": [
-    "Foz do Iguaçu"
-   ]
-  },
-  {
-   "titulo": "Sorpresa en Asunción: un jurumí ingresó a una vivienda y presume que llegó nadando desde Chaco’i",
-   "url": "http://www.lanacion.com.py/pais/2026/11/23/sorpresa-en-asuncion-un-jurumi-ingreso-a-una-vivienda-y-presume-que-llego-nadando-desde-chacoi/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-23",
-   "lugares": [
-    "Asunción"
    ]
   }
  ]
