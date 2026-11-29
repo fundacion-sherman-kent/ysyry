@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-11-29T07:11:50Z",
+ "obtenido": "2026-11-29T17:43:17Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 32,
+   "items": 30,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -47,7 +47,7 @@
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 91,
+   "items": 96,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -93,10 +93,11 @@
   {
    "dominio": "hoy.com.py",
    "url": "https://www.hoy.com.py/feed",
-   "ok": true,
-   "items": 10,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "HTTP Error 415: Unsupported Media Type",
+   "fallos_seguidos": 1
   },
   {
    "dominio": "ip.gov.py",
@@ -177,7 +178,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 500: Internal Server Error",
-   "fallos_seguidos": 89
+   "fallos_seguidos": 90
   },
   {
    "dominio": "senad.gov.py",
@@ -202,7 +203,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 15
+   "fallos_seguidos": 16
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -249,14 +250,14 @@
    "url": "https://www.diarioepoca.com/rss",
    "ok": true,
    "items": 20,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 16,
+   "items": 13,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -320,6 +321,35 @@
    ],
    "id": "0d7383953c",
    "verificado": true
+  },
+  {
+   "titulo": "El río Paraná vuelve a crecer en Itatí y superó los 6,30 metros",
+   "url": "https://www.diarioepoca.com/1396419-el-rio-parana-vuelve-a-crecer-en-itati-y-supero-los-630-metros?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "clase": "prensa",
+   "fecha": "2026-11-29",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "diarioepoca.com",
+     "clase": "prensa",
+     "url": "https://www.diarioepoca.com/1396419-el-rio-parana-vuelve-a-crecer-en-itati-y-supero-los-630-metros?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed"
+    }
+   ],
+   "id": "c64afe3603",
+   "verificado": false
   },
   {
    "titulo": "PM apreende mais de 30 quilos de drogas em veículo de aplicativo em Ponta Porã",
@@ -1705,6 +1735,84 @@
  ],
  "sin_tipo": [
   {
+   "titulo": "Ueno entró a Itaipú en 12 días: cuestionan por qué no se esperó la reunión ordinaria",
+   "url": "https://www.abc.com.py/economia/2026/11/29/ueno-entro-a-itaipu-en-12-dias-cuestionan-por-que-no-se-espero-la-reunion-ordinaria/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Itaipú niega haber pedido adelanto de royalties antes de la caída de Ueno",
+   "url": "https://www.abc.com.py/economia/2026/11/29/itaipu-niega-haber-pedido-adelanto-de-royalties-antes-de-la-caida-de-ueno/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Desbordan los ríos Jejuí, Aguaraymí y Aguaray Guazú; el río Paraguay sigue en repunte en San Pedro",
+   "url": "https://www.abc.com.py/clima/2026/11/29/desbordan-los-rios-jejui-aguaraymi-y-aguaray-guazu-el-rio-paraguay-sigue-en-repunte-en-san-pedro/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-11-29",
+   "lugares": []
+  },
+  {
+   "titulo": "Paciente recupera movilidad tras cirugía de reemplazo total de rodilla en Canindeyú",
+   "url": "http://www.lanacion.com.py/pais/2026/11/29/paciente-recupera-movilidad-tras-cirugia-de-reemplazo-total-de-rodilla-en-canindeyu/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Salto del Guairá",
+    "Canindeyú"
+   ]
+  },
+  {
+   "titulo": "Motociclista morre após ser atingido por carreta e cair em vão entre duas pontes no Paraná",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/29/motociclista-morre-apos-ser-atingido-por-carreta-e-cair-em-vao-entre-duas-pontes-no-parana.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Cataratas do Iguaçu se moveram 21 quilômetros desde o início da formação das quedas, há 1,5 milhão de anos; entenda",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/29/cataratas-do-iguacu-se-moveram-21-quilometros-desde-o-inicio-da-formacao-das-quedas-ha-15-milhao-de-anos-entenda.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-11-29",
+   "lugares": []
+  },
+  {
+   "titulo": "Se llevó hasta el perro, pero la Policía recuperó al pitbull y un parlante en el barrio Olerito de Posadas",
+   "url": "https://misionesonline.net/2026/11/29/se-llevo-hasta-el-perro-pero-la-policia-recupero-al-pitbull-y-un-parlante-en-el-barrio-olerito-de-posadas/",
+   "dominio": "misionesonline.net",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Dos niños auxiliados, un ataque de perros y un derrame de mercurio: noche de emergencias en Posadas y Garupá",
+   "url": "https://www.primeraedicion.com.ar/nota/101164691/posadas-garupa-emergencias-ninos-ataque-perros-mercurio/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Itatí- Itá Corá: el proyecto de una nueva represa que vuelve a estar en agenda para Corrientes",
+   "url": "https://www.diarioepoca.com/1396417-itati-ita-cora-el-proyecto-de-una-nueva-represa-que-vuelve-a-estar-en-agenda-para-corrientes?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
    "titulo": "¿Defenderá Alliana a la patria en Itaipú?",
    "url": "https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/11/29/defendera-alliana-a-la-patria-en-itaipu/",
    "dominio": "abc.com.py",
@@ -1739,13 +1847,6 @@
    "lugares": [
     "Aral Moreira"
    ]
-  },
-  {
-   "titulo": "Cataratas do Iguaçu se moveram 21 quilômetros desde o início da formação das quedas, há 1,5 milhão de anos; entenda",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/29/cataratas-do-iguacu-se-moveram-21-quilometros-desde-o-inicio-da-formacao-das-quedas-ha-15-milhao-de-anos-entenda.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-11-29",
-   "lugares": []
   },
   {
    "titulo": "Ladrón capturado tras robo a local comercial",
@@ -2709,76 +2810,6 @@
    "dominio": "ladiaria.com.uy",
    "fecha": "2026-11-24",
    "lugares": []
-  },
-  {
-   "titulo": "Puente Tancredo Neves: Puerto Iguazú abrió el registro biométrico para la próxima implementación del cruce a Foz con reconocimiento facial",
-   "url": "https://misionesonline.net/2026/11/24/puente-tancredo-neves-puerto-iguazu-abrio-el-registro-biometrico/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Puerto Iguazú"
-   ]
-  },
-  {
-   "titulo": "¿Tenés una empresa o emprendimiento en Misiones? Inscribite gratis para venderles a hoteles y restaurantes de Iguazú",
-   "url": "https://misionesonline.net/2026/11/24/tenes-una-empresa-o-emprendimiento-en-misiones/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Puerto Iguazú"
-   ]
-  },
-  {
-   "titulo": "Vídeo: intendenta de Asunción fiscaliza derrumbe de un muro levantado en plena vía pública",
-   "url": "https://www.abc.com.py/nacionales/2026/11/24/video-intendenta-de-asuncion-fiscaliza-derrumbe-de-un-muro-levantado-en-plena-via-publica/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Itaipú se reunió con Dobrestec: la firma allanada por el caso Ueno dice que su vínculo fue solo de guardias",
-   "url": "https://www.abc.com.py/economia/2026/11/24/itaipu-se-reunio-con-dobrestec-la-firma-allanada-por-el-caso-ueno-dice-que-su-vinculo-fue-solo-de-guardias/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Jurumi ingresó a una casa en Sajonia",
-   "url": "http://www.lanacion.com.py/pais_edicion_impresa/2026/11/24/jurumi-ingreso-a-una-casa-en-sajonia/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-24",
-   "lugares": []
-  },
-  {
-   "titulo": "Yacyretá inició el montaje de turbinas en Aña Cuá y aumentará un 10 % su generación energética",
-   "url": "https://perfil.com/nea/yacyreta-inicio-el-montaje-de-turbinas-en-ana-cua-y-aumentara-un-10-su-generacion-energetica-aeIsh0s2tcBu",
-   "dominio": "perfil.com",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Yacyretá"
-   ]
-  },
-  {
-   "titulo": "Detuvieron en Posadas a un joven acusado de robarles a sus hermanas",
-   "url": "https://misionesonline.net/2026/11/24/joven-acusado-de-robarles-a-sus-hermanas/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Abrieron las inscripciones para ingresar a la Escuela de Suboficiales de la Policía de Corrientes",
-   "url": "https://www.diarioepoca.com/1395942-abrieron-las-inscripciones-para-ingresar-a-la-escuela-de-suboficiales-de-la-policia-de-corrientes?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Corrientes"
-   ]
   }
  ]
 }
