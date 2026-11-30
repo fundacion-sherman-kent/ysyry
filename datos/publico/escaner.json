@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-11-30T08:00:09Z",
+ "obtenido": "2026-11-30T22:24:20Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 24,
+   "items": 35,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 95,
+   "items": 87,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 367,
+   "items": 342,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -177,7 +177,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 500: Internal Server Error",
-   "fallos_seguidos": 92
+   "fallos_seguidos": 93
   },
   {
    "dominio": "senad.gov.py",
@@ -202,7 +202,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 18
+   "fallos_seguidos": 19
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -241,7 +241,7 @@
    "url": "https://www.primeraedicion.com.ar/feed/",
    "ok": true,
    "items": 20,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -256,7 +256,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 13,
+   "items": 21,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -272,7 +272,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
-   "items": 97,
+   "items": 100,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -287,6 +287,47 @@
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "Hallaron casi 1.400 kilos de marihuana ocultos en una zona de monte en Misiones",
+   "url": "https://www.primeraedicion.com.ar/nota/101164975/hallaron-casi-1-400-kilos-de-marihuana-ocultos-en-una-zona-de-monte-en-misiones/",
+   "dominio": "primeraedicion.com.ar",
+   "clase": "prensa",
+   "fecha": "2026-11-30",
+   "tipos": [
+    [
+     "decomiso",
+     "Decomiso o incautación"
+    ],
+    [
+     "estado",
+     "Operativo de una fuerza del Estado"
+    ]
+   ],
+   "lugares": [
+    "Misiones (ubicación imprecisa)"
+   ],
+   "ubicacion": [
+    -26.9,
+    -54.7
+   ],
+   "zona": "general",
+   "cantidad": {
+    "valor": 1400.0,
+    "unidad": "kilos"
+   },
+   "puntaje": 7,
+   "rio": false,
+   "imprecisa": true,
+   "medios": [
+    {
+     "dominio": "primeraedicion.com.ar",
+     "clase": "prensa",
+     "url": "https://www.primeraedicion.com.ar/nota/101164975/hallaron-casi-1-400-kilos-de-marihuana-ocultos-en-una-zona-de-monte-en-misiones/"
+    }
+   ],
+   "id": "2c380c06f8",
+   "verificado": true
+  },
   {
    "titulo": "Sumarán un nuevo centro de evacuación en Santa Fe luego de que alertaran por una nueva crecida en el río Paraná",
    "url": "https://www.infobae.com/sociedad/2026/11/29/sumaran-un-nuevo-centro-de-evacuacion-en-santa-fe-luego-de-que-alertaran-por-una-nueva-crecida-en-el-rio-parana/",
@@ -1700,12 +1741,135 @@
  ],
  "sin_tipo": [
   {
+   "titulo": "Denuncian uso de recursos de Itaipú en la casa de un gerente de la binacional",
+   "url": "https://www.abc.com.py/este/2026/11/30/denuncian-uso-de-recursos-de-itaipu-en-la-casa-de-un-gerente-de-la-binacional/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-11-30",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Río Paraguay desborda y deja aisladas a comunidades de Puerto Antequera",
+   "url": "https://www.abc.com.py/clima/2026/11/30/rio-paraguay-desborda-y-deja-aisladas-a-comunidades-de-puerto-antequera/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-11-30",
+   "lugares": []
+  },
+  {
+   "titulo": "Tarifa de Itaipú: Zárate dice que al costo no alcanza y Nicanor pide baja gradual",
+   "url": "https://www.abc.com.py/economia/2026/11/30/tarifa-de-itaipu-zarate-dice-que-al-costo-no-alcanza-y-nicanor-pide-baja-gradual/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-11-30",
+   "lugares": [
+    "Zárate",
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Ueno Bank, Itaipú y máquinas de votación: los temas que tratará el Senado",
+   "url": "https://www.abc.com.py/politica/2026/11/30/ueno-bank-itaipu-y-maquinas-de-votacion-los-temas-que-tratara-el-senado/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-11-30",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Bloque democrático tiende a rechazar a Hugo Zárate para Itaipú y Constitucionales suspende audiencias",
+   "url": "https://www.abc.com.py/politica/2026/11/30/bloque-democratico-tiende-a-rechazar-a-hugo-zarate-para-itaipu-y-constitucionales-suspende-audiencias/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-11-30",
+   "lugares": [
+    "Zárate",
+    "Itaipú"
+   ]
+  },
+  {
    "titulo": "Operativo policial en Asunción: tres demorados y vairos objetos incautados",
    "url": "https://www.abc.com.py/policiales/2026/11/30/operativo-policial-en-asuncion-tres-demorados-y-vairos-objetos-incautados/",
    "dominio": "abc.com.py",
    "fecha": "2026-11-30",
    "lugares": [
     "Asunción"
+   ]
+  },
+  {
+   "titulo": "Tavapy: aprendieron a un hombre denunciado por abuso sexual de dos niñas",
+   "url": "http://www.lanacion.com.py/pais/2026/11/30/tavapy-aprendieron-a-un-hombre-denunciado-por-abuso-sexual-de-dos-ninas/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-11-30",
+   "lugares": [
+    "Alto Paraná"
+   ]
+  },
+  {
+   "titulo": "LN PM: edición del 30 de noviembre",
+   "url": "http://www.lanacion.com.py/tapa-lnpm/2026/11/30/ln-pm-edicion-del-30-de-noviembre/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-11-30",
+   "lugares": []
+  },
+  {
+   "titulo": "Paraguay y Argentina reactivan proyectos para construir dos represas sobre el río Paraná",
+   "url": "http://www.lanacion.com.py/politica/2026/11/30/paraguay-y-argentina-reactivan-proyectos-para-construir-dos-represas-sobre-el-rio-parana/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-11-30",
+   "lugares": []
+  },
+  {
+   "titulo": "Roban 200 celulares en Ciudad del Este: sospechosos tenían más de tres órdenes de captura",
+   "url": "https://www.npy.com.py/noticias/nacionales/roban-200-celulares-en-ciudad-del-este-sospechosos-tenian-mas-de-tres-ordenes-de-captura",
+   "dominio": "npy.com.py",
+   "fecha": "2026-11-30",
+   "lugares": [
+    "Ciudad del Este"
+   ]
+  },
+  {
+   "titulo": "Imputan a cinco policías por liberación de un presunto integrante del PCC en el Departamento Judicial",
+   "url": "https://www.npy.com.py/noticias/nacionales/imputan-a-cinco-policias-por-liberacion-de-un-presunto-integrante-del-pcc-en-el-departamento-judicial",
+   "dominio": "npy.com.py",
+   "fecha": "2026-11-30",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "O que muda para quem atravessa a fronteira entre Brasil e Argentina com a abertura da nova aduana no Paraná",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/30/aduana-fronteira-entre-brasil-e-argentina.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-11-30",
+   "lugares": [
+    "Foz do Iguaçu",
+    "Puerto Iguazú"
+   ]
+  },
+  {
+   "titulo": "Posadas: Casi 10 millones de pesos en mercadería secuestrada en 15 días",
+   "url": "https://www.primeraedicion.com.ar/nota/101164994/posadas-casi-10-millones-de-pesos-en-mercaderia-secuestrada-en-15-dias/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-11-30",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Posadas: Identificaron al adolescente acusado de atacar con una cadena a un estudiante",
+   "url": "https://www.primeraedicion.com.ar/nota/101165022/posadas-identificaron-al-adolescente-acusado-de-atacar-con-una-cadena-a-un-estudiante/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-11-30",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Itaipú: “Tendrían que haber saltado las alertas”, afirma exdirectora financiera sobre aprobación a Ueno",
+   "url": "https://www.abc.com.py/economia/2026/11/30/itaipu-tendrian-que-haber-saltado-las-alertas-afirma-exdirectora-financiera-sobre-aprobacion-a-ueno/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-11-30",
+   "lugares": [
+    "Itaipú"
    ]
   },
   {
@@ -1735,6 +1899,22 @@
    "lugares": [
     "Corrientes"
    ]
+  },
+  {
+   "titulo": "Motociclista morre após ser atingido por carreta e cair em vão entre duas pontes no Paraná",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/29/motociclista-morre-apos-ser-atingido-por-carreta-e-cair-em-vao-entre-duas-pontes-no-parana.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Cataratas do Iguaçu se moveram 21 quilômetros desde o início da formação das quedas, há 1,5 milhão de anos; entenda",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/29/cataratas-do-iguacu-se-moveram-21-quilometros-desde-o-inicio-da-formacao-das-quedas-ha-15-milhao-de-anos-entenda.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-11-29",
+   "lugares": []
   },
   {
    "titulo": "Gobierno confirma nuevas designaciones en la AFD, Conajzar y el Gabinete Civil",
@@ -1772,22 +1952,6 @@
    "lugares": [
     "Corumbá"
    ]
-  },
-  {
-   "titulo": "Motociclista morre após ser atingido por carreta e cair em vão entre duas pontes no Paraná",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/29/motociclista-morre-apos-ser-atingido-por-carreta-e-cair-em-vao-entre-duas-pontes-no-parana.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Foz do Iguaçu"
-   ]
-  },
-  {
-   "titulo": "Cataratas do Iguaçu se moveram 21 quilômetros desde o início da formação das quedas, há 1,5 milhão de anos; entenda",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/29/cataratas-do-iguacu-se-moveram-21-quilometros-desde-o-inicio-da-formacao-das-quedas-ha-15-milhao-de-anos-entenda.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-11-29",
-   "lugares": []
   },
   {
    "titulo": "Ladrón se llevó un parlante y hasta un perro pitbull en Posadas: es buscado por la policía",
@@ -2643,139 +2807,6 @@
    "fecha": "2026-11-25",
    "lugares": [
     "Triple Frontera"
-   ]
-  },
-  {
-   "titulo": "Itaipú: aseguran que ANDE pierde US$ 389 millones este año y piden a Alliana cambiar el cálculo de la tarifa",
-   "url": "https://www.abc.com.py/economia/2026/11/25/itaipu-aseguran-que-ande-pierde-us-389-millones-este-ano-y-piden-a-alliana-cambiar-el-calculo-de-la-tarifa/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-25",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "PTI Itaipú era la “caja chica” de Peña, dice Nicanor y cuestiona el desdén a Lula",
-   "url": "https://www.abc.com.py/politica/2026/11/24/nicanor-afirma-que-pti-itaipu-era-la-caja-chica-de-pena-y-cuestiona-el-desden-a-lula/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-25",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Incumplimiento de condiciones de depósitos en Ueno podría generar problemas en renegociación de Itaipú",
-   "url": "https://www.abc.com.py/economia/2026/11/24/incumplimiento-de-condiciones-de-depositos-en-ueno-podria-generar-problemas-en-renegociacion-de-itaipu/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-25",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "El Paraná está sobre el nivel de alerta en Rosario y seguirá subiendo",
-   "url": "https://www.pagina12.com.ar/2026/11/25/el-parana-esta-sobre-el-nivel-de-alerta-en-rosario-y-seguira-subiendo/",
-   "dominio": "pagina12.com.ar",
-   "fecha": "2026-11-25",
-   "lugares": [
-    "Rosario",
-    "Santa Fe"
-   ]
-  },
-  {
-   "titulo": "Foros de seguridad de Posadas destacan la importancia de la videovigilancia policial para prevenir y esclarecer delitos: “Esas cámaras deben ser intocables”",
-   "url": "https://misionesonline.net/2026/11/25/foros-remarcan-necesidad-camaras-de-seguridad-26/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-11-25",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Detuvieron a venezolano por una estafa en la terminal",
-   "url": "https://www.diarioepoca.com/1396021-detuvieron-a-venezolano-por-una-estafa-en-la-terminal?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-11-25",
-   "lugares": [
-    "Corrientes",
-    "Goya"
-   ]
-  },
-  {
-   "titulo": "Empresário e pai de criança de 8 anos: motorista de van morreu em batida com caminhão carregado de cigarros contrabandeados no Paraná",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/24/motorista-de-van-morreu-em-batida-com-caminhao.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Marechal Cândido Rondon"
-   ]
-  },
-  {
-   "titulo": "Motorista de van que transportava universitários morre em batida com caminhão carregado com cigarros contrabandeados no Paraná",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/24/motorista-de-van-que-transportava-universitarios-morre-em-batida-com-caminhao-carregado-com-cigarros-contrabandeados-no-parana.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Marechal Cândido Rondon"
-   ]
-  },
-  {
-   "titulo": "Ex-prefeito condenado por mandar matar opositores políticos no Paraná é preso no Paraguai",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/24/ex-prefeito-condenado-por-mandar-matar-opositores-politicos-no-parana-e-preso-no-paraguai.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Salto del Guairá",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Macabro hallazgo en Zárate: encontraron a dos hombres calcinados dentro de un auto",
-   "url": "https://www.clarin.com/policiales/macabro-hallazgo-zarate-encontraron-hombres-calcinados-dentro-auto_0_piW0RuGVPq.html",
-   "dominio": "clarin.com",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Zárate"
-   ]
-  },
-  {
-   "titulo": "Hernandarias: intendente pedirá a Itaipú desagües pluviales, iluminación y más obras viales",
-   "url": "http://www.lanacion.com.py/pais/2026/11/24/hernandarias-intendente-pedira-a-itaipu-desagues-pluviales-iluminacion-y-mas-obras-viales/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Itaipú",
-    "Hernandarias"
-   ]
-  },
-  {
-   "titulo": "Caazapá conquista representación histórica en el Consejo de la EBY con Claudia Sosa",
-   "url": "http://www.lanacion.com.py/politica/2026/11/24/caazapa-conquista-representacion-historica-en-el-consejo-de-la-eby-con-claudia-sosa/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Yacyretá"
-   ]
-  },
-  {
-   "titulo": "Comercio de CDE vendió 15 % más en feria de ofertas, aunque por debajo de lo proyectado",
-   "url": "http://www.lanacion.com.py/negocios/2026/11/24/comercio-de-cde-vendio-15-mas-en-feria-de-ofertas-aunque-por-debajo-de-lo-proyectado/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Ciudad del Este",
-    "Alto Paraná",
-    "Triple Frontera"
-   ]
-  },
-  {
-   "titulo": "LN PM: edición del mediodía del 24 de noviembre",
-   "url": "http://www.lanacion.com.py/tapa-lnpm/2026/11/24/ln-pm-edicion-del-mediodia-del-24-de-noviembre/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Asunción",
-    "Itaipú"
    ]
   }
  ]
