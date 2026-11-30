@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-11-30T00:01:48Z",
+ "obtenido": "2026-11-30T08:00:09Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 22,
+   "items": 24,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 96,
+   "items": 95,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 393,
+   "items": 367,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -177,7 +177,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 500: Internal Server Error",
-   "fallos_seguidos": 91
+   "fallos_seguidos": 92
   },
   {
    "dominio": "senad.gov.py",
@@ -202,7 +202,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 17
+   "fallos_seguidos": 18
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -256,7 +256,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 12,
+   "items": 13,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -272,7 +272,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
-   "items": 96,
+   "items": 97,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -1700,6 +1700,43 @@
  ],
  "sin_tipo": [
   {
+   "titulo": "Operativo policial en Asunción: tres demorados y vairos objetos incautados",
+   "url": "https://www.abc.com.py/policiales/2026/11/30/operativo-policial-en-asuncion-tres-demorados-y-vairos-objetos-incautados/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-11-30",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Itaipú: Zárate dice que firmó “con el aval de asesores” la habilitación de Ueno y ordena dos auditorías",
+   "url": "https://www.abc.com.py/economia/2026/11/29/itaipu-zarate-dice-que-firmo-con-el-aval-de-asesores-la-habilitacion-de-ueno-y-ordena-dos-auditorias/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-11-30",
+   "lugares": [
+    "Zárate",
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Un banco con sede en Corrientes tendrá dos días de paro esta semana",
+   "url": "https://www.diarioepoca.com/1396450-un-banco-con-sede-en-corrientes-tendra-dos-dias-de-paro-esta-semana?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-11-30",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "Corrientes atrae inversiones con incentivos y parques industriales",
+   "url": "https://www.diarioepoca.com/1396449-corrientes-atrae-inversiones-con-incentivos-y-parques-industriales?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-11-30",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
    "titulo": "Gobierno confirma nuevas designaciones en la AFD, Conajzar y el Gabinete Civil",
    "url": "http://www.lanacion.com.py/politica/2026/11/29/gobierno-confirma-nuevas-designaciones-en-la-afd-conajzar-y-el-gabinete-civil/",
    "dominio": "lanacion.com.py",
@@ -1762,15 +1799,6 @@
    ]
   },
   {
-   "titulo": "Dos niños auxiliados, un ataque de perros y un derrame de mercurio: noche de emergencias en Posadas y Garupá",
-   "url": "https://www.primeraedicion.com.ar/nota/101164691/posadas-garupa-emergencias-ninos-ataque-perros-mercurio/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
    "titulo": "Ueno entró a Itaipú en 12 días: cuestionan por qué no se esperó la reunión ordinaria",
    "url": "https://www.abc.com.py/economia/2026/11/29/ueno-entro-a-itaipu-en-12-dias-cuestionan-por-que-no-se-espero-la-reunion-ordinaria/",
    "dominio": "abc.com.py",
@@ -1794,6 +1822,15 @@
    "dominio": "abc.com.py",
    "fecha": "2026-11-29",
    "lugares": []
+  },
+  {
+   "titulo": "Dos niños auxiliados, un ataque de perros y un derrame de mercurio: noche de emergencias en Posadas y Garupá",
+   "url": "https://www.primeraedicion.com.ar/nota/101164691/posadas-garupa-emergencias-ninos-ataque-perros-mercurio/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Posadas"
+   ]
   },
   {
    "titulo": "Se llevó hasta el perro, pero la Policía recuperó al pitbull y un parlante en el barrio Olerito de Posadas",
@@ -2739,42 +2776,6 @@
    "lugares": [
     "Asunción",
     "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Ciudad del Este: presunto adicto fue descubierto violentando un cajero automático",
-   "url": "http://www.lanacion.com.py/pais/2026/11/24/ciudad-del-este-presunto-adicto-fue-descubierto-violentando-un-cajero-automatico/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Ciudad del Este"
-   ]
-  },
-  {
-   "titulo": "Incendio en una vivienda deshabitada de Posadas: investigan cómo se originaron las llamas",
-   "url": "https://www.primeraedicion.com.ar/nota/101163239/incendio-en-una-vivienda-deshabitada-de-posadas-investigan-como-se-originaron-las-llamas/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Operarán de urgencia al policía atacado a piedrazos durante un patrullaje en Posadas",
-   "url": "https://www.primeraedicion.com.ar/nota/101163233/operaran-de-urgencia-al-policia-atacado-a-piedrazos-durante-un-patrullaje-en-posadas/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Preocupación en los barrios de Posadas ante la posibilidad de que el Municipio retire cámaras de seguridad",
-   "url": "https://www.primeraedicion.com.ar/nota/101163225/preocupacion-en-los-barrios-de-posadas-ante-la-posibilidad-de-que-el-municipio-retire-camaras-de-seguridad/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Posadas"
    ]
   }
  ]
