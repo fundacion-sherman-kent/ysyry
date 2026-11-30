@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-11-29T17:43:17Z",
+ "obtenido": "2026-11-30T00:01:48Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 30,
+   "items": 22,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -93,11 +93,10 @@
   {
    "dominio": "hoy.com.py",
    "url": "https://www.hoy.com.py/feed",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 10,
    "candidatos": 0,
-   "error": "HTTP Error 415: Unsupported Media Type",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 0
   },
   {
    "dominio": "ip.gov.py",
@@ -167,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 382,
+   "items": 393,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -178,7 +177,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 500: Internal Server Error",
-   "fallos_seguidos": 90
+   "fallos_seguidos": 91
   },
   {
    "dominio": "senad.gov.py",
@@ -203,7 +202,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 16
+   "fallos_seguidos": 17
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -250,14 +249,14 @@
    "url": "https://www.diarioepoca.com/rss",
    "ok": true,
    "items": 20,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 13,
+   "items": 12,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -273,7 +272,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
-   "items": 100,
+   "items": 96,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -1697,43 +1696,80 @@
    ],
    "id": "840bde851d",
    "verificado": true
-  },
-  {
-   "titulo": "El Superniño desborda el río Paraná: ya hay 4.500 evacuados y alertan sobre el avance del agua hacia el sur",
-   "url": "https://perfil.com/clima/crecida-del-rio-parana-10-ciudades-del-litoral-evacuadas-a50-bgd-aVjiQ9J9TLBJ",
-   "dominio": "perfil.com",
-   "clase": "prensa",
-   "fecha": "2026-11-15",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [
-    "Corrientes",
-    "Santa Fe"
-   ],
-   "ubicacion": [
-    -27.47,
-    -58.83
-   ],
-   "zona": "z5",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": true,
-   "medios": [
-    {
-     "dominio": "perfil.com",
-     "clase": "prensa",
-     "url": "https://perfil.com/clima/crecida-del-rio-parana-10-ciudades-del-litoral-evacuadas-a50-bgd-aVjiQ9J9TLBJ"
-    }
-   ],
-   "id": "ee607b126d",
-   "verificado": true
   }
  ],
  "sin_tipo": [
+  {
+   "titulo": "Gobierno confirma nuevas designaciones en la AFD, Conajzar y el Gabinete Civil",
+   "url": "http://www.lanacion.com.py/politica/2026/11/29/gobierno-confirma-nuevas-designaciones-en-la-afd-conajzar-y-el-gabinete-civil/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Imputan a estudiante por tentativa de homicidio y aborto tras una alerta emitida por el FBI",
+   "url": "http://www.lanacion.com.py/pais/2026/11/29/imputan-a-estudiante-por-tentativa-de-homicidio-y-aborto-tras-una-alerta-emitida-por-el-fbi/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Ciudad del Este"
+   ]
+  },
+  {
+   "titulo": "Paciente recupera movilidad tras cirugía de reemplazo total de rodilla en Canindeyú",
+   "url": "http://www.lanacion.com.py/pais/2026/11/29/paciente-recupera-movilidad-tras-cirugia-de-reemplazo-total-de-rodilla-en-canindeyu/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Salto del Guairá",
+    "Canindeyú"
+   ]
+  },
+  {
+   "titulo": "BR: 262: Ponte sobre o Rio Paraguai será interditada nesta quarta-feira em Corumbá",
+   "url": "https://correiodoestado.com.br/cidades/2026/11/29/br-262-ponte-sobre-o-rio-paraguai-sera-interditada-nesta-quarta-feira-em-corumba.html",
+   "dominio": "correiodoestado.com.br",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Corumbá"
+   ]
+  },
+  {
+   "titulo": "Motociclista morre após ser atingido por carreta e cair em vão entre duas pontes no Paraná",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/29/motociclista-morre-apos-ser-atingido-por-carreta-e-cair-em-vao-entre-duas-pontes-no-parana.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Cataratas do Iguaçu se moveram 21 quilômetros desde o início da formação das quedas, há 1,5 milhão de anos; entenda",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/29/cataratas-do-iguacu-se-moveram-21-quilometros-desde-o-inicio-da-formacao-das-quedas-ha-15-milhao-de-anos-entenda.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-11-29",
+   "lugares": []
+  },
+  {
+   "titulo": "Ladrón se llevó un parlante y hasta un perro pitbull en Posadas: es buscado por la policía",
+   "url": "https://www.primeraedicion.com.ar/nota/101164743/ladron-se-llevo-un-parlante-y-hasta-un-perro-pitbull-en-posadas-es-buscado-por-la-policia/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Dos niños auxiliados, un ataque de perros y un derrame de mercurio: noche de emergencias en Posadas y Garupá",
+   "url": "https://www.primeraedicion.com.ar/nota/101164691/posadas-garupa-emergencias-ninos-ataque-perros-mercurio/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-11-29",
+   "lugares": [
+    "Posadas"
+   ]
+  },
   {
    "titulo": "Ueno entró a Itaipú en 12 días: cuestionan por qué no se esperó la reunión ordinaria",
    "url": "https://www.abc.com.py/economia/2026/11/29/ueno-entro-a-itaipu-en-12-dias-cuestionan-por-que-no-se-espero-la-reunion-ordinaria/",
@@ -1760,44 +1796,9 @@
    "lugares": []
   },
   {
-   "titulo": "Paciente recupera movilidad tras cirugía de reemplazo total de rodilla en Canindeyú",
-   "url": "http://www.lanacion.com.py/pais/2026/11/29/paciente-recupera-movilidad-tras-cirugia-de-reemplazo-total-de-rodilla-en-canindeyu/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Salto del Guairá",
-    "Canindeyú"
-   ]
-  },
-  {
-   "titulo": "Motociclista morre após ser atingido por carreta e cair em vão entre duas pontes no Paraná",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/29/motociclista-morre-apos-ser-atingido-por-carreta-e-cair-em-vao-entre-duas-pontes-no-parana.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Foz do Iguaçu"
-   ]
-  },
-  {
-   "titulo": "Cataratas do Iguaçu se moveram 21 quilômetros desde o início da formação das quedas, há 1,5 milhão de anos; entenda",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/29/cataratas-do-iguacu-se-moveram-21-quilometros-desde-o-inicio-da-formacao-das-quedas-ha-15-milhao-de-anos-entenda.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-11-29",
-   "lugares": []
-  },
-  {
    "titulo": "Se llevó hasta el perro, pero la Policía recuperó al pitbull y un parlante en el barrio Olerito de Posadas",
    "url": "https://misionesonline.net/2026/11/29/se-llevo-hasta-el-perro-pero-la-policia-recupero-al-pitbull-y-un-parlante-en-el-barrio-olerito-de-posadas/",
    "dominio": "misionesonline.net",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Dos niños auxiliados, un ataque de perros y un derrame de mercurio: noche de emergencias en Posadas y Garupá",
-   "url": "https://www.primeraedicion.com.ar/nota/101164691/posadas-garupa-emergencias-ninos-ataque-perros-mercurio/",
-   "dominio": "primeraedicion.com.ar",
    "fecha": "2026-11-29",
    "lugares": [
     "Posadas"
@@ -2775,41 +2776,6 @@
    "lugares": [
     "Posadas"
    ]
-  },
-  {
-   "titulo": "Canciller de Brasil llega hoy y mañana se reúne con Ramírez Lezcano, con Itaipú y Ueno Bank en agenda",
-   "url": "https://www.abc.com.py/economia/2026/11/24/canciller-de-brasil-llega-hoy-y-manana-se-reune-con-ramirez-lezcano-con-itaipu-y-ueno-bank-en-agenda/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Itaipú en la mira: Mauro Vieira llega a Asunción para reunirse con Rubén Ramírez Lezcano",
-   "url": "http://www.lanacion.com.py/politica/2026/11/24/itaipu-en-la-mira-mauro-vieira-llega-a-asuncion-para-reunirse-con-ruben-ramirez-lezcano/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Asunción",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Detienen a hermano y a cuñada de Santiago Peña",
-   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/11/24/detienen-a-hermano-y-a-cunada-de-santiago-pena/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-24",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Exobreros de Salto Grande convocan a una caravana para exigir una reparación histórica",
-   "url": "https://ladiaria.com.uy/salto/articulo/2026/11/exobreros-de-salto-grande-convocan-a-una-caravana-para-exigir-una-reparacion-historica/",
-   "dominio": "ladiaria.com.uy",
-   "fecha": "2026-11-24",
-   "lugares": []
   }
  ]
 }
