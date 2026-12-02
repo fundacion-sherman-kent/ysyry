@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-01T15:55:26Z",
+ "obtenido": "2026-12-02T15:03:19Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 87,
+   "items": 95,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -62,8 +62,8 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 93,
-   "candidatos": 0,
+   "items": 87,
+   "candidatos": 2,
    "fallos_seguidos": 0
   },
   {
@@ -151,7 +151,7 @@
    "url": "https://www.pagina12.com.ar/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 25,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 346,
+   "items": 347,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -177,14 +177,14 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 500: Internal Server Error",
-   "fallos_seguidos": 94
+   "fallos_seguidos": 95
   },
   {
    "dominio": "senad.gov.py",
    "url": "https://senad.gov.py/feed",
    "ok": true,
    "items": 10,
-   "candidatos": 2,
+   "candidatos": 3,
    "fallos_seguidos": 0
   },
   {
@@ -198,10 +198,11 @@
   {
    "dominio": "campograndenews.com.br",
    "url": "https://www.campograndenews.com.br/rss",
-   "ok": true,
-   "items": 20,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "HTTP Error 403: Forbidden",
+   "fallos_seguidos": 1
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -255,7 +256,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 23,
+   "items": 31,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -286,6 +287,167 @@
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "SENAD CAPTURA A MUJER CON MÁS DE 10 KILOS DE MARIHUANA PREMIUM DESTINADA AL BRASIL",
+   "url": "https://senad.gov.py/senad-captura-a-mujer-con-mas-de-10-kilos-de-marihuana-premium-destinada-al-brasil/",
+   "dominio": "senad.gov.py",
+   "clase": "oficial",
+   "fecha": "2026-12-02",
+   "tipos": [
+    [
+     "decomiso",
+     "Decomiso o incautación"
+    ]
+   ],
+   "lugares": [
+    "Minga Guazú"
+   ],
+   "ubicacion": [
+    -25.5,
+    -54.8
+   ],
+   "zona": "z4",
+   "cantidad": {
+    "valor": 10.0,
+    "unidad": "kilos"
+   },
+   "puntaje": 7,
+   "rio": false,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "senad.gov.py",
+     "clase": "oficial",
+     "url": "https://senad.gov.py/senad-captura-a-mujer-con-mas-de-10-kilos-de-marihuana-premium-destinada-al-brasil/"
+    }
+   ],
+   "id": "b881992092",
+   "verificado": true
+  },
+  {
+   "titulo": "Informe hidrológico prevé crecidas en varios tramos del río Paraguay en la primera quincena",
+   "url": "http://www.lanacion.com.py/negocios/2026/12/02/informe-hidrologico-preve-crecidas-en-varios-tramos-del-rio-paraguay-en-la-primera-quincena/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-02",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Rosario",
+    "Villeta",
+    "Asunción",
+    "Concepción"
+   ],
+   "ubicacion": [
+    -32.95,
+    -60.65
+   ],
+   "zona": "z2",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/negocios/2026/12/02/informe-hidrologico-preve-crecidas-en-varios-tramos-del-rio-paraguay-en-la-primera-quincena/"
+    }
+   ],
+   "id": "3a9bc3d5a3",
+   "verificado": true
+  },
+  {
+   "titulo": "Avanza un “subibaja térmico” que provocará ráfagas de hasta 70 km/h, brusco descenso de temperaturas, crecida de ríos y menor humedad: las zonas afectadas",
+   "url": "https://www.lanacion.com.ar/sociedad/avanza-un-subibaja-termico-en-amba-que-provocara-rafagas-de-hasta-70-kmh-brusco-descenso-de-nid02122026/",
+   "dominio": "lanacion.com.ar",
+   "clase": "prensa",
+   "fecha": "2026-12-02",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.ar",
+     "clase": "prensa",
+     "url": "https://www.lanacion.com.ar/sociedad/avanza-un-subibaja-termico-en-amba-que-provocara-rafagas-de-hasta-70-kmh-brusco-descenso-de-nid02122026/"
+    }
+   ],
+   "id": "118b0fa717",
+   "verificado": true
+  },
+  {
+   "titulo": "A qué hora se espera el pico de la crecida excepcional del Río de la Plata por sudestada y hasta qué altura podría llegar",
+   "url": "https://www.lanacion.com.ar/sociedad/a-que-hora-se-espera-el-pico-de-la-crecida-excepcional-del-rio-de-la-plata-por-sudestada-y-hasta-que-nid02122026/",
+   "dominio": "lanacion.com.ar",
+   "clase": "prensa",
+   "fecha": "2026-12-02",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.ar",
+     "clase": "prensa",
+     "url": "https://www.lanacion.com.ar/sociedad/a-que-hora-se-espera-el-pico-de-la-crecida-excepcional-del-rio-de-la-plata-por-sudestada-y-hasta-que-nid02122026/"
+    }
+   ],
+   "id": "19368d2b41",
+   "verificado": true
+  },
+  {
+   "titulo": "Alerta por sudestada y crecida en el Río de la Plata por fuertes vientos del sur",
+   "url": "https://www.pagina12.com.ar/2026/12/02/alerta-por-sudestada-y-crecida-en-el-rio-de-la-plata-por-fuertes-vientos-del-sur/",
+   "dominio": "pagina12.com.ar",
+   "clase": "prensa",
+   "fecha": "2026-12-02",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "pagina12.com.ar",
+     "clase": "prensa",
+     "url": "https://www.pagina12.com.ar/2026/12/02/alerta-por-sudestada-y-crecida-en-el-rio-de-la-plata-por-fuertes-vientos-del-sur/"
+    }
+   ],
+   "id": "f3a5e2aa0a",
+   "verificado": true
+  },
   {
    "titulo": "OCHO DETENIDOS EN INVESTIGACIÓN SOBRE RED LOGÍSTICA DEL NARCOTRÁFICO VINCULADA A CARGAMENTO DE MARIHUANA OCULTO EN OBRAS DE ARTE",
    "url": "https://senad.gov.py/ocho-detenidos-en-investigacion-sobre-red-logistica-del-narcotrafico-vinculada-a-cargamento-de-marihuana-oculto-en-obras-de-arte/",
@@ -1560,195 +1722,100 @@
    ],
    "id": "380562d5f7",
    "verificado": false
-  },
-  {
-   "titulo": "Marcelo Rossal: “El discurso de la política” sobre el sinhogarismo es adecuado, pero persisten problemas en su aplicación",
-   "url": "https://ladiaria.com.uy/politica/articulo/2026/11/marcelo-rossal-el-discurso-de-la-politica-sobre-el-sinhogarismo-es-adecuado-pero-persisten-problemas-en-su-aplicacion/",
-   "dominio": "ladiaria.com.uy",
-   "clase": "prensa",
-   "fecha": "2026-11-17",
-   "tipos": [
-    [
-     "pirateria",
-     "Piratería o robo de carga"
-    ]
-   ],
-   "lugares": [
-    "Corrientes"
-   ],
-   "ubicacion": [
-    -27.47,
-    -58.83
-   ],
-   "zona": "z5",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": false,
-   "medios": [
-    {
-     "dominio": "ladiaria.com.uy",
-     "clase": "prensa",
-     "url": "https://ladiaria.com.uy/politica/articulo/2026/11/marcelo-rossal-el-discurso-de-la-politica-sobre-el-sinhogarismo-es-adecuado-pero-persisten-problemas-en-su-aplicacion/"
-    }
-   ],
-   "id": "2ae59d404e",
-   "verificado": true
-  },
-  {
-   "titulo": "Avião com compartimento secreto era usado para transportar emagrecedores e eletrônicos do Paraná a São Paulo",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/17/aviao-com-compartimento-secreto.ghtml",
-   "dominio": "g1.globo.com",
-   "clase": "prensa",
-   "fecha": "2026-11-17",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ]
-   ],
-   "lugares": [
-    "Foz do Iguaçu"
-   ],
-   "ubicacion": [
-    -25.53,
-    -54.58
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "g1.globo.com",
-     "clase": "prensa",
-     "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/17/aviao-com-compartimento-secreto.ghtml"
-    }
-   ],
-   "id": "7087bc3b08",
-   "verificado": true
-  },
-  {
-   "titulo": "Dura condena para un contrabandista de cigarrillos que atropelló y mató a un gendarme para escapar de un control en la ruta",
-   "url": "https://www.lanacion.com.ar/seguridad/dura-condena-para-un-contrabandista-de-cigarrillos-que-atropello-y-mato-a-un-gendarme-para-escapar-nid17112026/",
-   "dominio": "lanacion.com.ar",
-   "clase": "prensa",
-   "fecha": "2026-11-17",
-   "tipos": [
-    [
-     "detencion",
-     "Detención u operativo contra el crimen organizado"
-    ]
-   ],
-   "lugares": [
-    "Posadas"
-   ],
-   "ubicacion": [
-    -27.37,
-    -55.9
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 4,
-   "rio": false,
-   "medios": [
-    {
-     "dominio": "lanacion.com.ar",
-     "clase": "prensa",
-     "url": "https://www.lanacion.com.ar/seguridad/dura-condena-para-un-contrabandista-de-cigarrillos-que-atropello-y-mato-a-un-gendarme-para-escapar-nid17112026/"
-    }
-   ],
-   "id": "c62e285bb9",
-   "verificado": true
-  },
-  {
-   "titulo": "El Niño: baja el número de evacuados en las provincias del Litoral",
-   "url": "https://www.infobae.com/sociedad/2026/11/17/el-nino-por-el-alivio-circunstancial-baja-el-numero-de-evacuados-en-las-provincias-del-litoral/",
-   "dominio": "infobae.com",
-   "clase": "prensa",
-   "fecha": "2026-11-17",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "medios": [
-    {
-     "dominio": "infobae.com",
-     "clase": "prensa",
-     "url": "https://www.infobae.com/sociedad/2026/11/17/el-nino-por-el-alivio-circunstancial-baja-el-numero-de-evacuados-en-las-provincias-del-litoral/"
-    }
-   ],
-   "id": "cc9bd37de0",
-   "verificado": true
-  },
-  {
-   "titulo": "El Niño | Ituzaingó comienza a recuperar sus playas tras la bajante del río Paraná, pero advierten que aún no están aptas para su uso",
-   "url": "https://misionesonline.net/2026/11/17/ituzaingo-comienza-a-recuperar-sus-playas/",
-   "dominio": "misionesonline.net",
-   "clase": "prensa",
-   "fecha": "2026-11-17",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "misionesonline.net",
-     "clase": "prensa",
-     "url": "https://misionesonline.net/2026/11/17/ituzaingo-comienza-a-recuperar-sus-playas/"
-    }
-   ],
-   "id": "f68e58b916",
-   "verificado": true
-  },
-  {
-   "titulo": "Inundaciones en el Litoral: el mapa de los lugares afectados por las crecidas del río Paraná",
-   "url": "https://perfil.com/clima/inundaciones-en-el-litoral-el-mapa-de-los-lugares-afectados-por-las-crecidas-del-rio-parana-awKBQ8k0khm4",
-   "dominio": "perfil.com",
-   "clase": "prensa",
-   "fecha": "2026-11-17",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "perfil.com",
-     "clase": "prensa",
-     "url": "https://perfil.com/clima/inundaciones-en-el-litoral-el-mapa-de-los-lugares-afectados-por-las-crecidas-del-rio-parana-awKBQ8k0khm4"
-    }
-   ],
-   "id": "8d44b7f322",
-   "verificado": true
   }
  ],
  "sin_tipo": [
+  {
+   "titulo": "Directores de Itaipú comparecerán ante el Senado en medio de dudas sobre Hugo Zárate",
+   "url": "https://www.abc.com.py/politica/2026/12/02/directores-de-itaipu-compareceran-ante-el-senado-en-medio-de-dudas-sobre-hugo-zarate/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-02",
+   "lugares": [
+    "Zárate",
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Gobierno destinará USD 40 millones de Itaipú para comprar medicamentos, anuncia Barrios",
+   "url": "http://www.lanacion.com.py/politica/2026/12/02/gobierno-destinara-usd-40-millones-de-itaipu-para-comprar-medicamentos-anuncia-barrios/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-02",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Misiones perdió 188 mil pasajeros aéreos en diez meses y enciende una alarma para el turismo",
+   "url": "https://www.perfil.com/nea/misiones-perdio-188-mil-pasajeros-aereos-en-diez-meses-y-enciende-una-alarma-para-el-turismo-a1Prf4h1MulZ",
+   "dominio": "perfil.com",
+   "fecha": "2026-12-02",
+   "lugares": [
+    "Posadas",
+    "Puerto Iguazú"
+   ]
+  },
+  {
+   "titulo": "Altura de los ríos en la Argentina, según Prefectura: esta es la situación en el Río de la Plata hoy, miércoles 2 de diciembre",
+   "url": "https://www.lanacion.com.ar/sociedad/altura-de-los-rios-en-la-argentina-segun-prefectura-esta-es-la-situacion-en-el-rio-de-la-plata-hoy-nid02122026/",
+   "dominio": "lanacion.com.ar",
+   "fecha": "2026-12-02",
+   "lugares": []
+  },
+  {
+   "titulo": "El republicano de 73 años que Trump propone para ocupar un cargo clave en Texas, a semanas de la asunción de Hinojosa",
+   "url": "https://www.lanacion.com.ar/estados-unidos/texas/el-republicano-de-73-anos-que-trump-propone-para-ocupar-un-cargo-clave-en-texas-a-semanas-de-la-nid02122026/",
+   "dominio": "lanacion.com.ar",
+   "fecha": "2026-12-02",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Sanesul vai assumir cobrança da taxa de coleta de lixo em Ponta Porã por 12 meses",
+   "url": "https://www.pontaporainforma.com.br/sanesul-vai-assumir-cobranca-da-taxa-de-coleta-de-lixo-em-ponta-pora-por-12-meses/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-12-02",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Cigarros eletrônicos, cabelo humano e sucatas: veja o que foi apreendido em menos de 24 horas após abertura da nova aduana na fronteira entre Brasil e Argentina",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/02/cigarros-eletronicos-cabelo-humano-apreendido-nova-aduana-brasil-e-argentina.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-02",
+   "lugares": [
+    "Foz do Iguaçu",
+    "Puerto Iguazú"
+   ]
+  },
+  {
+   "titulo": "Robaron bicicletas y materiales de construcción, los vendieron y terminaron bajo investigación: hay un detenido",
+   "url": "https://misionesonline.net/2026/12/02/robaron-bicicletas-y-materiales-de-construccion/",
+   "dominio": "misionesonline.net",
+   "fecha": "2026-12-02",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Extraditan a la Argentina al cuatrero brasileño que sembraba el terror en las costas del río Uruguay",
+   "url": "https://www.clarin.com/policiales/extraditan-argentina-cuatrero-brasileno-sembraba-terror-costas-rio-uruguay_0_4d2uGIwpAd.html",
+   "dominio": "clarin.com",
+   "fecha": "2026-12-02",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "Hernandarias: Fiscalía ordena búsqueda de una adolescente y su hijo",
+   "url": "https://www.abc.com.py/policiales/2026/12/01/hernandarias-fiscalia-ordena-busqueda-de-una-adolescente-y-su-hijo/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-01",
+   "lugares": [
+    "Hernandarias"
+   ]
+  },
   {
    "titulo": "Piden que un fiscal de Asunción investigue denuncia contra la gestión del gobernador Méndez",
    "url": "https://www.abc.com.py/nacionales/chaco/2026/12/01/piden-que-un-fiscal-de-asuncion-investigue-denuncia-contra-la-gestion-del-gobernador-mendez/",
@@ -1756,6 +1823,52 @@
    "fecha": "2026-12-01",
    "lugares": [
     "Asunción"
+   ]
+  },
+  {
+   "titulo": "JORNADAS DE CAPACITACIÓN Y SOCIALIZACIÓN DEL MECIP EN CIUDAD DEL ESTE",
+   "url": "https://annp.gov.py/?p=24391",
+   "dominio": "annp.gov.py",
+   "fecha": "2026-12-01",
+   "lugares": [
+    "Ciudad del Este"
+   ]
+  },
+  {
+   "titulo": "Operação contra tráfico internacional de pessoas resgata nove mulheres e mira esquema suspeito de recrutar paraguaias para exploração sexual no Paraná",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/01/operacao-contra-trafico-internacional-de-pessoas-pr.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-01",
+   "lugares": [
+    "Marechal Cândido Rondon"
+   ]
+  },
+  {
+   "titulo": "Menos de 24 horas após abertura, aduana na fronteira entre Brasil e Argentina registra primeira grande apreensão",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/01/apreensao-aduana-nova-argentina.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-01",
+   "lugares": [
+    "Foz do Iguaçu",
+    "Puerto Iguazú"
+   ]
+  },
+  {
+   "titulo": "Após alerta do FBI, estudante de medicina brasileiro é preso no Paraguai suspeito de usar IA para planejar crime contra companheira grávida",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/01/apos-alerta-do-fbi-estudante-de-medicina-brasileiro-e-preso-no-paraguai.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-01",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Itaipú ya generó en 2026 más energía que en todo 2025 y aún le queda un mes",
+   "url": "https://www.abc.com.py/economia/2026/12/01/itaipu-ya-genero-en-2026-mas-energia-que-en-todo-2025-y-aun-le-queda-un-mes/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-01",
+   "lugares": [
+    "Itaipú"
    ]
   },
   {
@@ -1798,15 +1911,6 @@
    ]
   },
   {
-   "titulo": "JORNADAS DE CAPACITACIÓN Y SOCIALIZACIÓN DEL MECIP EN CIUDAD DEL ESTE",
-   "url": "https://annp.gov.py/?p=24391",
-   "dominio": "annp.gov.py",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Ciudad del Este"
-   ]
-  },
-  {
    "titulo": "Polícia ouve testemunha e busca imagens de assassino de estudante de medicina",
    "url": "https://www.campograndenews.com.br/cidades/interior/policia-ouve-testemunha-e-busca-imagens-de-assassino-de-estudante-de-medicina",
    "dominio": "campograndenews.com.br",
@@ -1822,15 +1926,6 @@
    "fecha": "2026-12-01",
    "lugares": [
     "Porto Murtinho"
-   ]
-  },
-  {
-   "titulo": "Após alerta do FBI, estudante de medicina brasileiro é preso no Paraguai suspeito de usar IA para planejar crime contra companheira grávida",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/01/apos-alerta-do-fbi-estudante-de-medicina-brasileiro-e-preso-no-paraguai.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Foz do Iguaçu"
    ]
   },
   {
@@ -1870,6 +1965,16 @@
    ]
   },
   {
+   "titulo": "O que muda para quem atravessa a fronteira entre Brasil e Argentina com a abertura da nova aduana no Paraná",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/30/aduana-fronteira-entre-brasil-e-argentina.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-11-30",
+   "lugares": [
+    "Foz do Iguaçu",
+    "Puerto Iguazú"
+   ]
+  },
+  {
    "titulo": "Operativo policial en Asunción: tres demorados y vairos objetos incautados",
    "url": "https://www.abc.com.py/policiales/2026/11/30/operativo-policial-en-asuncion-tres-demorados-y-vairos-objetos-incautados/",
    "dominio": "abc.com.py",
@@ -1894,16 +1999,6 @@
    "fecha": "2026-11-30",
    "lugares": [
     "Ciudad del Este"
-   ]
-  },
-  {
-   "titulo": "O que muda para quem atravessa a fronteira entre Brasil e Argentina com a abertura da nova aduana no Paraná",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/30/aduana-fronteira-entre-brasil-e-argentina.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-11-30",
-   "lugares": [
-    "Foz do Iguaçu",
-    "Puerto Iguazú"
    ]
   },
   {
@@ -2700,122 +2795,6 @@
    "url": "https://misionesonline.net/2026/11/26/la-modernizacion-del-aeropuerto-busca-potenciar-el-desarrollo-economico-y-turistico-de-posadas/",
    "dominio": "misionesonline.net",
    "fecha": "2026-11-26",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Cámaras de seguridad en Posadas: referentes barriales desmienten al Municipio y aseguran tener la nota que exige su retiro",
-   "url": "https://www.primeraedicion.com.ar/nota/101163787/camaras-seguridad-posadas-vecinos-cuestionan-desmentido-municipal/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-11-26",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Valeria Segovia Mattos, especialista en recursos humanos, sobre el currículum: “Cuando se arma con inteligencia artificial y sin criterio, en la entrevista se nota”",
-   "url": "https://misionesonline.net/2026/11/25/valeria-segovia-mattos/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-11-26",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Caso Loan: el enojo del arrendatario del campo donde \"plantaron\" una prueba clave y la falta de memoria de un policía",
-   "url": "https://www.clarin.com/policiales/caso-loan-enojo-arrendatario-campo-plantaron-prueba-clave-falta-memoria-policia_0_HwgxBVynhF.html",
-   "dominio": "clarin.com",
-   "fecha": "2026-11-25",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Fondos de Itaipú en Ueno rondan US$ 220 millones y el Gobierno no dice cómo los repondrá",
-   "url": "https://www.abc.com.py/economia/2026/11/25/fondos-de-itaipu-en-ueno-rondan-us-220-millones-y-el-gobierno-no-dice-como-los-repondra/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-25",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Canciller promete a Brasil restituir fondos de Itaipú que quedaron en Ueno, pero no dice cómo",
-   "url": "https://www.abc.com.py/economia/2026/11/25/canciller-promete-a-brasil-restituir-fondos-de-itaipu-que-quedaron-en-ueno-pero-no-dice-como/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-25",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "JetSMART se adelanta a los descuentos con el Black SMART, con hasta 40 % menos para viajar a Buenos Aires",
-   "url": "http://www.lanacion.com.py/negocios/2026/11/25/jetsmart-se-adelanta-a-los-descuentos-con-el-black-smart-con-hasta-40-menos-para-viajar-a-buenos-aires/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-25",
-   "lugares": [
-    "Campana",
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Cancilleres de Paraguay y Brasil anuncian avances en negociaciones sobre Itaipú",
-   "url": "http://www.lanacion.com.py/politica/2026/11/25/cancilleres-de-paraguay-y-brasil-anuncian-avances-en-negociaciones-sobre-itaipu/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-25",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "En Foz, encontraron siete pistolas de 9 mm en cajas de jabón en polvo y equipo de sonido",
-   "url": "http://www.lanacion.com.py/pais/2026/11/25/en-foz-encontraron-siete-pistolas-de-9-mm-en-cajas-de-jabon-en-polvo-y-equipo-de-sonido/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-25",
-   "lugares": [
-    "Ciudad del Este"
-   ]
-  },
-  {
-   "titulo": "Presentaron la Ley tributaria 2027: una política de reducción de daños a la recesión nacional",
-   "url": "https://www.pagina12.com.ar/2026/11/25/presentaron-la-ley-tributaria-2027-una-politica-de-reduccion-de-danos-a-la-recesion-nacional/",
-   "dominio": "pagina12.com.ar",
-   "fecha": "2026-11-25",
-   "lugares": [
-    "Santa Fe"
-   ]
-  },
-  {
-   "titulo": "Marcelo Cattani llevará Río místico a la Udelar y al Muelle Negro para reivindicar el vínculo de Salto con el río",
-   "url": "https://ladiaria.com.uy/salto/articulo/2026/11/marcelo-cattani-llevara-rio-mistico-a-la-udelar-y-al-muelle-negro-para-reivindicar-el-vinculo-de-salto-con-el-rio/",
-   "dominio": "ladiaria.com.uy",
-   "fecha": "2026-11-25",
-   "lugares": []
-  },
-  {
-   "titulo": "Rescataron una yarará de casi un metro y medio en el Jardín Botánico de Posadas",
-   "url": "https://www.primeraedicion.com.ar/nota/101163599/rescataron-una-yarara-de-casi-un-metro-y-medio-en-el-jardin-botanico-de-posadas/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-11-25",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Están abiertas las inscripciones para ser parte del Campeonato Posadeño de Aguas Abiertas",
-   "url": "https://www.primeraedicion.com.ar/nota/101163522/estan-abiertas-las-inscripciones-para-ser-parte-del-campeonato-posadeno-de-aguas-abiertas/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-11-25",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Intentó escapar de un control policial en Posadas y llevaba cocaína fraccionada",
-   "url": "https://www.primeraedicion.com.ar/nota/101163476/posadas-joven-cocaina-moto-sin-patente-control-policial/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-11-25",
    "lugares": [
     "Posadas"
    ]
