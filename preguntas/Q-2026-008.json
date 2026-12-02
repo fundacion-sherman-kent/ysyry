@@ -1,5 +1,5 @@
 {
- "estado": "publicada",
+ "estado": "resuelta",
  "creada": "2026-11-16",
  "banda": "improbable",
  "confianza": "baja",
@@ -29,5 +29,8 @@
  },
  "datos_de_partida": "Pulso de Ysyry, buques visibles por AIS por captura (mediana del día) en el Delta y Río de la Plata: 243 (3/11), 254,5 (9/11), 265 (10/11), 281 (11/11), 289 (12/11, máximo de la serie desde el 2/10), 266 (13/11), 247 (14/11), 255 (15/11), 249 (16/11). Mide buques visibles por AIS, no el tráfico real, e incluye posiciones de hasta unas horas de antigüedad: depende de la cobertura de los receptores.",
  "publicada_el": "2026-11-16",
- "resolucion": "Automática el 2/12/2026 contra el pulso por zona de Ysyry (rama datos-pulso): sólo cuentan los días con 12 capturas de AIS o más; si los días con datos son menos de la mitad del período, queda «sin datos suficientes» y no cuenta."
+ "resolucion": "Automática el 2/12/2026 contra el pulso por zona de Ysyry (rama datos-pulso): sólo cuentan los días con 12 capturas de AIS o más; si los días con datos son menos de la mitad del período, queda «sin datos suficientes» y no cuenta.",
+ "resultado": false,
+ "valor_observado": "0 días que cumplen, de 14 con datos",
+ "resuelta_el": "2026-12-02"
 }
