@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-02T15:03:19Z",
+ "obtenido": "2026-12-03T17:14:18Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 95,
+   "items": 41,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 87,
+   "items": 84,
    "candidatos": 2,
    "fallos_seguidos": 0
   },
@@ -87,7 +87,7 @@
    "url": "https://es.mongabay.com/feed/",
    "ok": true,
    "items": 30,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -151,7 +151,7 @@
    "url": "https://www.pagina12.com.ar/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 25,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 347,
+   "items": 338,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -177,14 +177,14 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 500: Internal Server Error",
-   "fallos_seguidos": 95
+   "fallos_seguidos": 96
   },
   {
    "dominio": "senad.gov.py",
    "url": "https://senad.gov.py/feed",
    "ok": true,
    "items": 10,
-   "candidatos": 3,
+   "candidatos": 2,
    "fallos_seguidos": 0
   },
   {
@@ -202,7 +202,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 2
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -241,7 +241,7 @@
    "url": "https://www.primeraedicion.com.ar/feed/",
    "ok": true,
    "items": 20,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -256,7 +256,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 31,
+   "items": 28,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -287,6 +287,98 @@
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "El Brete y Costa Sur: horarios, medidas de seguridad y actividades para disfrutar de las playas",
+   "url": "https://www.primeraedicion.com.ar/nota/101166044/playas-posadas-el-brete-costa-sur-horarios-seguridad-verano-2027/",
+   "dominio": "primeraedicion.com.ar",
+   "clase": "prensa",
+   "fecha": "2026-12-03",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Posadas"
+   ],
+   "ubicacion": [
+    -27.37,
+    -55.9
+   ],
+   "zona": "z4",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "primeraedicion.com.ar",
+     "clase": "prensa",
+     "url": "https://www.primeraedicion.com.ar/nota/101166044/playas-posadas-el-brete-costa-sur-horarios-seguridad-verano-2027/"
+    }
+   ],
+   "id": "6850f34996",
+   "verificado": true
+  },
+  {
+   "titulo": "Qué se sabe de la alerta por crecida del Río de la Plata en la Ciudad hoy: las recomendaciones oficiales para moverse con precaución",
+   "url": "https://www.lanacion.com.ar/sociedad/que-se-sabe-de-la-alerta-por-crecida-del-rio-de-la-plata-en-la-ciudad-hoy-las-recomendaciones-nid03122026/",
+   "dominio": "lanacion.com.ar",
+   "clase": "prensa",
+   "fecha": "2026-12-03",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.ar",
+     "clase": "prensa",
+     "url": "https://www.lanacion.com.ar/sociedad/que-se-sabe-de-la-alerta-por-crecida-del-rio-de-la-plata-en-la-ciudad-hoy-las-recomendaciones-nid03122026/"
+    }
+   ],
+   "id": "404e687c67",
+   "verificado": true
+  },
+  {
+   "titulo": "El regreso de la Hidrovía Amazónica: Perú relanza el proyecto con otro nombre, pero manteniendo el cuestionado dragado de los ríos",
+   "url": "https://es.mongabay.com/2026/12/regreso-hidrovia-amazonica-peru-relanza-proyecto-otro-nombre-cuestionado-dragado-rios/",
+   "dominio": "es.mongabay.com",
+   "clase": "prensa",
+   "fecha": "2026-12-03",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "es.mongabay.com",
+     "clase": "prensa",
+     "url": "https://es.mongabay.com/2026/12/regreso-hidrovia-amazonica-peru-relanza-proyecto-otro-nombre-cuestionado-dragado-rios/"
+    }
+   ],
+   "id": "6b5c79d360",
+   "verificado": true
+  },
   {
    "titulo": "SENAD CAPTURA A MUJER CON MÁS DE 10 KILOS DE MARIHUANA PREMIUM DESTINADA AL BRASIL",
    "url": "https://senad.gov.py/senad-captura-a-mujer-con-mas-de-10-kilos-de-marihuana-premium-destinada-al-brasil/",
@@ -1562,169 +1654,222 @@
    ],
    "id": "2408657fb0",
    "verificado": true
-  },
-  {
-   "titulo": "En la costa brasileña incautan 73 kilos de drogas en capullo enviados desde Paraguay",
-   "url": "http://www.lanacion.com.py/pais/2026/11/18/en-la-costa-brasilena-incautan-73-kilos-de-drogas-en-capullo-enviados-desde-paraguay/",
-   "dominio": "lanacion.com.py",
-   "clase": "prensa",
-   "fecha": "2026-11-18",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": {
-    "valor": 73.0,
-    "unidad": "kilos"
-   },
-   "puntaje": 6,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "lanacion.com.py",
-     "clase": "prensa",
-     "url": "http://www.lanacion.com.py/pais/2026/11/18/en-la-costa-brasilena-incautan-73-kilos-de-drogas-en-capullo-enviados-desde-paraguay/"
-    }
-   ],
-   "id": "a5cc75c07f",
-   "verificado": true
-  },
-  {
-   "titulo": "El INA anticipa un nuevo repunte del río Paraná en Corrientes",
-   "url": "https://www.diarioepoca.com/1395496-el-ina-anticipa-un-nuevo-repunte-del-rio-parana-en-corrientes?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "clase": "prensa",
-   "fecha": "2026-11-18",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [
-    "Corrientes",
-    "Reconquista",
-    "Santa Fe"
-   ],
-   "ubicacion": [
-    -27.47,
-    -58.83
-   ],
-   "zona": "z5",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "diarioepoca.com",
-     "clase": "prensa",
-     "url": "https://www.diarioepoca.com/1395496-el-ina-anticipa-un-nuevo-repunte-del-rio-parana-en-corrientes?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed"
-    }
-   ],
-   "id": "bcf74486f0",
-   "verificado": false
-  },
-  {
-   "titulo": "PF prende seis por contrabando e apreende R$ 600 mil em Ponta Porã",
-   "url": "https://correiodoestado.com.br/cidades/2026/11/18/pf-prende-seis-por-contrabando-e-apreende-r-600-mil-em-ponta-pora.html",
-   "dominio": "correiodoestado.com.br",
-   "clase": "prensa",
-   "fecha": "2026-11-18",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ]
-   ],
-   "lugares": [
-    "Ponta Porã"
-   ],
-   "ubicacion": [
-    -22.54,
-    -55.73
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "correiodoestado.com.br",
-     "clase": "prensa",
-     "url": "https://correiodoestado.com.br/cidades/2026/11/18/pf-prende-seis-por-contrabando-e-apreende-r-600-mil-em-ponta-pora.html"
-    }
-   ],
-   "id": "a35691540e",
-   "verificado": true
-  },
-  {
-   "titulo": "Se cayó la sesión especial en Diputados: ¿cuándo podrían tratarse los proyectos?",
-   "url": "https://www.pagina12.com.ar/2026/11/18/se-cayo-la-sesion-especial-en-diputados-cuando-podrian-tratarse-los-proyectos/",
-   "dominio": "pagina12.com.ar",
-   "clase": "prensa",
-   "fecha": "2026-11-18",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "pagina12.com.ar",
-     "clase": "prensa",
-     "url": "https://www.pagina12.com.ar/2026/11/18/se-cayo-la-sesion-especial-en-diputados-cuando-podrian-tratarse-los-proyectos/"
-    }
-   ],
-   "id": "e60d7d1bfa",
-   "verificado": true
-  },
-  {
-   "titulo": "Prefectura rescató a dos perros atrapados por la inundación",
-   "url": "https://www.diarioepoca.com/1395519-prefectura-rescato-a-dos-perros-atrapados-por-la-inundacion?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "clase": "prensa",
-   "fecha": "2026-11-18",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "diarioepoca.com",
-     "clase": "prensa",
-     "url": "https://www.diarioepoca.com/1395519-prefectura-rescato-a-dos-perros-atrapados-por-la-inundacion?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed"
-    }
-   ],
-   "id": "380562d5f7",
-   "verificado": false
   }
  ],
  "sin_tipo": [
+  {
+   "titulo": "Zárate se desentiende de la colocación de fondos de Itaipú en Ueno y apunta a la Dirección Financiera",
+   "url": "https://www.abc.com.py/politica/2026/12/03/zarate-se-desentiende-sobre-la-colocacion-de-fondos-de-itaipu-en-ueno-y-apunta-a-la-direccion-financiera/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Zárate",
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Yacyretá: evocan 53 años del  Tratado publicitando la buena producción en el 2026",
+   "url": "https://www.abc.com.py/economia/2026/12/03/yacyreta-a-53-anos-del-tratado-en-11-meses-ya-genero-mas-que-en-todo-2025/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Yacyretá"
+   ]
+  },
+  {
+   "titulo": "Agua rojiza y cortes constantes: vecinos del Área 6 exigen solución a Itaipú",
+   "url": "https://www.abc.com.py/este/2026/12/03/agua-rojiza-y-cortes-constantes-vecinos-del-area-6-exigen-solucion-a-itaipu/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Fiscalía recupera parte de barandas de seguridad hurtadas de la Costanera de Encarnación",
+   "url": "https://www.abc.com.py/policiales/2026/12/03/fiscalia-recupera-parte-de-barandas-de-seguridad-hurtadas-de-la-costanera-de-encarnacion/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Encarnación"
+   ]
+  },
+  {
+   "titulo": "Imputan a uno de los supuestos autores del asalto donde dejaron una bala en el bolsillo de la víctima",
+   "url": "http://www.lanacion.com.py/pais/2026/12/03/imputan-a-uno-de-los-supuestos-autores-del-asalto-donde-dejaron-una-bala-en-el-bolsillo-de-la-victima/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Hernandarias"
+   ]
+  },
+  {
+   "titulo": "Alliana anuncia que duplicará maquinaria del MOPC para mantenimiento de rutas",
+   "url": "http://www.lanacion.com.py/negocios/2026/12/03/alliana-anuncia-que-duplicara-maquinaria-del-mopc-para-mantenimiento-de-rutas/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Itaipú y Tesãi entregan equipos médicos a 25 unidades de salud de Caazapá",
+   "url": "http://www.lanacion.com.py/pais/2026/12/03/itaipu-y-tesai-entregan-equipos-medicos-a-25-unidades-de-salud-de-caazapa/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Viaducto del Km 10 de Ciudad del Este registra un avance físico del 74,5 %",
+   "url": "http://www.lanacion.com.py/negocios/2026/12/03/viaducto-del-km-10-de-ciudad-del-este-registra-un-avance-fisico-del-745/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Ciudad del Este",
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Itaipú supera su producción de 2025 y proyecta cerrar el año con más de 81 millones de MWh",
+   "url": "http://www.lanacion.com.py/negocios/2026/12/03/itaipu-supera-su-produccion-de-2025-y-proyecta-cerrar-el-ano-con-mas-de-81-millones-de-mwh/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Más de 7.000 policías reforzarán la seguridad durante el fin de semana largo en Paraguay",
+   "url": "http://www.lanacion.com.py/pais/2026/12/03/mas-de-7000-policias-reforzaran-la-seguridad-durante-el-fin-de-semana-largo-en-paraguay/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Gobierno destinará USD 40 millones de Itaipú para comprar medicamentos",
+   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/03/gobierno-destinara-usd-40-millones-de-itaipu-para-comprar-medicamentos/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "SP: batida de caminhão com carros na Dutra deixa cinco mortos",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-batida-de-caminhao-com-carros-na-dutra-deixa-cinco-mortos",
+   "dominio": "agenciabrasil.ebc.com.br",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "SENAD DESTRUYE CULTIVOS DE MARIHUANA EQUIVALENTES A 18 TONELADAS EN CERRO CORÁ",
+   "url": "https://senad.gov.py/senad-destruye-cultivos-de-marihuana-equivalentes-a-18-toneladas-en-cerro-cora/",
+   "dominio": "senad.gov.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Pedro Juan Caballero"
+   ]
+  },
+  {
+   "titulo": "Refuerzan el servicio eléctrico de Iguazú ante el inicio de la temporada alta",
+   "url": "https://www.primeraedicion.com.ar/nota/101166089/puerto-iguazu-cortes-luz-operativo-emergencia-energia-misiones/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Puerto Iguazú"
+   ]
+  },
+  {
+   "titulo": "Atropelló a un motociclista y escapó: conductor buscado en Posadas",
+   "url": "https://www.primeraedicion.com.ar/nota/101166030/atropello-a-un-motociclista-y-escapo-conductor-buscado-en-posadas/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Corrientes: identificaron a tres sospechosos por el asalto y la tortura a un estanciero",
+   "url": "https://www.primeraedicion.com.ar/nota/101165966/corrientes-identificaron-a-tres-sospechosos-por-el-asalto-y-la-tortura-a-un-estanciero/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "Valdés propuso a Adrián Luna Vázquez como nuevo Fiscal de Estado",
+   "url": "https://www.diarioepoca.com/1396800-valdes-propuso-a-adrian-luna-vazquez-como-nuevo-fiscal-de-estado?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "Zacarías Irún sobre designación de Zarate: “El más indicado para ser director porque viene del pulmón de Itaipú”",
+   "url": "https://www.abc.com.py/politica/2026/12/03/zacarias-irun-sobre-designacion-de-zarate-el-mas-indicado-para-ser-director-porque-viene-del-pulmon-de-itaipu/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Zárate",
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Itaipú y Ueno Bank: Hugo Zárate debería estar preso, afirma Canese",
+   "url": "https://www.abc.com.py/economia/2026/12/03/itaipu-y-ueno-bank-zarate-deberia-estar-preso-afirma-canese/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Zárate",
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Itaipú ordena auditoría por Ueno: Zárate, el director que firmó la habilitación, bajo la lupa",
+   "url": "https://www.abc.com.py/economia/2026/12/03/itaipu-ordena-auditoria-por-ueno-zarate-el-director-que-firmo-la-habilitacion-bajo-la-lupa/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Zárate",
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Menos de 48 horas após abertura, aduana na fronteira entre Brasil e Argentina registra apreensões de vapes, cabelo humano e 28 caixas de vinho",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/02/menos-de-48-horas-apos-abertura-aduana-apreensao.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-02",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Itaipu abre auditoria especial para investigar aplicação de R$ 1 bilhão no Ueno Bank, banco que teve operações suspensas no Paraguai",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/02/itaipu-abre-auditoria-especial-ueno-bank.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-02",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Cigarros eletrônicos, cabelo humano e sucatas: veja o que foi apreendido em menos de 24 horas após abertura da nova aduana na fronteira entre Brasil e Argentina",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/02/cigarros-eletronicos-cabelo-humano-apreendido-nova-aduana-brasil-e-argentina.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-02",
+   "lugares": [
+    "Foz do Iguaçu",
+    "Puerto Iguazú"
+   ]
+  },
   {
    "titulo": "Directores de Itaipú comparecerán ante el Senado en medio de dudas sobre Hugo Zárate",
    "url": "https://www.abc.com.py/politica/2026/12/02/directores-de-itaipu-compareceran-ante-el-senado-en-medio-de-dudas-sobre-hugo-zarate/",
@@ -1780,16 +1925,6 @@
    ]
   },
   {
-   "titulo": "Cigarros eletrônicos, cabelo humano e sucatas: veja o que foi apreendido em menos de 24 horas após abertura da nova aduana na fronteira entre Brasil e Argentina",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/02/cigarros-eletronicos-cabelo-humano-apreendido-nova-aduana-brasil-e-argentina.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-02",
-   "lugares": [
-    "Foz do Iguaçu",
-    "Puerto Iguazú"
-   ]
-  },
-  {
    "titulo": "Robaron bicicletas y materiales de construcción, los vendieron y terminaron bajo investigación: hay un detenido",
    "url": "https://misionesonline.net/2026/12/02/robaron-bicicletas-y-materiales-de-construccion/",
    "dominio": "misionesonline.net",
@@ -1814,15 +1949,6 @@
    "fecha": "2026-12-01",
    "lugares": [
     "Hernandarias"
-   ]
-  },
-  {
-   "titulo": "Piden que un fiscal de Asunción investigue denuncia contra la gestión del gobernador Méndez",
-   "url": "https://www.abc.com.py/nacionales/chaco/2026/12/01/piden-que-un-fiscal-de-asuncion-investigue-denuncia-contra-la-gestion-del-gobernador-mendez/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Asunción"
    ]
   },
   {
@@ -1860,6 +1986,15 @@
    "fecha": "2026-12-01",
    "lugares": [
     "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Piden que un fiscal de Asunción investigue denuncia contra la gestión del gobernador Méndez",
+   "url": "https://www.abc.com.py/nacionales/chaco/2026/12/01/piden-que-un-fiscal-de-asuncion-investigue-denuncia-contra-la-gestion-del-gobernador-mendez/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-01",
+   "lugares": [
+    "Asunción"
    ]
   },
   {
@@ -2595,208 +2730,6 @@
    "fecha": "2026-11-27",
    "lugares": [
     "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Plantean pedidos de informes sobre lista de funcionarios de Itaipú y Yacyretá",
-   "url": "http://www.lanacion.com.py/politica/2026/11/26/plantean-pedidos-de-informes-sobre-lista-de-funcionarios-de-itaipu-y-yacyreta/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Itaipú",
-    "Yacyretá"
-   ]
-  },
-  {
-   "titulo": "Super El Niño é o primeiro de uma série, alerta climatologista",
-   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/super-el-nino-e-o-primeiro-de-uma-serie-alerta-climatologista",
-   "dominio": "agenciabrasil.ebc.com.br",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Itaipú garantiza sus compromisos financieros pese a fondos retenidos en ueno bank",
-   "url": "https://www.pontaporainforma.com.br/itaipu-garantiza-sus-compromisos-finan/",
-   "dominio": "pontaporainforma.com.br",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Insólito: reportan un cerdo muerto flotando en la costanera posadeña",
-   "url": "https://www.primeraedicion.com.ar/nota/101164054/insolito-reportan-un-cerdo-muerto-flotando-en-la-costanera-posadena/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Allanaron casa de mujer que tenía un \"kiosco\" de cocaína",
-   "url": "https://www.diarioepoca.com/1396228-allanaron-casa-de-mujer-que-tenia-un-kiosco-de-cocaina?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "VÍDEO: Passarela das Cataratas é interditada após vazão aumentar seis vezes no Paraná",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/26/video-passarela-das-cataratas-e-interditada-parana.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-11-26",
-   "lugares": [
-    "Foz do Iguaçu"
-   ]
-  },
-  {
-   "titulo": "Vídeo: desmantelan foco de distribución de drogas en la ciudad de Alberdi",
-   "url": "https://www.abc.com.py/policiales/2026/11/26/desmantelan-un-foco-de-distribucion-de-drogas-en-la-ciudad-de-alberdi/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-26",
-   "lugares": [
-    "Alberdi"
-   ]
-  },
-  {
-   "titulo": "Denuncian ante la fiscala General a fiscales de CDE por irregularidades en  una causa penal",
-   "url": "http://www.lanacion.com.py/judiciales/2026/11/26/denuncian-ante-la-fiscala-general-a-fiscales-de-cde-por-irregularidades-en-una-causa-penal/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-26",
-   "lugares": [
-    "Ciudad del Este",
-    "Alto Paraná"
-   ]
-  },
-  {
-   "titulo": "LN PM: edición del 26 de noviembre",
-   "url": "http://www.lanacion.com.py/tapa-lnpm/2026/11/26/ln-pm-edicion-del-26-de-noviembre/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-26",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Ponta Porã: Palestra sobre prevenção ao suicídio reúne Policiais Militares do 4º BPM em Ponta Porã",
-   "url": "https://www.pontaporainforma.com.br/palestra-sobre-prevencao-ao-suicidio/",
-   "dominio": "pontaporainforma.com.br",
-   "fecha": "2026-11-26",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Concepción: río Paraguay empieza a inundar la isla Chaco’i y piden asistencia",
-   "url": "https://www.abc.com.py/clima/2026/11/26/concepcion-rio-paraguay-empieza-a-inundar-la-isla-chacoi-y-piden-asistencia/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-26",
-   "lugares": [
-    "Concepción"
-   ]
-  },
-  {
-   "titulo": "Itaipú en Ueno: Zárate dijo que la regla de cinco años no se expuso al directorio y mostrará documentos solo a la Justicia",
-   "url": "https://www.abc.com.py/economia/2026/11/25/itaipu-en-ueno-zarate-dijo-que-la-regla-de-cinco-anos-no-se-expuso-al-directorio-y-mostrara-documentos-solo-a-la-justicia/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-26",
-   "lugares": [
-    "Zárate",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Itaipú busca recuperar millonarios depósitos atrapados en Ueno Bank",
-   "url": "http://www.lanacion.com.py/politica/2026/11/26/itaipu-busca-recuperar-millonarios-depositos-atrapados-en-ueno-bank/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-26",
-   "lugares": [
-    "Zárate",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Rio Dourados transborda e deixa famílias desabrigadas em Fátima do Sul",
-   "url": "https://correiodoestado.com.br/cidades/2026/11/26/rio-dourados-transborda-e-deixa-familias-desabrigadas-em-fatima-do-sul.html",
-   "dominio": "correiodoestado.com.br",
-   "fecha": "2026-11-26",
-   "lugares": [
-    "Dourados"
-   ]
-  },
-  {
-   "titulo": "Turistas que desisten y reservas canceladas: el costo de las demoras en el Tancredo Neves",
-   "url": "https://www.primeraedicion.com.ar/nota/101164023/puente-tancredo-neves-demoras-impacto-economico-turismo-iguazu/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-11-26",
-   "lugares": [
-    "Foz do Iguaçu",
-    "Puerto Iguazú"
-   ]
-  },
-  {
-   "titulo": "Argentina y Paraguay volvieron a poner el proyecto de la represa de Corpus en la agenda bilateral",
-   "url": "https://www.primeraedicion.com.ar/nota/101164013/argentina-paraguay-represa-corpus-agenda-bilateral/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-11-26",
-   "lugares": []
-  },
-  {
-   "titulo": "Itaipú: equipos técnicos vuelven a la mesa para negociar Anexo C",
-   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/11/26/itaipu-equipos-tecnicos-vuelven-a-la-mesa-para-negociar-anexo-c/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-26",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Rio Paraguai tem alta atípica e atinge maior nível em 18 meses",
-   "url": "https://correiodoestado.com.br/cidades/2026/11/26/rio-paraguai-tem-alta-atipica-e-atinge-maior-nivel-em-18-meses.html",
-   "dominio": "correiodoestado.com.br",
-   "fecha": "2026-11-26",
-   "lugares": [
-    "Porto Murtinho"
-   ]
-  },
-  {
-   "titulo": "Homem que matou radialista em São Paulo é preso em Dourados",
-   "url": "https://correiodoestado.com.br/cidades/2026/11/26/dourados-foragido-30-anos-radialista-sao-paulo.html",
-   "dominio": "correiodoestado.com.br",
-   "fecha": "2026-11-26",
-   "lugares": [
-    "Dourados"
-   ]
-  },
-  {
-   "titulo": "Itaipu se transforma em polo de inovação e atrai milhares para festival de tecnologia e empreendedorismo",
-   "url": "https://www.pontaporainforma.com.br/itaipu-se-transforma-em-polo-de-inovacao-e-atrai-milhares-para-festival-de-tecnologia-e-empreendedorismo/",
-   "dominio": "pontaporainforma.com.br",
-   "fecha": "2026-11-26",
-   "lugares": [
-    "Foz do Iguaçu",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Meio ambiente: Imasul mostra níveis de emergência nos rios Aquidauana, Miranda e Dourados",
-   "url": "https://www.pontaporainforma.com.br/imasul-mostra-niveis-de-emergencia-nos/",
-   "dominio": "pontaporainforma.com.br",
-   "fecha": "2026-11-26",
-   "lugares": [
-    "Dourados"
-   ]
-  },
-  {
-   "titulo": "La modernización del aeropuerto busca potenciar el desarrollo económico y turístico de Posadas",
-   "url": "https://misionesonline.net/2026/11/26/la-modernizacion-del-aeropuerto-busca-potenciar-el-desarrollo-economico-y-turistico-de-posadas/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-11-26",
-   "lugares": [
-    "Posadas"
    ]
   }
  ]
