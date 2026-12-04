@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-04T09:37:29Z",
+ "obtenido": "2026-12-04T20:42:39Z",
  "dias": 14,
  "fuentes": [
   {
@@ -7,14 +7,14 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 41,
+   "items": 38,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 91,
+   "items": 92,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -159,14 +159,14 @@
    "url": "https://www.npy.com.py/index.rss",
    "ok": true,
    "items": 18,
-   "candidatos": 0,
+   "candidatos": 2,
    "fallos_seguidos": 0
   },
   {
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 350,
+   "items": 363,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -177,14 +177,14 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 500: Internal Server Error",
-   "fallos_seguidos": 97
+   "fallos_seguidos": 98
   },
   {
    "dominio": "senad.gov.py",
    "url": "https://senad.gov.py/feed",
    "ok": true,
    "items": 10,
-   "candidatos": 2,
+   "candidatos": 3,
    "fallos_seguidos": 0
   },
   {
@@ -202,7 +202,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 3
+   "fallos_seguidos": 4
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -241,7 +241,7 @@
    "url": "https://www.primeraedicion.com.ar/feed/",
    "ok": true,
    "items": 20,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -256,7 +256,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 30,
+   "items": 24,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -273,7 +273,7 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 0,
+   "candidatos": 4,
    "fallos_seguidos": 0
   },
   {
@@ -287,6 +287,212 @@
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "SENAD INCAUTA CASI 100 KILOS DE MARIHUANA DESTINADOS AL MERCADO BRASILEÑO EN CIUDAD DEL ESTE",
+   "url": "https://senad.gov.py/senad-incauta-casi-100-kilos-de-marihuana-destinados-al-mercado-brasileno-en-ciudad-del-este/",
+   "dominio": "senad.gov.py",
+   "clase": "oficial",
+   "fecha": "2026-12-04",
+   "tipos": [
+    [
+     "decomiso",
+     "Decomiso o incautación"
+    ],
+    [
+     "estado",
+     "Operativo de una fuerza del Estado"
+    ]
+   ],
+   "lugares": [
+    "Ciudad del Este"
+   ],
+   "ubicacion": [
+    -25.51,
+    -54.61
+   ],
+   "zona": "z4",
+   "cantidad": {
+    "valor": 100.0,
+    "unidad": "kilos"
+   },
+   "puntaje": 8,
+   "rio": false,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "senad.gov.py",
+     "clase": "oficial",
+     "url": "https://senad.gov.py/senad-incauta-casi-100-kilos-de-marihuana-destinados-al-mercado-brasileno-en-ciudad-del-este/"
+    }
+   ],
+   "id": "951ee34875",
+   "verificado": true
+  },
+  {
+   "titulo": "Video: Asunción en “alerta naranja” por crecida del río Paraguay",
+   "url": "https://www.abc.com.py/nacionales/2026/12/04/video-asuncion-en-alerta-naranja-por-crecida-del-rio-paraguay/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-04",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/nacionales/2026/12/04/video-asuncion-en-alerta-naranja-por-crecida-del-rio-paraguay/"
+    }
+   ],
+   "id": "3b0837aa11",
+   "verificado": true
+  },
+  {
+   "titulo": "Asunción declara alerta naranja por crecida del río Paraguay y prevé 3.000 familias afectadas",
+   "url": "https://www.npy.com.py/noticias/nacionales/asuncion-declara-alerta-naranja-por-crecida-del-rio-paraguay-y-preve-3-000-familias-afectadas",
+   "dominio": "npy.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-04",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "npy.com.py",
+     "clase": "prensa",
+     "url": "https://www.npy.com.py/noticias/nacionales/asuncion-declara-alerta-naranja-por-crecida-del-rio-paraguay-y-preve-3-000-familias-afectadas"
+    }
+   ],
+   "id": "25306c22a1",
+   "verificado": true
+  },
+  {
+   "titulo": "Crecida del río Paraguay deja a Asunción al borde de la alerta roja y amenaza a 3.000 familias",
+   "url": "https://www.abc.com.py/nacionales/2026/12/04/crecida-del-rio-paraguay-deja-a-asuncion-al-borde-de-la-alerta-roja-y-amenaza-a-3000-familias/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-04",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/nacionales/2026/12/04/crecida-del-rio-paraguay-deja-a-asuncion-al-borde-de-la-alerta-roja-y-amenaza-a-3000-familias/"
+    }
+   ],
+   "id": "a85534ea0f",
+   "verificado": true
+  },
+  {
+   "titulo": "Vídeo: el nivel del río Paraguay subió 23 centímetros en un solo día en Asunción",
+   "url": "https://www.abc.com.py/clima/2026/12/04/video-el-nivel-del-rio-paraguay-subio-23-centimetros-en-un-solo-dia-en-asuncion/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-04",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/clima/2026/12/04/video-el-nivel-del-rio-paraguay-subio-23-centimetros-en-un-solo-dia-en-asuncion/"
+    }
+   ],
+   "id": "dea175b415",
+   "verificado": true
+  },
+  {
+   "titulo": "Crecida del río Paraguay: SEN habilita albergue en Costanera Norte y pide evacuar antes de perder bienes",
+   "url": "https://www.abc.com.py/nacionales/2026/12/04/crecida-del-rio-paraguay-sen-habilita-albergue-en-costanera-norte-y-pide-evacuar-antes-de-perder-bienes/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-04",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/nacionales/2026/12/04/crecida-del-rio-paraguay-sen-habilita-albergue-en-costanera-norte-y-pide-evacuar-antes-de-perder-bienes/"
+    }
+   ],
+   "id": "41ad61b941",
+   "verificado": true
+  },
   {
    "titulo": "Prefectura secuestró más de dos toneladas de marihuana en Misiones",
    "url": "https://www.primeraedicion.com.ar/nota/101166192/prefectura-secuestro-mas-de-dos-toneladas-de-marihuana-en-misiones/",
@@ -1518,6 +1724,185 @@
  ],
  "sin_tipo": [
   {
+   "titulo": "Plata de Itaipú en Paraguay saltó 45% en seis meses y llega a US$ 778 millones",
+   "url": "https://www.abc.com.py/economia/2026/12/04/plata-de-itaipu-en-paraguay-salto-45-en-seis-meses-y-llega-a-us-778-millones/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Itaipú: Estado paraguayo recibió US$ 30 millones menos por cesión de energía",
+   "url": "https://www.abc.com.py/economia/2026/12/04/itaipu-estado-paraguayo-recibio-us-30-millones-menos-por-cesion-de-energia/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Exdirector de Yacyretá, Enrique Cáceres, fue sepultado en Lambaré",
+   "url": "https://www.abc.com.py/nacionales/2026/12/04/exdirector-de-yacyreta-enrique-caceres-fue-sepultado-en-lambare/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Yacyretá"
+   ]
+  },
+  {
+   "titulo": "Llegan más de 600 migrantes este viernes a Canarias (España) en siete barcazas",
+   "url": "https://www.abc.com.py/internacionales/2026/12/04/llegan-mas-de-600-migrantes-este-viernes-a-canarias-espana-en-siete-barcazas/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-04",
+   "lugares": []
+  },
+  {
+   "titulo": "Ueno Bank: diputado denuncia a Justo Zacarías y a exdirectivos de Itaipú",
+   "url": "https://www.abc.com.py/politica/2026/12/04/ueno-bank-diputado-denuncia-a-justo-zacarias-y-a-exdirectivos-de-itaipu/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Itaipú transfirió USD 419 millones al Estado y a la Ande hasta noviembre",
+   "url": "http://www.lanacion.com.py/negocios/2026/12/04/itaipu-transfirio-usd-419-millones-al-estado-y-a-la-ande-hasta-noviembre/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "LN PM: edición del 4 de diciembre",
+   "url": "http://www.lanacion.com.py/tapa-lnpm/2026/12/04/ln-pm-edicion-del-4-de-diciembre/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Parque Costero de Villa Hayes alcanza 37 % de avance y completa sus muros de contención",
+   "url": "http://www.lanacion.com.py/negocios/2026/12/04/parque-costero-de-villa-hayes-alcanza-37-de-avance-y-completa-sus-muros-de-contencion/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Villa Hayes"
+   ]
+  },
+  {
+   "titulo": "Alliana y Lula acuerdan reunión en Brasilia para avanzar sobre tarifa de Itaipú y Anexo C",
+   "url": "http://www.lanacion.com.py/politica/2026/12/04/alliana-y-lula-acuerdan-reunion-en-brasilia-para-avanzar-sobre-tarifa-de-itaipu-y-anexo-c/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Autos, camionetas y un ómnibus: Yacyretá prepara el remate de 25 vehículos",
+   "url": "http://www.lanacion.com.py/pais/2026/12/04/autos-camionetas-y-un-omnibus-yacyreta-prepara-el-remate-de-25-vehiculos/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Asunción",
+    "Yacyretá"
+   ]
+  },
+  {
+   "titulo": "Lula e presidente do Paraguai dão prioridade a acordo de Itaipu",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu",
+   "dominio": "agenciabrasil.ebc.com.br",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "SENAD INTERVIENE FOCO DE VENTA DE DROGAS EN ENCARNACIÓN",
+   "url": "https://senad.gov.py/senad-interviene-foco-de-venta-de-drogas-en-encarnacion/",
+   "dominio": "senad.gov.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Encarnación"
+   ]
+  },
+  {
+   "titulo": "Lula e presidente do Paraguai priorizam acordo sobre Itaipu durante Cúpula do Mercosul",
+   "url": "https://www.pontaporainforma.com.br/lula-e-presidente-do-paraguai-itaipu/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Policial penal é suspeito de liderar organização criminosa que transportava drogas do Paraná para São Paulo",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/04/policial-penal-e-suspeito-de-liderar-organizacao-criminosa.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Galhadas, peles de veado e carne de cordeiro in natura são apreendidas na nova aduana na fronteira entre Brasil e Argentina; VÍDEO",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/04/galhadas-peles-de-veado-apreensoes-nova-aduana-brasil-argentina-video.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Posadas | Detuvieron a una mujer acusada de golpear a su hija de 14 años en barrio Fátima",
+   "url": "https://misionesonline.net/2026/12/04/posadas-detuvieron-a-una-mujer-acusada-de-golpear-a-su-hija-de-14-anos-en-barrio-fatima/",
+   "dominio": "misionesonline.net",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Verano 2027: cuánto necesita una familia para pasar unos días en Puerto Iguazú",
+   "url": "https://www.primeraedicion.com.ar/nota/101166454/verano-2027-cuanto-cuesta-vacacionar-iguazu-familia/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Puerto Iguazú"
+   ]
+  },
+  {
+   "titulo": "Iguazú: el turismo extranjero sostiene la actividad, pero no a todos por igual",
+   "url": "https://www.primeraedicion.com.ar/nota/101166450/turismo-iguazu-extranjeros-ocupacion-hotelera-caida-visitante-argentino/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Puerto Iguazú"
+   ]
+  },
+  {
+   "titulo": "¿Por qué sube el río Paraguay en Asunción? Esto dice la ANNP",
+   "url": "https://www.abc.com.py/clima/2026/12/04/por-que-sube-el-rio-paraguay-en-asuncion-esto-dice-la-annp/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Paraguay y Brasil acuerdan retomar este mes las negociaciones sobre Itaipú y el Anexo C",
+   "url": "https://www.abc.com.py/nacionales/2026/12/04/paraguay-y-brasil-acuerdan-retomar-este-mes-en-brasilia-las-negociaciones-sobre-itaipu-y-el-anexo-c/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
    "titulo": "Itaipú prevé producir más de 81 millones de MWh este año",
    "url": "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/04/itaipu-preve-producir-mas-de-81-millones-de-mwh-este-ano/",
    "dominio": "lanacion.com.py",
@@ -1561,6 +1946,15 @@
    "fecha": "2026-12-03",
    "lugares": [
     "Encarnación"
+   ]
+  },
+  {
+   "titulo": "SENAD DESTRUYE CULTIVOS DE MARIHUANA EQUIVALENTES A 18 TONELADAS EN CERRO CORÁ",
+   "url": "https://senad.gov.py/senad-destruye-cultivos-de-marihuana-equivalentes-a-18-toneladas-en-cerro-cora/",
+   "dominio": "senad.gov.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Pedro Juan Caballero"
    ]
   },
   {
@@ -1615,15 +2009,6 @@
    "fecha": "2026-12-03",
    "lugares": [
     "Itaipú"
-   ]
-  },
-  {
-   "titulo": "SENAD DESTRUYE CULTIVOS DE MARIHUANA EQUIVALENTES A 18 TONELADAS EN CERRO CORÁ",
-   "url": "https://senad.gov.py/senad-destruye-cultivos-de-marihuana-equivalentes-a-18-toneladas-en-cerro-cora/",
-   "dominio": "senad.gov.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Pedro Juan Caballero"
    ]
   },
   {
@@ -2422,180 +2807,6 @@
    "fecha": "2026-11-28",
    "lugares": [
     "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Sorprendieron a cuatro hombres cazando en un campo y secuestraron tres armas",
-   "url": "https://www.diarioepoca.com/1396363-sorprendieron-a-cuatro-hombres-cazando-en-un-campo-y-secuestraron-tres-armas?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-11-28",
-   "lugares": [
-    "Paso de los Libres"
-   ]
-  },
-  {
-   "titulo": "Un vecino persiguió y retuvo a un presunto ladrón que robó una bicicleta",
-   "url": "https://www.diarioepoca.com/1396359-un-vecino-persiguio-y-retuvo-a-un-presunto-ladron-que-robo-una-bicicleta?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-11-28",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Dos allanamientos terminaron con el secuestro de bicicletas, motos y cocaína",
-   "url": "https://www.diarioepoca.com/1396357-dos-allanamientos-terminaron-con-el-secuestro-de-bicicletas-motos-y-cocaina?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-11-28",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "La paradoja del Mercosur: por qué un “hub” privado de Taiwán en Paraguay es la llave para destrabar el comercio con el Río de la Plata",
-   "url": "https://www.infobae.com/opinion/2026/11/28/la-paradoja-del-mercosur-por-que-un-hub-privado-de-taiwan-en-paraguay-es-la-llave-para-destrabar-el-comercio-con-el-rio-de-la-plata/",
-   "dominio": "infobae.com",
-   "fecha": "2026-11-28",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "PF apreende armamento de grosso calibre em Ponta Porã",
-   "url": "https://www.pontaporainforma.com.br/pf-apreende-armamento-de-grosso-calibre-em-ponta-pora/",
-   "dominio": "pontaporainforma.com.br",
-   "fecha": "2026-11-28",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "El río Paraná vuelve a crecer en Itatí y ya supera los 6,20 metros",
-   "url": "https://www.diarioepoca.com/1396331-el-rio-parana-vuelve-a-crecer-en-itati-y-ya-supera-los-620-metros?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-11-28",
-   "lugares": []
-  },
-  {
-   "titulo": "PMs do 4º BPM de Ponta Porã recebem medalhas de prata e ouro por 20 e 30 anos de serviços prestados",
-   "url": "https://www.pontaporainforma.com.br/pms-do-4o-bpm-de-ponta-pora-recebem-medalhas-de-prata-e-ouro-por-20-e-30-anos-de-servicos-prestados/",
-   "dominio": "pontaporainforma.com.br",
-   "fecha": "2026-11-28",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Palestra sobre prevenção ao suicídio reúne Policiais Militares do 4º BPM em Ponta Porã",
-   "url": "https://www.pontaporainforma.com.br/palestra-sobre-prevencao-ao-suicidio-reune-policiais-militares-do-4o-bpm-em-ponta-pora/",
-   "dominio": "pontaporainforma.com.br",
-   "fecha": "2026-11-28",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Agricultor ameaça funcionários de companhia de energia do Paraná; oscilação no abastecimento gera revolta entre produtores rurais",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/27/agricultor-ameaca-copel-oscilacao-abastecimento-revolta-produtores-rurais.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Foz do Iguaçu"
-   ]
-  },
-  {
-   "titulo": "Aluno de 12 anos agride professora com socos após se recusar a fazer atividade em escola no Paraná",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/27/aluno-agride-professora.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Foz do Iguaçu",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "La Virgen de los Pobres de Itacuá: una aparición que sigue guiando a miles de devotos hasta la orilla del río Paraná",
-   "url": "https://www.abc.com.py/viajes/2026/11/27/la-virgen-de-los-pobres-de-itacua-una-aparicion-que-sigue-guiando-a-miles-de-devotos-hasta-la-orilla-del-rio-parana/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-27",
-   "lugares": []
-  },
-  {
-   "titulo": "Itaipú asegura que las obras no pararán, pero la salida para financiarlas sigue en estudio",
-   "url": "https://www.abc.com.py/economia/2026/11/27/itaipu-asegura-que-las-obras-no-pararan-pero-la-salida-para-financiarlas-sigue-en-estudio/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "El río Paraná se acerca a los 5 metros en el puerto de Ayolas",
-   "url": "https://www.abc.com.py/clima/2026/11/27/el-rio-parana-se-acerca-a-los-5-metros-en-el-puerto-de-ayolas/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Ayolas"
-   ]
-  },
-  {
-   "titulo": "Cuerpo hallado en el río Paraguay es del joven desaparecido en Ñemby",
-   "url": "http://www.lanacion.com.py/pais/2026/11/27/cuerpo-hallado-en-el-rio-paraguay-es-del-joven-desaparecido-en-nemby/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-27",
-   "lugares": []
-  },
-  {
-   "titulo": "Itaipú niega pedido de adelanto de royalties y aclara que solvencia no está comprometida",
-   "url": "http://www.lanacion.com.py/negocios/2026/11/27/itaipu-niega-pedido-de-adelanto-de-royalties-y-aclara-que-solvencia-no-esta-comprometida/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Veda pesquera: retiran redes y espineles de aguas del río Paraná",
-   "url": "https://www.abc.com.py/economia/2026/11/27/veda-pesquera-retiran-redes-y-espineles-de-aguas-del-rio-parana/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-27",
-   "lugares": []
-  },
-  {
-   "titulo": "Ministro Riquelme asegura que Paraguay adoptará “posturas patrióticas” en negociación por Itaipú",
-   "url": "http://www.lanacion.com.py/politica/2026/11/27/ministro-riquelme-asegura-que-paraguay-adoptara-posturas-patrioticas-en-negociacion-por-itaipu/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Hallan vehículo abandonado en la vía pública, chaleco antibalas y pasamontañas",
-   "url": "http://www.lanacion.com.py/pais/2026/11/27/hallan-vehiculo-abandonado-en-la-via-publica-chaleco-antibalas-y-pasamontanas/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Ciudad del Este"
-   ]
-  },
-  {
-   "titulo": "Itaipú garantiza sus compromisos financieros pese a fondos inmovilizados en Ueno",
-   "url": "http://www.lanacion.com.py/negocios/2026/11/27/itaipu-garantiza-sus-compromisos-financieros-pese-a-fondos-inmovilizados-en-ueno/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Zárate",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Ordenan la detención del exministro Carlos Fernández Valdovinos",
-   "url": "http://www.lanacion.com.py/judiciales/2026/11/27/ordenan-la-detencion-del-exministro-carlos-fernandez-valdovinos/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Itaipú"
    ]
   }
  ]
