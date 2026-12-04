@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-03T17:14:18Z",
+ "obtenido": "2026-12-04T09:37:29Z",
  "dias": 14,
  "fuentes": [
   {
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -62,8 +62,8 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 84,
-   "candidatos": 2,
+   "items": 91,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 338,
+   "items": 350,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -177,7 +177,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 500: Internal Server Error",
-   "fallos_seguidos": 96
+   "fallos_seguidos": 97
   },
   {
    "dominio": "senad.gov.py",
@@ -202,7 +202,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 2
+   "fallos_seguidos": 3
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -256,7 +256,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 28,
+   "items": 30,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -287,6 +287,48 @@
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "Prefectura secuestró más de dos toneladas de marihuana en Misiones",
+   "url": "https://www.primeraedicion.com.ar/nota/101166192/prefectura-secuestro-mas-de-dos-toneladas-de-marihuana-en-misiones/",
+   "dominio": "primeraedicion.com.ar",
+   "clase": "prensa",
+   "fecha": "2026-12-03",
+   "tipos": [
+    [
+     "decomiso",
+     "Decomiso o incautación"
+    ],
+    [
+     "detencion",
+     "Detención u operativo contra el crimen organizado"
+    ],
+    [
+     "estado",
+     "Operativo de una fuerza del Estado"
+    ]
+   ],
+   "lugares": [
+    "Misiones (ubicación imprecisa)"
+   ],
+   "ubicacion": [
+    -26.9,
+    -54.7
+   ],
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 8,
+   "rio": false,
+   "imprecisa": true,
+   "medios": [
+    {
+     "dominio": "primeraedicion.com.ar",
+     "clase": "prensa",
+     "url": "https://www.primeraedicion.com.ar/nota/101166192/prefectura-secuestro-mas-de-dos-toneladas-de-marihuana-en-misiones/"
+    }
+   ],
+   "id": "a87373f6ab",
+   "verificado": true
+  },
   {
    "titulo": "El Brete y Costa Sur: horarios, medidas de seguridad y actividades para disfrutar de las playas",
    "url": "https://www.primeraedicion.com.ar/nota/101166044/playas-posadas-el-brete-costa-sur-horarios-seguridad-verano-2027/",
@@ -1472,191 +1514,146 @@
    ],
    "id": "31462aade8",
    "verificado": true
-  },
-  {
-   "titulo": "Operativo antinarcótico desmantela presunto centro logístico criminal en Presidente Franco",
-   "url": "https://www.npy.com.py/noticias/nacionales/operativo-antinarcotico-desmantela-presunto-centro-logistico-criminal-en-presidente-franco",
-   "dominio": "npy.com.py",
-   "clase": "prensa",
-   "fecha": "2026-11-19",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ],
-    [
-     "detencion",
-     "Detención u operativo contra el crimen organizado"
-    ],
-    [
-     "estado",
-     "Operativo de una fuerza del Estado"
-    ]
-   ],
-   "lugares": [
-    "Presidente Franco"
-   ],
-   "ubicacion": [
-    -25.55,
-    -54.61
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 8,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "npy.com.py",
-     "clase": "prensa",
-     "url": "https://www.npy.com.py/noticias/nacionales/operativo-antinarcotico-desmantela-presunto-centro-logistico-criminal-en-presidente-franco"
-    }
-   ],
-   "id": "28c8624bc4",
-   "verificado": true
-  },
-  {
-   "titulo": "Imputaron a dos detenidos tras hallazgo de seis armas de fuego, silenciador y droga",
-   "url": "http://www.lanacion.com.py/pais/2026/11/19/imputaron-a-dos-detenidos-tras-hallazgo-de-seis-armas-de-fuego-silenciador-y-droga/",
-   "dominio": "lanacion.com.py",
-   "clase": "prensa",
-   "fecha": "2026-11-19",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ],
-    [
-     "detencion",
-     "Detención u operativo contra el crimen organizado"
-    ]
-   ],
-   "lugares": [
-    "Alto Paraná"
-   ],
-   "ubicacion": [
-    -25.3,
-    -54.8
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 7,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "lanacion.com.py",
-     "clase": "prensa",
-     "url": "http://www.lanacion.com.py/pais/2026/11/19/imputaron-a-dos-detenidos-tras-hallazgo-de-seis-armas-de-fuego-silenciador-y-droga/"
-    }
-   ],
-   "id": "a54ee04269",
-   "verificado": true
-  },
-  {
-   "titulo": "Comboio é interceptado na fronteira com R$ 600 mil em contrabando",
-   "url": "https://www.campograndenews.com.br/cidades/interior/comboio-e-interceptado-na-fronteira-com-r-600-mil-em-contrabando",
-   "dominio": "campograndenews.com.br",
-   "clase": "prensa",
-   "fecha": "2026-11-19",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ]
-   ],
-   "lugares": [
-    "Ponta Porã"
-   ],
-   "ubicacion": [
-    -22.54,
-    -55.73
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "campograndenews.com.br",
-     "clase": "prensa",
-     "url": "https://www.campograndenews.com.br/cidades/interior/comboio-e-interceptado-na-fronteira-com-r-600-mil-em-contrabando"
-    }
-   ],
-   "id": "59d44e76e5",
-   "verificado": true
-  },
-  {
-   "titulo": "Jovem de 18 anos ostenta armas nas redes sociais, vira alvo de operação e acaba preso com outras três pessoas no Paraná",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/19/jovem-ostenta-armas-nas-redes-sociais.ghtml",
-   "dominio": "g1.globo.com",
-   "clase": "prensa",
-   "fecha": "2026-11-19",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ]
-   ],
-   "lugares": [
-    "Foz do Iguaçu"
-   ],
-   "ubicacion": [
-    -25.53,
-    -54.58
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "g1.globo.com",
-     "clase": "prensa",
-     "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/19/jovem-ostenta-armas-nas-redes-sociais.ghtml"
-    }
-   ],
-   "id": "86a8e4d3e1",
-   "verificado": true
-  },
-  {
-   "titulo": "El Niño en Corrientes: tras la crecida del río Paraná, bajó el agua en Itatí y los vecinos volvieron a ver el emblemático monumento al pacú",
-   "url": "https://misionesonline.net/2026/11/19/el-nino-corrientes-itati/",
-   "dominio": "misionesonline.net",
-   "clase": "prensa",
-   "fecha": "2026-11-19",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [
-    "Corrientes"
-   ],
-   "ubicacion": [
-    -27.47,
-    -58.83
-   ],
-   "zona": "z5",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "misionesonline.net",
-     "clase": "prensa",
-     "url": "https://misionesonline.net/2026/11/19/el-nino-corrientes-itati/"
-    }
-   ],
-   "id": "2408657fb0",
-   "verificado": true
   }
  ],
  "sin_tipo": [
+  {
+   "titulo": "Itaipú prevé producir más de 81 millones de MWh este año",
+   "url": "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/04/itaipu-preve-producir-mas-de-81-millones-de-mwh-este-ano/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Ypytá: resultado de la constitución judicial será agregado al expediente",
+   "url": "http://www.lanacion.com.py/judiciales/2026/12/03/ypyta-resultado-de-la-constitucion-judicial-sera-agregado-al-expediente/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Pedro Juan Caballero"
+   ]
+  },
+  {
+   "titulo": "Testigo clave: \"Laudelina se quebró y contó la verdad: fue un accidente\"",
+   "url": "https://www.diarioepoca.com/1396861-testigo-clave-laudelina-se-quebro-y-conto-la-verdad-fue-un-accidente?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "Imputan a funcionario de Itaipú por presunta violencia familiar en Hernandarias",
+   "url": "https://www.abc.com.py/policiales/2026/12/03/imputan-a-funcionario-de-itaipu-por-presunta-violencia-familiar-en-hernandarias/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Itaipú",
+    "Hernandarias"
+   ]
+  },
+  {
+   "titulo": "Fiscalía recupera parte de barandas de seguridad hurtadas de la Costanera de Encarnación",
+   "url": "https://www.abc.com.py/policiales/2026/12/03/fiscalia-recupera-parte-de-barandas-de-seguridad-hurtadas-de-la-costanera-de-encarnacion/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Encarnación"
+   ]
+  },
+  {
+   "titulo": "Condenan a 10 años de prisión a un hombre por abuso sexual de una niña en Ciudad del Este",
+   "url": "http://www.lanacion.com.py/pais/2026/12/03/condenan-a-10-anos-de-prision-a-un-hombre-por-abuso-sexual-de-una-nina-en-ciudad-del-este/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Ciudad del Este"
+   ]
+  },
+  {
+   "titulo": "Comisión del Senado da dictamen favorable a directores de Itaipú",
+   "url": "http://www.lanacion.com.py/politica/2026/12/03/comision-del-senado-da-dictamen-favorable-a-directores-de-itaipu/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Acusan ante el JEM a fiscales de CDE por mal desempeño en sus funciones",
+   "url": "http://www.lanacion.com.py/judiciales/2026/12/03/acusan-ante-el-jem-a-fiscales-de-cde-por-mal-desempeno-en-sus-funciones/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Alto Paraná"
+   ]
+  },
+  {
+   "titulo": "Evalúan estudio de prefactibilidad para construir un teleférico turístico en la Triple Frontera",
+   "url": "http://www.lanacion.com.py/negocios/2026/12/03/evaluan-estudio-de-prefactibilidad-para-construir-un-teleferico-turistico-en-la-triple-frontera/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Triple Frontera"
+   ]
+  },
+  {
+   "titulo": "Imputan a uno de los supuestos autores del asalto donde dejaron una bala en el bolsillo de la víctima",
+   "url": "http://www.lanacion.com.py/pais/2026/12/03/imputan-a-uno-de-los-supuestos-autores-del-asalto-donde-dejaron-una-bala-en-el-bolsillo-de-la-victima/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Hernandarias"
+   ]
+  },
+  {
+   "titulo": "Alliana anuncia que duplicará maquinaria del MOPC para mantenimiento de rutas",
+   "url": "http://www.lanacion.com.py/negocios/2026/12/03/alliana-anuncia-que-duplicara-maquinaria-del-mopc-para-mantenimiento-de-rutas/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "SENAD DESTRUYE CULTIVOS DE MARIHUANA EQUIVALENTES A 18 TONELADAS EN CERRO CORÁ",
+   "url": "https://senad.gov.py/senad-destruye-cultivos-de-marihuana-equivalentes-a-18-toneladas-en-cerro-cora/",
+   "dominio": "senad.gov.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Pedro Juan Caballero"
+   ]
+  },
+  {
+   "titulo": "PRF apreende 894 celulares e R$ 80 mil em Dourados",
+   "url": "https://correiodoestado.com.br/cidades/2026/12/03/prf-apreende-894-celulares-e-r-80-mil-em-dourados.html",
+   "dominio": "correiodoestado.com.br",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "Atraparon a tres chaqueños involucrados en una estafa en Posadas",
+   "url": "https://www.primeraedicion.com.ar/nota/101166210/hoyatraparon-a-tres-chaquenos-involucrados-en-una-estafa-en-posadas/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Zárate, compadre de Zacarías Irún: Comisión del Senado avala a directores de Itaipú pese a escándalo de depósitos en Ueno",
+   "url": "https://www.abc.com.py/economia/2026/12/03/zarate-compadre-de-zacarias-irun-comision-del-senado-avala-a-directores-de-itaipu-pese-a-escandalo-de-depositos-en-ueno/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Zárate",
+    "Itaipú"
+   ]
+  },
   {
    "titulo": "Zárate se desentiende de la colocación de fondos de Itaipú en Ueno y apunta a la Dirección Financiera",
    "url": "https://www.abc.com.py/politica/2026/12/03/zarate-se-desentiende-sobre-la-colocacion-de-fondos-de-itaipu-en-ueno-y-apunta-a-la-direccion-financiera/",
@@ -1686,29 +1683,12 @@
    ]
   },
   {
-   "titulo": "Fiscalía recupera parte de barandas de seguridad hurtadas de la Costanera de Encarnación",
-   "url": "https://www.abc.com.py/policiales/2026/12/03/fiscalia-recupera-parte-de-barandas-de-seguridad-hurtadas-de-la-costanera-de-encarnacion/",
+   "titulo": "Zacarías Irún sobre designación de Zarate: “El más indicado para ser director porque viene del pulmón de Itaipú”",
+   "url": "https://www.abc.com.py/politica/2026/12/03/zacarias-irun-sobre-designacion-de-zarate-el-mas-indicado-para-ser-director-porque-viene-del-pulmon-de-itaipu/",
    "dominio": "abc.com.py",
    "fecha": "2026-12-03",
    "lugares": [
-    "Encarnación"
-   ]
-  },
-  {
-   "titulo": "Imputan a uno de los supuestos autores del asalto donde dejaron una bala en el bolsillo de la víctima",
-   "url": "http://www.lanacion.com.py/pais/2026/12/03/imputan-a-uno-de-los-supuestos-autores-del-asalto-donde-dejaron-una-bala-en-el-bolsillo-de-la-victima/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Hernandarias"
-   ]
-  },
-  {
-   "titulo": "Alliana anuncia que duplicará maquinaria del MOPC para mantenimiento de rutas",
-   "url": "http://www.lanacion.com.py/negocios/2026/12/03/alliana-anuncia-que-duplicara-maquinaria-del-mopc-para-mantenimiento-de-rutas/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
+    "Zárate",
     "Itaipú"
    ]
   },
@@ -1768,15 +1748,6 @@
    ]
   },
   {
-   "titulo": "SENAD DESTRUYE CULTIVOS DE MARIHUANA EQUIVALENTES A 18 TONELADAS EN CERRO CORÁ",
-   "url": "https://senad.gov.py/senad-destruye-cultivos-de-marihuana-equivalentes-a-18-toneladas-en-cerro-cora/",
-   "dominio": "senad.gov.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Pedro Juan Caballero"
-   ]
-  },
-  {
    "titulo": "Refuerzan el servicio eléctrico de Iguazú ante el inicio de la temporada alta",
    "url": "https://www.primeraedicion.com.ar/nota/101166089/puerto-iguazu-cortes-luz-operativo-emergencia-energia-misiones/",
    "dominio": "primeraedicion.com.ar",
@@ -1810,16 +1781,6 @@
    "fecha": "2026-12-03",
    "lugares": [
     "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Zacarías Irún sobre designación de Zarate: “El más indicado para ser director porque viene del pulmón de Itaipú”",
-   "url": "https://www.abc.com.py/politica/2026/12/03/zacarias-irun-sobre-designacion-de-zarate-el-mas-indicado-para-ser-director-porque-viene-del-pulmon-de-itaipu/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Zárate",
-    "Itaipú"
    ]
   },
   {
@@ -1868,6 +1829,15 @@
    "lugares": [
     "Foz do Iguaçu",
     "Puerto Iguazú"
+   ]
+  },
+  {
+   "titulo": "Soledad Núñez inicia traslados por El Niño: el río Paraguay alcanzó 4,25 metros en Asunción",
+   "url": "https://www.abc.com.py/nacionales/2026/12/02/soledad-nunez-inicia-traslados-por-el-nino-el-rio-paraguay-alcanzo-425-metros-en-asuncion/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-02",
+   "lugares": [
+    "Asunción"
    ]
   },
   {
@@ -1943,15 +1913,6 @@
    ]
   },
   {
-   "titulo": "Hernandarias: Fiscalía ordena búsqueda de una adolescente y su hijo",
-   "url": "https://www.abc.com.py/policiales/2026/12/01/hernandarias-fiscalia-ordena-busqueda-de-una-adolescente-y-su-hijo/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Hernandarias"
-   ]
-  },
-  {
    "titulo": "JORNADAS DE CAPACITACIÓN Y SOCIALIZACIÓN DEL MECIP EN CIUDAD DEL ESTE",
    "url": "https://annp.gov.py/?p=24391",
    "dominio": "annp.gov.py",
@@ -1986,6 +1947,15 @@
    "fecha": "2026-12-01",
    "lugares": [
     "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Hernandarias: Fiscalía ordena búsqueda de una adolescente y su hijo",
+   "url": "https://www.abc.com.py/policiales/2026/12/01/hernandarias-fiscalia-ordena-busqueda-de-una-adolescente-y-su-hijo/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-01",
+   "lugares": [
+    "Hernandarias"
    ]
   },
   {
@@ -2623,110 +2593,6 @@
    "titulo": "Ordenan la detención del exministro Carlos Fernández Valdovinos",
    "url": "http://www.lanacion.com.py/judiciales/2026/11/27/ordenan-la-detencion-del-exministro-carlos-fernandez-valdovinos/",
    "dominio": "lanacion.com.py",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Depósito de Itaipú en Ueno: Balmelli señala responsabilidades en ambos directorios",
-   "url": "http://www.lanacion.com.py/politica/2026/11/27/deposito-de-itaipu-en-ueno-balmelli-senala-responsabilidades-en-ambos-directorios/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Receita Federal estende até 2027 autorização alfandegária ligada à construção da ponte da Rota Bioceânica",
-   "url": "https://correiodoestado.com.br/economia/2026/11/27/receita-federal-estende-ate-2027-autorizacao-alfandegaria-ligada-a-construcao-da-ponte-da-rota-bioceanica.html",
-   "dominio": "correiodoestado.com.br",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Porto Murtinho"
-   ]
-  },
-  {
-   "titulo": "Iguazú: una nueva línea aérea reemplazará a la red subterránea en las 600 Hectáreas",
-   "url": "https://www.primeraedicion.com.ar/nota/101164356/iguazu-una-nueva-linea-aerea-reemplazara-a-la-red-subterranea-en-las-600-hectareas/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Puerto Iguazú"
-   ]
-  },
-  {
-   "titulo": "Juez deja en prisión a Israel “N”, chofer de transporte acusado de atropellar y asesinar a Joselyn Rocha en Santa Fe",
-   "url": "https://www.infobae.com/mexico/2026/11/27/juez-deja-en-prision-a-israel-n-chofer-de-transporte-acusado-de-atropellar-y-asesinar-a-joselyn-rocha-en-santa-fe/",
-   "dominio": "infobae.com",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Santa Fe"
-   ]
-  },
-  {
-   "titulo": "La mística pincharrata cruza el Río de la Plata con la ilusión de la quinta Copa Libertadores",
-   "url": "https://www.pagina12.com.ar/2026/11/27/la-mistica-pincharrata-cruza-el-rio-de-la-plata-con-la-ilusion-de-la-quinta-copa-libertadores/",
-   "dominio": "pagina12.com.ar",
-   "fecha": "2026-11-27",
-   "lugares": []
-  },
-  {
-   "titulo": "Imputaron a misioneros por enviar droga a Santa Fe",
-   "url": "https://www.primeraedicion.com.ar/nota/101164216/imputaron-a-misioneros-por-enviar-droga-a-santa-fe/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Santa Fe"
-   ]
-  },
-  {
-   "titulo": "Posadas: cobraba “peaje” para dejar pasar a los vecinos y terminó detenido",
-   "url": "https://www.primeraedicion.com.ar/nota/101164221/posadas-detenido-joven-exigia-dinero-vecinos-peaje/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "La nueva Aduana entre Argentina y Brasil comenzará a funcionar el 30 de noviembre",
-   "url": "https://www.diarioepoca.com/1396271-la-nueva-aduana-entre-argentina-y-brasil-comenzara-a-funcionar-el-30-de-noviembre?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Foz do Iguaçu"
-   ]
-  },
-  {
-   "titulo": "Condenaron a 20 años de cárcel a una mujer trans por abusar de sus hijos",
-   "url": "https://www.diarioepoca.com/1396269-condenaron-a-20-anos-de-carcel-a-una-mujer-trans-por-abusar-de-sus-hijos?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Desmantelaron un punto de venta de drogas en el interior de Corrientes",
-   "url": "https://www.diarioepoca.com/1396267-desmantelaron-un-punto-de-venta-de-drogas-en-el-interior-de-corrientes?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-11-27",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Rescataron en plena noche a dos jóvenes tras darse vuelta su embarcación en el río Paraná",
-   "url": "https://www.diarioepoca.com/1396263-rescataron-en-plena-noche-a-dos-jovenes-tras-darse-vuelta-su-embarcacion-en-el-rio-parana?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-11-27",
-   "lugares": []
-  },
-  {
-   "titulo": "Itaipú analiza usar otros fondos para cubrir proyectos que quedaron sin plata debido a la caída de Ueno",
-   "url": "https://www.abc.com.py/economia/2026/11/27/itaipu-analiza-usar-otros-fondos-para-cubrir-proyectos-que-quedaron-sin-plata-debido-a-la-caida-de-ueno/",
-   "dominio": "abc.com.py",
    "fecha": "2026-11-27",
    "lugares": [
     "Itaipú"
