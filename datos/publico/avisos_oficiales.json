@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-04T15:06:12Z",
+ "obtenido": "2026-12-04T22:36:44Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
@@ -13,8 +13,8 @@
   },
   {
    "nombre": "SMN (Argentina)",
-   "ok": true,
-   "avisos_en_el_corredor": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "nombre": "GDACS",
