@@ -2422,3 +2422,5 @@
 {"id": 79, "estacion": "Concordia", "fecha": "2026-12-04", "nivel_m": 8.12}
 {"id": 85, "estacion": "Buenos Aires", "fecha": "2026-12-03", "nivel_m": 1.783}
 {"id": 1699, "estacion": "Nueva Palmira", "fecha": "2026-12-03", "nivel_m": 2.228}
+{"id": 85, "estacion": "Buenos Aires", "fecha": "2026-12-04", "nivel_m": 0.898}
+{"id": 1699, "estacion": "Nueva Palmira", "fecha": "2026-12-04", "nivel_m": 1.601}
