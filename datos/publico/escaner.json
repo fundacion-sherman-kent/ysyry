@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-04T20:42:39Z",
+ "obtenido": "2026-12-05T00:14:17Z",
  "dias": 14,
  "fuentes": [
   {
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 92,
+   "items": 88,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -166,18 +166,9 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 363,
+   "items": 372,
    "candidatos": 0,
    "fallos_seguidos": 0
-  },
-  {
-   "dominio": "mpf.mp.br",
-   "url": "https://www.mpf.mp.br/rss.xml",
-   "ok": false,
-   "items": 0,
-   "candidatos": 0,
-   "error": "HTTP Error 500: Internal Server Error",
-   "fallos_seguidos": 98
   },
   {
    "dominio": "senad.gov.py",
@@ -202,7 +193,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 4
+   "fallos_seguidos": 5
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -256,7 +247,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 24,
+   "items": 23,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -281,6 +272,30 @@
    "url": "https://www.opinion.com.bo/rss",
    "ok": true,
    "items": 20,
+   "candidatos": 0,
+   "fallos_seguidos": 0
+  },
+  {
+   "dominio": "acritica.net",
+   "url": "https://acritica.net/feed/",
+   "ok": true,
+   "items": 10,
+   "candidatos": 0,
+   "fallos_seguidos": 0
+  },
+  {
+   "dominio": "douradosnews.com.br",
+   "url": "https://www.douradosnews.com.br/rss",
+   "ok": true,
+   "items": 30,
+   "candidatos": 2,
+   "fallos_seguidos": 0
+  },
+  {
+   "dominio": "pantanalnews.com.br",
+   "url": "https://pantanalnews.com.br/feed/",
+   "ok": true,
+   "items": 10,
    "candidatos": 0,
    "fallos_seguidos": 0
   }
@@ -462,6 +477,109 @@
     }
    ],
    "id": "dea175b415",
+   "verificado": true
+  },
+  {
+   "titulo": "Autoridades declaran a Asunción en alerta naranja por la crecida del río Paraguay",
+   "url": "https://www.abc.com.py/internacionales/2026/12/04/autoridades-declaran-a-asuncion-en-alerta-naranja-por-la-crecida-del-rio-paraguay/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-04",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/internacionales/2026/12/04/autoridades-declaran-a-asuncion-en-alerta-naranja-por-la-crecida-del-rio-paraguay/"
+    }
+   ],
+   "id": "a96f053c90",
+   "verificado": true
+  },
+  {
+   "titulo": "Homem executado pode ter sido vítima de emboscada para roubo de carga milionária",
+   "url": "https://www.douradosnews.com.br/policia/2026/12/04/sul-mato-grossense-morto-na-fronteira-pode-ter-sido-vitima-de-emboscada-para-roubo-de-carga-milionaria.html",
+   "dominio": "douradosnews.com.br",
+   "clase": "prensa",
+   "fecha": "2026-12-04",
+   "tipos": [
+    [
+     "pirateria",
+     "Piratería o robo de carga"
+    ]
+   ],
+   "lugares": [
+    "Pedro Juan Caballero",
+    "Ponta Porã"
+   ],
+   "ubicacion": [
+    -22.55,
+    -55.73
+   ],
+   "zona": "z4",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": false,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "douradosnews.com.br",
+     "clase": "prensa",
+     "url": "https://www.douradosnews.com.br/policia/2026/12/04/sul-mato-grossense-morto-na-fronteira-pode-ter-sido-vitima-de-emboscada-para-roubo-de-carga-milionaria.html"
+    }
+   ],
+   "id": "865d50971d",
+   "verificado": true
+  },
+  {
+   "titulo": "PM preso com celulares contrabandeados é colocado em liberdade",
+   "url": "https://www.douradosnews.com.br/regiao/2026/12/04/pm-preso-na-2a-maior-apreensao-de-celulares-ms-e-solto-com-fianca.html",
+   "dominio": "douradosnews.com.br",
+   "clase": "prensa",
+   "fecha": "2026-12-04",
+   "tipos": [
+    [
+     "detencion",
+     "Detención u operativo contra el crimen organizado"
+    ]
+   ],
+   "lugares": [
+    "Dourados"
+   ],
+   "ubicacion": [
+    -22.22,
+    -54.81
+   ],
+   "zona": "z4",
+   "cantidad": null,
+   "puntaje": 4,
+   "rio": false,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "douradosnews.com.br",
+     "clase": "prensa",
+     "url": "https://www.douradosnews.com.br/regiao/2026/12/04/pm-preso-na-2a-maior-apreensao-de-celulares-ms-e-solto-com-fianca.html"
+    }
+   ],
+   "id": "21b25aa82e",
    "verificado": true
   },
   {
@@ -1652,114 +1770,12 @@
    ],
    "id": "d37e5eed58",
    "verificado": true
-  },
-  {
-   "titulo": "Força Tática do 4ºBPM prende procurado por homicídio e apreende drogas e armas no Nova Itamarati",
-   "url": "https://www.pontaporainforma.com.br/forca-tatica-do-4obpm-prende-procurado-por-homicidio-e-apreende-drogas-e-armas-no-nova-itamarati/",
-   "dominio": "pontaporainforma.com.br",
-   "clase": "prensa",
-   "fecha": "2026-11-20",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ]
-   ],
-   "lugares": [
-    "Ponta Porã"
-   ],
-   "ubicacion": [
-    -22.54,
-    -55.73
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "pontaporainforma.com.br",
-     "clase": "prensa",
-     "url": "https://www.pontaporainforma.com.br/forca-tatica-do-4obpm-prende-procurado-por-homicidio-e-apreende-drogas-e-armas-no-nova-itamarati/"
-    }
-   ],
-   "id": "95658af0da",
-   "verificado": true
-  },
-  {
-   "titulo": "Amenazas por Instagram y pista digital en Puerto Libertad: tres detenidos y secuestro de escopetas tras un intento de robo",
-   "url": "https://misionesonline.net/2026/11/20/amenazas-por-instagram-y-pista-digital-en-puerto-libertad-tres-detenidos-y-secuestro-de-escopetas-tras-un-intento-de-robo/",
-   "dominio": "misionesonline.net",
-   "clase": "prensa",
-   "fecha": "2026-11-20",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ]
-   ],
-   "lugares": [
-    "Misiones (ubicación imprecisa)"
-   ],
-   "ubicacion": [
-    -26.9,
-    -54.7
-   ],
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": false,
-   "imprecisa": true,
-   "medios": [
-    {
-     "dominio": "misionesonline.net",
-     "clase": "prensa",
-     "url": "https://misionesonline.net/2026/11/20/amenazas-por-instagram-y-pista-digital-en-puerto-libertad-tres-detenidos-y-secuestro-de-escopetas-tras-un-intento-de-robo/"
-    }
-   ],
-   "id": "31462aade8",
-   "verificado": true
   }
  ],
  "sin_tipo": [
   {
    "titulo": "Plata de Itaipú en Paraguay saltó 45% en seis meses y llega a US$ 778 millones",
    "url": "https://www.abc.com.py/economia/2026/12/04/plata-de-itaipu-en-paraguay-salto-45-en-seis-meses-y-llega-a-us-778-millones/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Itaipú: Estado paraguayo recibió US$ 30 millones menos por cesión de energía",
-   "url": "https://www.abc.com.py/economia/2026/12/04/itaipu-estado-paraguayo-recibio-us-30-millones-menos-por-cesion-de-energia/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Exdirector de Yacyretá, Enrique Cáceres, fue sepultado en Lambaré",
-   "url": "https://www.abc.com.py/nacionales/2026/12/04/exdirector-de-yacyreta-enrique-caceres-fue-sepultado-en-lambare/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Yacyretá"
-   ]
-  },
-  {
-   "titulo": "Llegan más de 600 migrantes este viernes a Canarias (España) en siete barcazas",
-   "url": "https://www.abc.com.py/internacionales/2026/12/04/llegan-mas-de-600-migrantes-este-viernes-a-canarias-espana-en-siete-barcazas/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-04",
-   "lugares": []
-  },
-  {
-   "titulo": "Ueno Bank: diputado denuncia a Justo Zacarías y a exdirectivos de Itaipú",
-   "url": "https://www.abc.com.py/politica/2026/12/04/ueno-bank-diputado-denuncia-a-justo-zacarias-y-a-exdirectivos-de-itaipu/",
    "dominio": "abc.com.py",
    "fecha": "2026-12-04",
    "lugares": [
@@ -1813,12 +1829,12 @@
    ]
   },
   {
-   "titulo": "Lula e presidente do Paraguai dão prioridade a acordo de Itaipu",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu",
-   "dominio": "agenciabrasil.ebc.com.br",
+   "titulo": "Funcionarios y técnicos de quince jurisdicciones ensayaron cómo combatir un ciberataque contra un gobierno provincial",
+   "url": "https://www.infobae.com/politica/2026/12/04/funcionarios-y-tecnicos-de-quince-jurisdicciones-ensayaron-como-combatir-un-ciberataque-contra-un-gobierno-provincial/",
+   "dominio": "infobae.com",
    "fecha": "2026-12-04",
    "lugares": [
-    "Itaipú"
+    "Santa Fe"
    ]
   },
   {
@@ -1831,12 +1847,21 @@
    ]
   },
   {
-   "titulo": "Lula e presidente do Paraguai priorizam acordo sobre Itaipu durante Cúpula do Mercosul",
-   "url": "https://www.pontaporainforma.com.br/lula-e-presidente-do-paraguai-itaipu/",
+   "titulo": "Ponta Porã: PM de Sanga Puitã apreende cigarros e cigarros eletrônicos durante abordagem",
+   "url": "https://www.pontaporainforma.com.br/ponta-pora-pm-de-sanga-puita-apreende-cigarros-e-cigarros-eletronicos-durante-abordagem/",
    "dominio": "pontaporainforma.com.br",
    "fecha": "2026-12-04",
    "lugares": [
-    "Itaipú"
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Ponta Porã: 4º BPM atende ocorrência de violência doméstica e encaminha autor à Delegacia da Mulher",
+   "url": "https://www.pontaporainforma.com.br/ponta-pora-4o-bpm-atende-ocorrencia-de-violencia-domestica-e-encaminha-autor-a-delegacia-da-mulher/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Ponta Porã"
    ]
   },
   {
@@ -1855,6 +1880,122 @@
    "fecha": "2026-12-04",
    "lugares": [
     "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Misiones avanza en los estudios de factibilidad para sumar un crucero fluvial que unirá Posadas, Santa Ana, Puerto Libertad e Iguazú en 2027",
+   "url": "https://misionesonline.net/2026/12/04/misiones-crucero-fluvial-que-unira-posadas-iguazu-en-2027/",
+   "dominio": "misionesonline.net",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Posadas",
+    "Puerto Iguazú"
+   ]
+  },
+  {
+   "titulo": "Buscan a dos hombres que intentaron robar cables y atacaron a un policía en Posadas",
+   "url": "https://www.primeraedicion.com.ar/nota/101166534/buscan-a-dos-hombres-que-intentaron-robar-cables-y-atacaron-a-un-policia-en-posadas/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Itaipú: Estado paraguayo recibió US$ 30 millones menos por cesión de energía",
+   "url": "https://www.abc.com.py/economia/2026/12/04/itaipu-estado-paraguayo-recibio-us-30-millones-menos-por-cesion-de-energia/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Exdirector de Yacyretá, Enrique Cáceres, fue sepultado en Lambaré",
+   "url": "https://www.abc.com.py/nacionales/2026/12/04/exdirector-de-yacyreta-enrique-caceres-fue-sepultado-en-lambare/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Yacyretá"
+   ]
+  },
+  {
+   "titulo": "Ueno Bank: diputado denuncia a Justo Zacarías y a exdirectivos de Itaipú",
+   "url": "https://www.abc.com.py/politica/2026/12/04/ueno-bank-diputado-denuncia-a-justo-zacarias-y-a-exdirectivos-de-itaipu/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "¿Por qué sube el río Paraguay en Asunción? Esto dice la ANNP",
+   "url": "https://www.abc.com.py/clima/2026/12/04/por-que-sube-el-rio-paraguay-en-asuncion-esto-dice-la-annp/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Paraguay y Brasil acuerdan retomar este mes las negociaciones sobre Itaipú y el Anexo C",
+   "url": "https://www.abc.com.py/nacionales/2026/12/04/paraguay-y-brasil-acuerdan-retomar-este-mes-en-brasilia-las-negociaciones-sobre-itaipu-y-el-anexo-c/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Homem é levado à delegacia após desacatar, ameaçar e resistir à abordagem",
+   "url": "https://www.douradosnews.com.br/policia/2026/12/04/homem-e-levado-a-delegacia-apos-desacatar-ameacar-e-resistir-a-abordagem.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Antônio João"
+   ]
+  },
+  {
+   "titulo": "Carga de cigarros e eletrônicos é apreendida na região de fronteira",
+   "url": "https://www.douradosnews.com.br/policia/2026/12/04/carga-de-cigarros-e-eletronicos-e-apreendida-na-regiao-de-fronteira.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Homem é preso após agredir e ameaçar companheira de morte",
+   "url": "https://www.douradosnews.com.br/policia/2026/12/04/homem-e-preso-apos-agredir-e-ameacar-companheira-de-morte.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Llegan más de 600 migrantes este viernes a Canarias (España) en siete barcazas",
+   "url": "https://www.abc.com.py/internacionales/2026/12/04/llegan-mas-de-600-migrantes-este-viernes-a-canarias-espana-en-siete-barcazas/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-04",
+   "lugares": []
+  },
+  {
+   "titulo": "Lula e presidente do Paraguai dão prioridade a acordo de Itaipu",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu",
+   "dominio": "agenciabrasil.ebc.com.br",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Lula e presidente do Paraguai priorizam acordo sobre Itaipu durante Cúpula do Mercosul",
+   "url": "https://www.pontaporainforma.com.br/lula-e-presidente-do-paraguai-itaipu/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Itaipú"
    ]
   },
   {
@@ -1882,24 +2023,6 @@
    "fecha": "2026-12-04",
    "lugares": [
     "Puerto Iguazú"
-   ]
-  },
-  {
-   "titulo": "¿Por qué sube el río Paraguay en Asunción? Esto dice la ANNP",
-   "url": "https://www.abc.com.py/clima/2026/12/04/por-que-sube-el-rio-paraguay-en-asuncion-esto-dice-la-annp/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Paraguay y Brasil acuerdan retomar este mes las negociaciones sobre Itaipú y el Anexo C",
-   "url": "https://www.abc.com.py/nacionales/2026/12/04/paraguay-y-brasil-acuerdan-retomar-este-mes-en-brasilia-las-negociaciones-sobre-itaipu-y-el-anexo-c/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Itaipú"
    ]
   },
   {
@@ -2735,78 +2858,6 @@
    "fecha": "2026-11-29",
    "lugares": [
     "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Itaipú, Ueno Bank y la visita de Itamaraty",
-   "url": "https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/11/29/itaipu-ueno-bank-y-la-visita-de-itamaraty/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Polícia Militar de Ponta Porã cumpre mandado de prisão no bairro Jardim Ivone",
-   "url": "https://www.pontaporainforma.com.br/policia-militar-de-ponta-pora-cumpre-mandado-de-prisao-no-bairro-jardim-ivone/",
-   "dominio": "pontaporainforma.com.br",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "PM e Corpo de Bombeiros garante resgate de criança que caiu em buraco durante obra em Aral Moreira",
-   "url": "https://www.pontaporainforma.com.br/pm-e-corpo-de-bombeiros-garante-resgate-de-crianca-que-caiu-em-buraco-durante-obra-em-aral-moreira/",
-   "dominio": "pontaporainforma.com.br",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Aral Moreira"
-   ]
-  },
-  {
-   "titulo": "Ladrón capturado tras robo a local comercial",
-   "url": "https://www.diarioepoca.com/1396398-ladron-capturado-tras-robo-a-local-comercial?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Paso de los Libres"
-   ]
-  },
-  {
-   "titulo": "Presunto narco brasileño se fugó del Departamento Judicial de la Policía y cinco agentes fueron imputados",
-   "url": "http://www.lanacion.com.py/pais/2026/11/28/presunto-narco-brasileno-se-fugo-del-departamento-judicial-de-la-policia-y-cinco-agentes-fueron-imputados/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-28",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Aseguran “posturas patrióticas” en negociación por Itaipú",
-   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/11/28/aseguran-posturas-patrioticas-en-negociacion-por-itaipu/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-28",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Alta do Rio Paraguai força Porto Murtinho a fechar comportas",
-   "url": "https://correiodoestado.com.br/cidades/2026/11/28/alta-do-rio-paraguai-forca-porto-murtinho-a-fechar-comportas.html",
-   "dominio": "correiodoestado.com.br",
-   "fecha": "2026-11-28",
-   "lugares": [
-    "Porto Murtinho"
-   ]
-  },
-  {
-   "titulo": "Argentina y Paraguay reactivan dos proyectos de represas sobre el Paraná con una inversión de US$ 10.000 millones",
-   "url": "https://www.perfil.com/nea/argentina-y-paraguay-reactivan-dos-proyectos-de-represas-sobre-el-parana-con-una-inversion-de-us-10.000-millones-ajCfy3S0lXZP",
-   "dominio": "perfil.com",
-   "fecha": "2026-11-28",
-   "lugares": [
-    "Corrientes"
    ]
   }
  ]
