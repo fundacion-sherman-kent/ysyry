@@ -1,14 +1,16 @@
 """Alertas tempranas de FEMÓNOE (Fundación Sherman Kent) que tocan a los cinco Estados del corredor o a la
-Triple Frontera. FEMÓNOE todavía no publica un archivo de datos de sus alertas: se leen las páginas HTML
-públicas al construir el sitio, así que si cambian de forma el bloque dice que no pudo consultar y no
-afirma que no hay alertas. Ysyry no reescribe ningún juicio: muestra el enunciado, la probabilidad y el
-vencimiento tal como FEMÓNOE los publica, y manda a su página.
+Triple Frontera. Se leen al construir el sitio del archivo alertas.json que FEMÓNOE publica desde el 4/12/2026;
+si ese archivo no está o cambia de versión, se leen como respaldo sus páginas HTML. Si nada se puede leer, el
+bloque dice que no pudo consultar y no afirma que no hay alertas. Ysyry no reescribe ningún juicio: muestra el
+enunciado, la probabilidad y el vencimiento tal como FEMÓNOE los publica, y manda a su página.
 """
 import html
+import json
 import re
 import urllib.request
 
-BASE = "https://fundacion-sherman-kent.github.io/femonoe-sitio/"
+BASE = "https://femonoe.fundacionkent.org/"
+VERSION_JSON = 1
 CORREDOR = {"ARG": "Argentina", "BRA": "Brasil", "BOL": "Bolivia", "PRY": "Paraguay", "URY": "Uruguay"}
 # estados del sello que valen como alerta en curso: FEMÓNOE rotula «publicada» a la que está corriendo hasta su vencimiento
 VIVAS = ("publicada", "vigente")
@@ -44,8 +46,43 @@ def _alerta(ruta):
             "resumen": _texto(resumen.group(1)) if resumen else ""}
 
 
+def desde_json(texto):
+    """Convierte alertas.json a la forma que usa el bloque. Lanza error si la versión o la forma no son las esperadas."""
+    d = json.loads(texto)
+    if d.get("version") != VERSION_JSON or not isinstance(d.get("alertas"), list):
+        raise ValueError("alertas.json con una versión o forma desconocida: %r" % d.get("version"))
+    out = []
+    for x in d["alertas"]:
+        paises, zona = x["paises"], x.get("zona")
+        triple = bool(zona and "Triple Frontera" in zona)
+        propios = [p for p in paises if p in CORREDOR]
+        if not (propios or triple):
+            continue
+        estado = x["estado"]
+        if estado in VIVAS and not (x.get("enunciado") and x.get("probabilidad") and x.get("vence")):
+            raise ValueError("alerta en curso incompleta en alertas.json: %s" % x.get("id"))
+        if not str(x.get("url", "")).startswith(BASE):
+            raise ValueError("alerta con una dirección ajena a FEMÓNOE: %s" % x.get("id"))
+        resumen = " · ".join(t for t in ("Confianza %s" % x["confianza"] if x.get("confianza") else "",
+                                         "vence el %s" % x["vence"] if x.get("vence") else "",
+                                         "fuente única" if x.get("fuente_unica") else "") if t)
+        out.append({"ruta": x["url"][len(BASE):], "estado": estado, "nacida": x.get("nacida") or "", "enunciado": x.get("enunciado") or "",
+                    "probabilidad": x.get("probabilidad") or "", "resumen": resumen, "codigo": x["id"],
+                    "pais": zona or ", ".join(CORREDOR[p] for p in propios), "eje": EJES.get(x["eje"], x["eje"])})
+    total = d.get("vigentes_total")
+    return {"ok": True, "alertas": out, "total_vigentes": None if total is None else str(total), "error": None, "listadas": len(d["alertas"])}
+
+
 def consultar():
     """{"ok": bool, "alertas": [...], "total_vigentes": str|None, "error": str|None}"""
+    try:
+        return desde_json(_bajar("alertas.json"))
+    except Exception as e:
+        print("aviso: FEMÓNOE sin alertas.json utilizable, se leen las páginas: %s" % str(e)[:120])
+    return _desde_paginas()
+
+
+def _desde_paginas():
     try:
         idx = _bajar("index.html")
         rutas = sorted(set(re.findall(r'href="(alerta/\d{4}-\d{2}-\d{2}-([A-Z0-9]+)-([GSI])\.html)"', idx)))

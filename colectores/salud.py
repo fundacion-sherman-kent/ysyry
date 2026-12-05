@@ -13,7 +13,7 @@ UA = {"User-Agent": "Ysyry-FUSK/1.0 (+https://github.com/fundacion-sherman-kent/
 SITIO = "https://ysyry.fundacionkent.org/sitio/"
 RAW = "https://raw.githubusercontent.com/fundacion-sherman-kent/ysyry/"
 SIWA = "https://siwa.fundacionkent.org/datos/publico/"
-FEM = "https://fundacion-sherman-kent.github.io/femonoe-sitio/index.html"
+FEM = "https://femonoe.fundacionkent.org/index.html"
 
 
 def bajar(url, t=40):
