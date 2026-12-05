@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-05T11:46:28Z",
+ "obtenido": "2026-12-05T20:21:39Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 38,
+   "items": 27,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 364,
+   "items": 367,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -189,10 +189,11 @@
   {
    "dominio": "campograndenews.com.br",
    "url": "https://www.campograndenews.com.br/rss",
-   "ok": true,
-   "items": 20,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "HTTP Error 403: Forbidden",
+   "fallos_seguidos": 1
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -239,14 +240,14 @@
    "url": "https://www.diarioepoca.com/rss",
    "ok": true,
    "items": 20,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 22,
+   "items": 15,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -287,7 +288,7 @@
    "url": "https://www.douradosnews.com.br/rss",
    "ok": true,
    "items": 30,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -301,6 +302,64 @@
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "Mariano Roque Alonso asiste a 30 familias afectadas por la crecida del río Paraguay",
+   "url": "http://www.lanacion.com.py/pais/2026/12/05/mariano-roque-alonso-asiste-a-30-familias-afectadas-por-la-crecida-del-rio-paraguay/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-05",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais/2026/12/05/mariano-roque-alonso-asiste-a-30-familias-afectadas-por-la-crecida-del-rio-paraguay/"
+    }
+   ],
+   "id": "c9f5d66b6f",
+   "verificado": true
+  },
+  {
+   "titulo": "Crecida del río Paraguay obliga a familias de Yukyty a refugiarse en el Cerro Lambaré",
+   "url": "https://www.abc.com.py/nacionales/2026/12/05/crecida-del-rio-paraguay-obliga-a-familias-de-yukyty-a-refugiarse-en-el-cerro-lambare/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-05",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/nacionales/2026/12/05/crecida-del-rio-paraguay-obliga-a-familias-de-yukyty-a-refugiarse-en-el-cerro-lambare/"
+    }
+   ],
+   "id": "c58b839abf",
+   "verificado": true
+  },
   {
    "titulo": "SENAD INCAUTA CASI 100 KILOS DE MARIHUANA DESTINADOS AL MERCADO BRASILEÑO EN CIUDAD DEL ESTE",
    "url": "https://senad.gov.py/senad-incauta-casi-100-kilos-de-marihuana-destinados-al-mercado-brasileno-en-ciudad-del-este/",
@@ -647,6 +706,11 @@
      "dominio": "primeraedicion.com.ar",
      "clase": "prensa",
      "url": "https://www.primeraedicion.com.ar/nota/101166192/prefectura-secuestro-mas-de-dos-toneladas-de-marihuana-en-misiones/"
+    },
+    {
+     "dominio": "diarioepoca.com",
+     "clase": "prensa",
+     "url": "https://www.diarioepoca.com/1396959-incautaron-mas-de-dos-toneladas-de-marihuana-en-misiones?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed"
     }
    ],
    "id": "a87373f6ab",
@@ -1773,11 +1837,40 @@
  ],
  "sin_tipo": [
   {
-   "titulo": "Llegan 380 migrantes en barcazas a Canarias (España) durante la noche de viernes a sábado",
-   "url": "https://www.abc.com.py/internacionales/2026/12/05/llegan-380-migrantes-en-barcazas-a-canarias-espana-durante-la-noche-de-viernes-a-sabado/",
-   "dominio": "abc.com.py",
+   "titulo": "Un agente policial falleció tras chocar contra la baranda del viaducto en Asunción",
+   "url": "http://www.lanacion.com.py/pais/2026/12/05/un-agente-policial-fallecio-tras-chocar-contra-la-baranda-del-viaducto-en-asuncion/",
+   "dominio": "lanacion.com.py",
    "fecha": "2026-12-05",
-   "lugares": []
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Alliana destaca el despliegue de 200 militares para evacuar a familias del Bañado Norte",
+   "url": "http://www.lanacion.com.py/politica/2026/12/05/alliana-destaca-el-despliegue-de-200-militares-para-evacuar-a-familias-del-banado-norte/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Itaipú lleva agua, asistencia y conciencia ambiental al camino de los peregrinos",
+   "url": "http://www.lanacion.com.py/pais/2026/12/05/itaipu-lleva-agua-asistencia-y-conciencia-ambiental-al-camino-de-los-peregrinos/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Alliana anuncia un plan para recuperar las rutas: “Vamos a hacer una reparación masiva”",
+   "url": "http://www.lanacion.com.py/politica/2026/12/05/alliana-anuncia-un-plan-para-recuperar-las-rutas-vamos-a-hacer-una-reparacion-masiva/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Itaipú"
+   ]
   },
   {
    "titulo": "Alliana y Lula acuerdan una reunión por tarifa y Anexo C",
@@ -1787,6 +1880,95 @@
    "lugares": [
     "Itaipú"
    ]
+  },
+  {
+   "titulo": "Equipes de força tarefa levam abastecimento para Porto Murtinho",
+   "url": "https://correiodoestado.com.br/cidades/2026/12/05/equipes-de-forca-tarefa-levam-abastecimento-para-porto-murtinho.html",
+   "dominio": "correiodoestado.com.br",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Porto Murtinho"
+   ]
+  },
+  {
+   "titulo": "PM de Ponta Porã prende homem suspeito de ameaçar companheira e tentar atear fogo em residência",
+   "url": "https://www.pontaporainforma.com.br/pm-de-ponta-pora-prende-homem-suspeito-de-ameacar-companheira-e-tentar-atear-fogo-em-residencia/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "PM de Antônio João conduz homem à delegacia por desacato, ameaça e resistência",
+   "url": "https://www.pontaporainforma.com.br/pm-de-antonio-joao-conduz-homem-a-delegacia-por-desacato-ameaca-e-resistencia/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Antônio João"
+   ]
+  },
+  {
+   "titulo": "Policías asistieron el nacimiento de una beba durante una emergencia en Posadas",
+   "url": "https://misionesonline.net/2026/12/05/policias-asistieron-el-nacimiento-de-una-beba-durante-una-emergencia-en-posadas/",
+   "dominio": "misionesonline.net",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "El río Uruguay comenzó a descender en Corrientes",
+   "url": "https://www.diarioepoca.com/1396955-el-rio-uruguay-comenzo-a-descender-en-corrientes?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Corrientes",
+    "Paso de los Libres"
+   ]
+  },
+  {
+   "titulo": "PM prende motorista com carga de cigarros e vapes na BR-463 em Ponta Porã",
+   "url": "https://acritica.net/policia/apreensao-cigarros-ponta-pora/",
+   "dominio": "acritica.net",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "PM encontra motocicletas com ‘miolos da chave’ violados escondidas em uma casa",
+   "url": "https://www.douradosnews.com.br/policia/2026/12/05/pm-encontra-motocicletas-com-miolos-da-chave-violados-escondidas-em-uma-casa.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Homem é preso suspeito de ameaçar companheira e tentar incendiar residência",
+   "url": "https://www.douradosnews.com.br/policia/2026/12/05/homem-e-preso-suspeito-de-ameacar-companheira-e-tentar-incendiar-residencia.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Força-tarefa leva alimentos e insumos essenciais para Porto Murtinho",
+   "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/05/forca-tarefa-leva-alimentos-e-insumos-essenciais-para-porto-murtinho.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Porto Murtinho"
+   ]
+  },
+  {
+   "titulo": "Llegan 380 migrantes en barcazas a Canarias (España) durante la noche de viernes a sábado",
+   "url": "https://www.abc.com.py/internacionales/2026/12/05/llegan-380-migrantes-en-barcazas-a-canarias-espana-durante-la-noche-de-viernes-a-sabado/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-05",
+   "lugares": []
   },
   {
    "titulo": "FETUR abrió una nueva etapa en Encarnación: el sector privado busca reactivar la integración turística y agilizar los cruces entre Itapúa, Misiones y Río Grande",
@@ -1824,24 +2006,6 @@
    "lugares": []
   },
   {
-   "titulo": "Itaipú transfirió USD 419 millones al Estado y a la Ande hasta noviembre",
-   "url": "http://www.lanacion.com.py/negocios/2026/12/04/itaipu-transfirio-usd-419-millones-al-estado-y-a-la-ande-hasta-noviembre/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "LN PM: edición del 4 de diciembre",
-   "url": "http://www.lanacion.com.py/tapa-lnpm/2026/12/04/ln-pm-edicion-del-4-de-diciembre/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
    "titulo": "SENAD INTERVIENE FOCO DE VENTA DE DROGAS EN ENCARNACIÓN",
    "url": "https://senad.gov.py/senad-interviene-foco-de-venta-de-drogas-en-encarnacion/",
    "dominio": "senad.gov.py",
@@ -1866,15 +2030,6 @@
    "fecha": "2026-12-04",
    "lugares": [
     "Foz do Iguaçu"
-   ]
-  },
-  {
-   "titulo": "Buscan a dos hombres que intentaron robar cables y atacaron a un policía en Posadas",
-   "url": "https://www.primeraedicion.com.ar/nota/101166534/buscan-a-dos-hombres-que-intentaron-robar-cables-y-atacaron-a-un-policia-en-posadas/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Posadas"
    ]
   },
   {
@@ -1911,6 +2066,33 @@
    "fecha": "2026-12-04",
    "lugares": [
     "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Itaipú transfirió USD 419 millones al Estado y a la Ande hasta noviembre",
+   "url": "http://www.lanacion.com.py/negocios/2026/12/04/itaipu-transfirio-usd-419-millones-al-estado-y-a-la-ande-hasta-noviembre/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "LN PM: edición del 4 de diciembre",
+   "url": "http://www.lanacion.com.py/tapa-lnpm/2026/12/04/ln-pm-edicion-del-4-de-diciembre/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Buscan a dos hombres que intentaron robar cables y atacaron a un policía en Posadas",
+   "url": "https://www.primeraedicion.com.ar/nota/101166534/buscan-a-dos-hombres-que-intentaron-robar-cables-y-atacaron-a-un-policia-en-posadas/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Posadas"
    ]
   },
   {
@@ -2113,21 +2295,21 @@
    ]
   },
   {
-   "titulo": "Fiscalía recupera parte de barandas de seguridad hurtadas de la Costanera de Encarnación",
-   "url": "https://www.abc.com.py/policiales/2026/12/03/fiscalia-recupera-parte-de-barandas-de-seguridad-hurtadas-de-la-costanera-de-encarnacion/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Encarnación"
-   ]
-  },
-  {
    "titulo": "SENAD DESTRUYE CULTIVOS DE MARIHUANA EQUIVALENTES A 18 TONELADAS EN CERRO CORÁ",
    "url": "https://senad.gov.py/senad-destruye-cultivos-de-marihuana-equivalentes-a-18-toneladas-en-cerro-cora/",
    "dominio": "senad.gov.py",
    "fecha": "2026-12-03",
    "lugares": [
     "Pedro Juan Caballero"
+   ]
+  },
+  {
+   "titulo": "Fiscalía recupera parte de barandas de seguridad hurtadas de la Costanera de Encarnación",
+   "url": "https://www.abc.com.py/policiales/2026/12/03/fiscalia-recupera-parte-de-barandas-de-seguridad-hurtadas-de-la-costanera-de-encarnacion/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Encarnación"
    ]
   },
   {
@@ -2739,123 +2921,6 @@
    "fecha": "2026-11-30",
    "lugares": [
     "Posadas"
-   ]
-  },
-  {
-   "titulo": "Posadas: Identificaron al adolescente acusado de atacar con una cadena a un estudiante",
-   "url": "https://www.primeraedicion.com.ar/nota/101165022/posadas-identificaron-al-adolescente-acusado-de-atacar-con-una-cadena-a-un-estudiante/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-11-30",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Itaipú: “Tendrían que haber saltado las alertas”, afirma exdirectora financiera sobre aprobación a Ueno",
-   "url": "https://www.abc.com.py/economia/2026/11/30/itaipu-tendrian-que-haber-saltado-las-alertas-afirma-exdirectora-financiera-sobre-aprobacion-a-ueno/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-30",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Itaipú: Zárate dice que firmó “con el aval de asesores” la habilitación de Ueno y ordena dos auditorías",
-   "url": "https://www.abc.com.py/economia/2026/11/29/itaipu-zarate-dice-que-firmo-con-el-aval-de-asesores-la-habilitacion-de-ueno-y-ordena-dos-auditorias/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-30",
-   "lugares": [
-    "Zárate",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Un banco con sede en Corrientes tendrá dos días de paro esta semana",
-   "url": "https://www.diarioepoca.com/1396450-un-banco-con-sede-en-corrientes-tendra-dos-dias-de-paro-esta-semana?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-11-30",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Corrientes atrae inversiones con incentivos y parques industriales",
-   "url": "https://www.diarioepoca.com/1396449-corrientes-atrae-inversiones-con-incentivos-y-parques-industriales?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-11-30",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Motociclista morre após ser atingido por carreta e cair em vão entre duas pontes no Paraná",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/29/motociclista-morre-apos-ser-atingido-por-carreta-e-cair-em-vao-entre-duas-pontes-no-parana.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Foz do Iguaçu"
-   ]
-  },
-  {
-   "titulo": "Cataratas do Iguaçu se moveram 21 quilômetros desde o início da formação das quedas, há 1,5 milhão de anos; entenda",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/29/cataratas-do-iguacu-se-moveram-21-quilometros-desde-o-inicio-da-formacao-das-quedas-ha-15-milhao-de-anos-entenda.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-11-29",
-   "lugares": []
-  },
-  {
-   "titulo": "Gobierno confirma nuevas designaciones en la AFD, Conajzar y el Gabinete Civil",
-   "url": "http://www.lanacion.com.py/politica/2026/11/29/gobierno-confirma-nuevas-designaciones-en-la-afd-conajzar-y-el-gabinete-civil/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Imputan a estudiante por tentativa de homicidio y aborto tras una alerta emitida por el FBI",
-   "url": "http://www.lanacion.com.py/pais/2026/11/29/imputan-a-estudiante-por-tentativa-de-homicidio-y-aborto-tras-una-alerta-emitida-por-el-fbi/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Ciudad del Este"
-   ]
-  },
-  {
-   "titulo": "Paciente recupera movilidad tras cirugía de reemplazo total de rodilla en Canindeyú",
-   "url": "http://www.lanacion.com.py/pais/2026/11/29/paciente-recupera-movilidad-tras-cirugia-de-reemplazo-total-de-rodilla-en-canindeyu/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Salto del Guairá",
-    "Canindeyú"
-   ]
-  },
-  {
-   "titulo": "BR: 262: Ponte sobre o Rio Paraguai será interditada nesta quarta-feira em Corumbá",
-   "url": "https://correiodoestado.com.br/cidades/2026/11/29/br-262-ponte-sobre-o-rio-paraguai-sera-interditada-nesta-quarta-feira-em-corumba.html",
-   "dominio": "correiodoestado.com.br",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Corumbá"
-   ]
-  },
-  {
-   "titulo": "Ladrón se llevó un parlante y hasta un perro pitbull en Posadas: es buscado por la policía",
-   "url": "https://www.primeraedicion.com.ar/nota/101164743/ladron-se-llevo-un-parlante-y-hasta-un-perro-pitbull-en-posadas-es-buscado-por-la-policia/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Ueno entró a Itaipú en 12 días: cuestionan por qué no se esperó la reunión ordinaria",
-   "url": "https://www.abc.com.py/economia/2026/11/29/ueno-entro-a-itaipu-en-12-dias-cuestionan-por-que-no-se-espero-la-reunion-ordinaria/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Itaipú"
    ]
   }
  ]
