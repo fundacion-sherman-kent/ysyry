@@ -67,7 +67,7 @@ def desde_json(texto):
                                          "vence el %s" % x["vence"] if x.get("vence") else "",
                                          "fuente única" if x.get("fuente_unica") else "") if t)
         out.append({"ruta": x["url"][len(BASE):], "estado": estado, "nacida": x.get("nacida") or "", "enunciado": x.get("enunciado") or "",
-                    "probabilidad": x.get("probabilidad") or "", "resumen": resumen, "codigo": x["id"],
+                    "probabilidad": x.get("probabilidad") or "", "resumen": resumen, "codigo": x["id"], "resultado": x.get("resultado") or "",
                     "pais": zona or ", ".join(CORREDOR[p] for p in propios), "eje": EJES.get(x["eje"], x["eje"])})
     total = d.get("vigentes_total")
     return {"ok": True, "alertas": out, "total_vigentes": None if total is None else str(total), "error": None, "listadas": len(d["alertas"])}
@@ -126,8 +126,16 @@ def bloque_html(res, fecha):
                 cuerpo += ('<li><b>%s · %s</b> · nacida el %s<br>%s<br><span class="gris">Probabilidad: %s · %s</span> · <a href="%s">Leer el juicio y el disenso</a></li>'
                            % (e(a["pais"]), e(a["eje"]), e(a["nacida"]), e(a["enunciado"]), e(a["probabilidad"]), e(a["resumen"]), e(BASE + a["ruta"])))
             cuerpo += "</ul>"
-        if otras:
-            cuerpo += "<p class=\"sub\">%d más de estos Estados no están en curso (vencidas o descartadas antes de publicarse) y no se muestran.</p>" % len(otras)
+        cerradas = [a for a in otras if a["estado"] != "descartada"]      # las que no llegaron a publicarse no son alertas
+        if cerradas:
+            cuerpo += ('<details class="tabla-det"><summary>Alertas ya cerradas sobre estos Estados (%d) y cómo se resolvieron</summary>'
+                       '<ul class="alertas-fem">' % len(cerradas))
+            for a in sorted(cerradas, key=lambda a: a["nacida"], reverse=True):
+                como = (e(a["resultado"]) if a.get("resultado") else "No pudimos leer aquí cómo se resolvió: está en la página de la alerta.")
+                cuerpo += ('<li><b>%s · %s</b> · nacida el %s<br>%s<br><span class="gris">Probabilidad anunciada: %s · %s</span>'
+                           '<br><b>Cómo se resolvió, según FEMÓNOE:</b> %s<br><a href="%s">Ver la alerta completa</a></li>'
+                           % (e(a["pais"]), e(a["eje"]), e(a["nacida"]), e(a["enunciado"]), e(a["probabilidad"]), e(a["resumen"]), como, e(BASE + a["ruta"])))
+            cuerpo += "</ul></details>"
     return ('<div class="prospectiva" id="alertas-femonoe"><h2>Alertas tempranas de FEMÓNOE sobre el corredor</h2>%s'
             '<p class="sub">Un juicio con probabilidad, plazo y criterio fijado de antemano; Ysyry no lo reescribe ni lo reinterpreta. Consultado el %s.</p></div>'
             % (cuerpo, e(fecha)))
