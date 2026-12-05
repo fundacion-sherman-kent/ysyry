@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-05T00:14:17Z",
+ "obtenido": "2026-12-05T02:53:05Z",
  "dias": 14,
  "fuentes": [
   {
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 88,
+   "items": 85,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 372,
+   "items": 379,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -193,7 +193,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 5
+   "fallos_seguidos": 6
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -247,7 +247,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 23,
+   "items": 22,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -288,7 +288,7 @@
    "url": "https://www.douradosnews.com.br/rss",
    "ok": true,
    "items": 30,
-   "candidatos": 2,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -1774,12 +1774,29 @@
  ],
  "sin_tipo": [
   {
-   "titulo": "Plata de Itaipú en Paraguay saltó 45% en seis meses y llega a US$ 778 millones",
-   "url": "https://www.abc.com.py/economia/2026/12/04/plata-de-itaipu-en-paraguay-salto-45-en-seis-meses-y-llega-a-us-778-millones/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-04",
+   "titulo": "Policías asistieron el nacimiento de una beba en una vivienda de Posadas",
+   "url": "https://www.primeraedicion.com.ar/nota/101166559/policias-asistieron-el-nacimiento-de-una-beba-en-una-vivienda-de-posadas/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-05",
    "lugares": [
-    "Itaipú"
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "PRF prevê atuar em hidrovias e ferrovias em 2027 e dobrar efetivo até 2030",
+   "url": "https://acritica.net/noticias/prf-preve-atuar-em-hidrovias-e-ferrovias-em-2027-e-dobrar-efetivo-ate-2030/",
+   "dominio": "acritica.net",
+   "fecha": "2026-12-05",
+   "lugares": []
+  },
+  {
+   "titulo": "Falsos vendedores de plano de saúde são presos após golpe contra idoso",
+   "url": "https://www.douradosnews.com.br/regiao/2026/12/05/falsos-vendedores-de-plano-de-saude-sao-presos-apos-golpe-contra-idoso.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Corumbá",
+    "Ladário"
    ]
   },
   {
@@ -1829,15 +1846,6 @@
    ]
   },
   {
-   "titulo": "Funcionarios y técnicos de quince jurisdicciones ensayaron cómo combatir un ciberataque contra un gobierno provincial",
-   "url": "https://www.infobae.com/politica/2026/12/04/funcionarios-y-tecnicos-de-quince-jurisdicciones-ensayaron-como-combatir-un-ciberataque-contra-un-gobierno-provincial/",
-   "dominio": "infobae.com",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Santa Fe"
-   ]
-  },
-  {
    "titulo": "SENAD INTERVIENE FOCO DE VENTA DE DROGAS EN ENCARNACIÓN",
    "url": "https://senad.gov.py/senad-interviene-foco-de-venta-de-drogas-en-encarnacion/",
    "dominio": "senad.gov.py",
@@ -1883,22 +1891,21 @@
    ]
   },
   {
-   "titulo": "Misiones avanza en los estudios de factibilidad para sumar un crucero fluvial que unirá Posadas, Santa Ana, Puerto Libertad e Iguazú en 2027",
-   "url": "https://misionesonline.net/2026/12/04/misiones-crucero-fluvial-que-unira-posadas-iguazu-en-2027/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Posadas",
-    "Puerto Iguazú"
-   ]
-  },
-  {
    "titulo": "Buscan a dos hombres que intentaron robar cables y atacaron a un policía en Posadas",
    "url": "https://www.primeraedicion.com.ar/nota/101166534/buscan-a-dos-hombres-que-intentaron-robar-cables-y-atacaron-a-un-policia-en-posadas/",
    "dominio": "primeraedicion.com.ar",
    "fecha": "2026-12-04",
    "lugares": [
     "Posadas"
+   ]
+  },
+  {
+   "titulo": "Plata de Itaipú en Paraguay saltó 45% en seis meses y llega a US$ 778 millones",
+   "url": "https://www.abc.com.py/economia/2026/12/04/plata-de-itaipu-en-paraguay-salto-45-en-seis-meses-y-llega-a-us-778-millones/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Itaipú"
    ]
   },
   {
@@ -1953,6 +1960,25 @@
    "fecha": "2026-12-04",
    "lugares": [
     "Antônio João"
+   ]
+  },
+  {
+   "titulo": "Funcionarios y técnicos de quince jurisdicciones ensayaron cómo combatir un ciberataque contra un gobierno provincial",
+   "url": "https://www.infobae.com/politica/2026/12/04/funcionarios-y-tecnicos-de-quince-jurisdicciones-ensayaron-como-combatir-un-ciberataque-contra-un-gobierno-provincial/",
+   "dominio": "infobae.com",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Santa Fe"
+   ]
+  },
+  {
+   "titulo": "Misiones avanza en los estudios de factibilidad para sumar un crucero fluvial que unirá Posadas, Santa Ana, Puerto Libertad e Iguazú en 2027",
+   "url": "https://misionesonline.net/2026/12/04/misiones-crucero-fluvial-que-unira-posadas-iguazu-en-2027/",
+   "dominio": "misionesonline.net",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Posadas",
+    "Puerto Iguazú"
    ]
   },
   {
@@ -2831,33 +2857,6 @@
    "fecha": "2026-11-29",
    "lugares": [
     "Posadas"
-   ]
-  },
-  {
-   "titulo": "Se llevó hasta el perro, pero la Policía recuperó al pitbull y un parlante en el barrio Olerito de Posadas",
-   "url": "https://misionesonline.net/2026/11/29/se-llevo-hasta-el-perro-pero-la-policia-recupero-al-pitbull-y-un-parlante-en-el-barrio-olerito-de-posadas/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Itatí- Itá Corá: el proyecto de una nueva represa que vuelve a estar en agenda para Corrientes",
-   "url": "https://www.diarioepoca.com/1396417-itati-ita-cora-el-proyecto-de-una-nueva-represa-que-vuelve-a-estar-en-agenda-para-corrientes?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "¿Defenderá Alliana a la patria en Itaipú?",
-   "url": "https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/11/29/defendera-alliana-a-la-patria-en-itaipu/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Itaipú"
    ]
   }
  ]
