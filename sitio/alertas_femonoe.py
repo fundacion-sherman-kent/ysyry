@@ -10,6 +10,8 @@ import urllib.request
 
 BASE = "https://fundacion-sherman-kent.github.io/femonoe-sitio/"
 CORREDOR = {"ARG": "Argentina", "BRA": "Brasil", "BOL": "Bolivia", "PRY": "Paraguay", "URY": "Uruguay"}
+# estados del sello que valen como alerta en curso: FEMÓNOE rotula «publicada» a la que está corriendo hasta su vencimiento
+VIVAS = ("publicada", "vigente")
 EJES = {"G": "gobernabilidad", "S": "seguridad", "I": "entorno informativo"}
 
 
@@ -29,12 +31,16 @@ def _alerta(ruta):
     enun = re.search(r"<h2>(.*?)</h2>", t, re.S)
     prob = re.search(r'aria-label="Probabilidad: ([^"]+)"', t)
     resumen = re.search(r'<p class="resumen">(.*?)</p>', t, re.S)
-    if not (sello and enun and prob):
+    if not (sello and enun):
         raise ValueError("la página de la alerta cambió de forma")
     partes = [p.strip() for p in _texto(sello.group(1)).split("·")]
     estado = re.search(r"<b>(.*?)</b>", sello.group(1), re.S)
-    return {"ruta": ruta, "estado": _texto(estado.group(1)).lower() if estado else "", "nacida": partes[-1],
-            "enunciado": _texto(enun.group(1)), "probabilidad": html.unescape(prob.group(1)),
+    estado = _texto(estado.group(1)).lower() if estado else ""
+    # una alerta descartada antes de salir no lleva probabilidad; una en curso sin probabilidad sí indica que la página cambió
+    if not estado or (estado in VIVAS and not prob):
+        raise ValueError("la página de la alerta cambió de forma")
+    return {"ruta": ruta, "estado": estado, "nacida": partes[-1],
+            "enunciado": _texto(enun.group(1)), "probabilidad": html.unescape(prob.group(1)) if prob else "",
             "resumen": _texto(resumen.group(1)) if resumen else ""}
 
 
@@ -67,8 +73,11 @@ def bloque_html(res, fecha):
     if not res["ok"]:
         cuerpo = "<p class=\"sub\">Hoy no pudimos consultar las alertas de %s, así que no afirmamos que no haya: miralas directamente en su sitio.</p>" % enlace
     else:
-        vig = [a for a in res["alertas"] if a["estado"] == "vigente"]
-        otras = [a for a in res["alertas"] if a["estado"] != "vigente"]
+        def corriendo(a):
+            v = re.search(r"vence el (\d{4}-\d{2}-\d{2})", a["resumen"])
+            return a["estado"] in VIVAS and not (v and v.group(1) < fecha[:10])
+        vig = [a for a in res["alertas"] if corriendo(a)]
+        otras = [a for a in res["alertas"] if not corriendo(a)]
         if not vig:
             cuerpo = ("<p class=\"sub\">%s no tiene hoy alertas vigentes sobre los cinco Estados del corredor (Argentina, Brasil, Bolivia, Paraguay y Uruguay)%s. "
                       "Esto no significa que no pase nada: significa que su panel no anunció ningún hecho con fecha de vencimiento para ellos. "
@@ -81,7 +90,7 @@ def bloque_html(res, fecha):
                            % (e(a["pais"]), e(a["eje"]), e(a["nacida"]), e(a["enunciado"]), e(a["probabilidad"]), e(a["resumen"]), e(BASE + a["ruta"])))
             cuerpo += "</ul>"
         if otras:
-            cuerpo += "<p class=\"sub\">%d más de estos Estados no están vigentes (por ejemplo, descartadas por el panel) y no se muestran.</p>" % len(otras)
+            cuerpo += "<p class=\"sub\">%d más de estos Estados no están en curso (vencidas o descartadas antes de publicarse) y no se muestran.</p>" % len(otras)
     return ('<div class="prospectiva" id="alertas-femonoe"><h2>Alertas tempranas de FEMÓNOE sobre el corredor</h2>%s'
             '<p class="sub">Un juicio con probabilidad, plazo y criterio fijado de antemano; Ysyry no lo reescribe ni lo reinterpreta. Consultado el %s.</p></div>'
             % (cuerpo, e(fecha)))
