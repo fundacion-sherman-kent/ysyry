@@ -1,0 +1,29 @@
+{
+ "nota": "Siniestros contrastados a mano con dos fuentes de origen distinto. Se muestran 90 días.",
+ "hechos": [
+  {
+   "id": "SINV-2026-001",
+   "fecha": "2026-10-31",
+   "titulo": "Hundimiento de una barcaza con mineral de hierro en Porto Esperança (Corumbá, río Paraguay)",
+   "lat": -19.6,
+   "lon": -57.44,
+   "revisado": "2026-12-04",
+   "texto": "El sábado 31 de octubre de 2026 se hundió una barcaza cargada con mineral de hierro en la terminal Gregório Curvo, en Porto Esperança (Corumbá, río Paraguay). La Capitanía Fluvial del Pantanal de la Marina de Brasil abrió una investigación; según Campo Grande News, el Imasul toma muestras del agua y el Ibama planteó preocupación por la dispersión de partículas y el depósito de mineral en el lecho. La operadora de la terminal, LHG Mining, sostiene que su monitoreo no halló cambios en la calidad del agua.",
+   "no_dice": "No se conocen el tonelaje, el nombre ni el dueño de la barcaza (la empresa dice que es de un armador asociado) ni la causa. La afectación del abastecimiento de agua a unas 150.000 personas la afirmó un diputado estadual y ninguna otra nota la confirma. No se halló resultado de los análisis al 4/12/2026.",
+   "fuentes": [
+    {
+     "nombre": "Campo Grande News (cobertura propia, 4/11/2026)",
+     "familia": "prensa",
+     "calificacion": "C2",
+     "url": "https://www.campograndenews.com.br/politica/camara-cobra-investigacao-sobre-barcaca-que-afundou-com-minerio-em-corumba"
+    },
+    {
+     "nombre": "Asamblea Legislativa de Mato Grosso do Sul, recogida por A Crítica (3/11/2026)",
+     "familia": "oficial",
+     "calificacion": "C2",
+     "url": "https://acritica.net/meio-ambiente/deputados-cobram-providencias-barcaca-minerio-afundar-rio-paraguai-corumba/"
+    }
+   ]
+  }
+ ]
+}

@@ -55,7 +55,7 @@ FUENTES = [
     ("pagina12.com.ar", "https://www.pagina12.com.ar/arc/outboundfeeds/rss/?outputType=xml", "prensa", "es"),
     ("npy.com.py", "https://www.npy.com.py/index.rss", "prensa", "es"),
     ("ladiaria.com.uy", "https://ladiaria.com.uy/feeds/articulos/", "prensa", "es"),
-    ("mpf.mp.br", "https://www.mpf.mp.br/rss.xml", "oficial", "pt"),
+    # mpf.mp.br se quita el 4/12/2026: su canal devolvía error 500 en las últimas 98 corridas y no se encontró otro canal del MPF
     ("senad.gov.py", "https://senad.gov.py/feed", "oficial", "es"),
     ("policianacional.gov.py", "https://www.policianacional.gov.py/feed/", "oficial", "es"),
     ("campograndenews.com.br", "https://www.campograndenews.com.br/rss", "prensa", "pt"),
@@ -69,6 +69,10 @@ FUENTES = [
     ("clarin.com", "https://www.clarin.com/rss/policiales/", "prensa", "es"),
     ("abc.com.py", "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml", "prensa", "es"),
     ("opinion.com.bo", "https://www.opinion.com.bo/rss", "prensa", "es"),
+    # Mato Grosso do Sul y Pantanal (se suman el 4/12/2026: el canal de Campo Grande News falla a veces desde GitHub)
+    ("acritica.net", "https://acritica.net/feed/", "prensa", "pt"),
+    ("douradosnews.com.br", "https://www.douradosnews.com.br/rss", "prensa", "pt"),
+    ("pantanalnews.com.br", "https://pantanalnews.com.br/feed/", "prensa", "pt"),
 ]
 
 # lugares del corredor: nombre normalizado -> (etiqueta, lat, lon). Ubicación aproximada del lugar mencionado, no del hecho.
@@ -86,7 +90,7 @@ LUGARES = {
     "foz do iguacu": ("Foz do Iguaçu", -25.53, -54.58), "puerto iguazu": ("Puerto Iguazú", -25.60, -54.57), "salto del guaira": ("Salto del Guairá", -24.06, -54.34),
     "pedro juan caballero": ("Pedro Juan Caballero", -22.55, -55.73), "ponta pora": ("Ponta Porã", -22.54, -55.73), "canindeyu": ("Canindeyú", -24.20, -55.30),
     "alto parana": ("Alto Paraná", -25.30, -54.80), "triple frontera": ("Triple Frontera", -25.55, -54.58), "itaipu": ("Itaipú", -25.41, -54.59), "yacyreta": ("Yacyretá", -27.40, -56.72),
-    "corumba": ("Corumbá", -19.01, -57.65), "ladario": ("Ladário", -19.00, -57.60), "porto murtinho": ("Porto Murtinho", -21.70, -57.88), "caceres": ("Cáceres", -16.07, -57.68),
+    "porto esperanca": ("Porto Esperança", -19.60, -57.44), "corumba": ("Corumbá", -19.01, -57.65), "ladario": ("Ladário", -19.00, -57.60), "porto murtinho": ("Porto Murtinho", -21.70, -57.88), "caceres": ("Cáceres", -16.07, -57.68),
     # municipios de la frontera seca y de los accesos a la hidrovía (se suman el 17/11/2026)
     "mundo novo": ("Mundo Novo", -23.94, -54.28), "paranhos": ("Paranhos", -23.89, -55.43), "coronel sapucaia": ("Coronel Sapucaia", -23.27, -55.53),
     "capitan bado": ("Capitán Bado", -23.27, -55.54), "aral moreira": ("Aral Moreira", -22.94, -55.63), "antonio joao": ("Antônio João", -22.19, -55.95),
@@ -98,14 +102,14 @@ LUGARES = {
     "salvador mazza": ("Salvador Mazza", -22.05, -63.7), "yacuiba": ("Yacuiba", -22.02, -63.68),
     "bahia negra": ("Bahía Negra", -20.23, -58.17), "fuerte olimpo": ("Fuerte Olimpo", -21.04, -57.87), "puerto quijarro": ("Puerto Quijarro", -17.78, -57.77),
 }
-RIO = re.compile(r"\b(hidrovia|parana river|paraguay river|paraguay parana waterway|waterway|rio parana|rio paraguay|rio uruguay|rio de la plata|rio paraguai|barcazas?|convoyes? fluviales?|empujador|puerto fluvial|via navegable|puerto de rosario)\b")
+RIO = re.compile(r"\b(hidrovia|parana river|paraguay river|paraguay parana waterway|waterway|rio parana|rio paraguay|rio uruguay|rio de la plata|rio paraguai|barcazas?|barcacas?|convoyes? fluviales?|empujador|puerto fluvial|via navegable|puerto de rosario)\b")
 TIPOS = [
     ("decomiso", "Decomiso o incautación", 3, [r"(decomis|incaut|secuestr\w* .{0,25}(kilos|kg|toneladas|cargamento)|cargamento de|kilos? de|quilos? de|toneladas? de|apreen|seiz|bust\b|haul)",
                                                 r"(cocain|marihuan|cannabis|droga|estupefac|cigarrill|armas|municion|combustible|oro\b|madera|contraband|maconha|mercaderia)"]),
     ("detencion", "Detención u operativo contra el crimen organizado", 2, [r"(operativo|allanamiento|detien\w+|deten\w+|detuv\w+|aprehend|capturad|desbarat|desarticul|prision|presos?|expuls\w+|arrest|raid\b|dismantl)",
                                                                            r"(narco|trafico|contraband|banda|organizacion criminal|pcc|comando vermelho|crimen organizado|lavado|traffick|gang|criminal)"]),
     ("pirateria", "Piratería o robo de carga", 3, [r"(pirater|piratas|piracy|river pirates|cargo theft|robo de carga|asalt\w+ (a|al|una) (barcaza|buque|embarcacion|convoy)|abordaje (de|a|al) (un|una|la|el) (barcaza|buque|embarcacion|convoy|barco)|roubo de carga)"]),
-    ("siniestro", "Siniestro náutico", 2, [r"(colision|choque|varadur|encall|hundimient|naufrag|derrame|incendio)", r"(barcaza|buque|convoy|embarcacion|remolcador|balsa|navio|barco)"]),
+    ("siniestro", "Siniestro náutico", 2, [r"(colision|colisao|choque|varadur|encall|encalh|hundimient|\bafund|naufrag|derrame|derramamento|vazamento|incendio)", r"(barcaza|barcaca|buque|convoy|comboio|embarcacion|embarcacao|remolcador|rebocador|empurrador|balsa|navio|barco)"]),
     ("navegabilidad", "Bajante, calado y navegabilidad", 1, [r"(bajante|calado|altura del rio|nivel del rio|dragado|dragagem|vazante|crecida|creciente|inundaci)"]),
     ("regulatorio", "Licitación, peaje o conflicto gremial", 1, [r"(licitacion|peaje|concesion|paro\b|huelga|practicos|conflicto gremial|greve)", r"(hidrovia|puerto|portuari|navegacion|via navegable|porto)"]),
     ("estado", "Operativo de una fuerza del Estado", 1, [r"(prefectura|armada|gendarmeria|policia nacional|senad|fuerza naval|marinha)", r"(operativo|patrull|control|secuestro|incaut|detenc|apreens)"]),

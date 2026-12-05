@@ -15,7 +15,33 @@ DIAS_VENCIDO = 5
 VENTANA = 30
 
 
+CURADOS = Path(__file__).resolve().parent / "datos" / "siniestros_curados.json"
+DIAS_CURADO = 90
+
+
+def verificados(hoy):
+    """Siniestros contrastados a mano con dos fuentes; se muestran DIAS_CURADO días en la zona donde ocurrieron."""
+    if not CURADOS.exists():
+        return {}
+    import pulso as _p
+    out = {}
+    for h in json.load(open(CURADOS, encoding="utf-8"))["hechos"]:
+        if not 0 <= (hoy - datetime.strptime(h["fecha"], "%Y-%m-%d")).days <= DIAS_CURADO:
+            continue
+        z = _p.zona_de(_p.AX * h["lon"] + _p.BX, _p.AY * h["lat"] + _p.BY)
+        out.setdefault(z, []).append({"id": h["id"], "tipo": "Siniestros y cargas peligrosas", "titulo": h["titulo"], "texto": h["texto"], "no_dice": h["no_dice"],
+                                      "fuentes": h["fuentes"], "nivel": "Corroborado", "dato": {"fecha": h["fecha"]}, "enlaces": [f["url"] for f in h["fuentes"]]})
+    return out
+
+
 def indicios(ruta, hoy):
+    base = _del_escaner(ruta, hoy)
+    for z, lst in verificados(hoy if isinstance(hoy, datetime) else datetime(hoy.year, hoy.month, hoy.day)).items():
+        base[z] = lst + base.get(z, [])
+    return base
+
+
+def _del_escaner(ruta, hoy):
     if not ruta or not Path(ruta).exists():
         return {}
     d = json.load(open(ruta, encoding="utf-8"))

@@ -44,7 +44,7 @@ FUENTE_NIVEL_AR = {"nombre": "Prefectura Naval Argentina (escalas), vía INA", "
                   "url": "https://alerta.ina.gob.ar/"}
 FUENTE_NIVEL_CARU = {"nombre": "CARU (Comisión Administradora del Río Uruguay), escala de Nueva Palmira, vía INA", "familia": "oficial", "calificacion": "A2",
                     "url": "https://alerta.ina.gob.ar/"}
-FUENTE_NIVEL_SHN = {"nombre": "Servicio de Hidrografía Naval (Argentina), mareógrafos", "familia": "oficial", "calificacion": "A2", "url": "https://www.hidro.gob.ar/oceanografia/alturashorarias.asp"}
+FUENTE_NIVEL_SHN = {"nombre": "Servicio de Hidrografía Naval (Argentina), mareógrafos", "familia": "oficial", "calificacion": "A2", "url": "https://alerta.ina.gob.ar/"}
 FUENTE_NIVEL_BR = {"nombre": "ANA (Brasil), telemetría de escalas del SGB-CPRM", "familia": "oficial", "calificacion": "A2", "url": "https://telemetriaws1.ana.gov.br/"}
 FUENTE_NIVEL = {"nombre": "Dirección de Meteorología e Hidrología, Paraguay", "familia": "oficial", "calificacion": "A2",
                 "url": "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"}
@@ -221,14 +221,14 @@ def estaciones_shn(ruta, segs_rio, hoy):
 
 
 def info_estacion_shn(i, est):
-    tipo = [("Altura %.2f m sobre el Plano de Reducción de Sondajes (lectura del %s, hora de Argentina)" % (est["nivel"], est["lectura"])).replace(".", ",")]
+    tipo = [("Altura %.2f m (lectura del %s, hora de Argentina)" % (est["nivel"], est["lectura"])).replace(".", ",")]
     if est.get("media_dia") is not None:
         tipo.append(("Media del último día completo %.2f m, %s respecto del día anterior" % (est["media_dia"], ("%+d cm" % est["var_cm"]) if est["var_cm"] is not None else "variación sin dato")).replace(".", ","))
     tipo.append("Sin umbrales oficiales: no se puede decir si el nivel es bajo ni alto")
-    ctx = ["Evidencia: Fuente única (Servicio de Hidrografía Naval, Armada Argentina; dato abierto «Datos Horarios de Marea»). Es un organismo distinto de la Prefectura y de la CARU: sí cuenta como otra fuente de la tendencia del nivel en el Río de la Plata y el Delta.",
+    ctx = ["Evidencia: Fuente única (red de mareógrafos del Servicio de Hidrografía Naval, publicada por el INA; Pilote Norden figura como propiedad de la CARP). Las mediciones no son de la Prefectura: sí cuenta como otra fuente de la tendencia del nivel en el Río de la Plata y el Delta.",
            "Lo que no dice: es un mareógrafo, la altura sube y baja con la marea y se mueve con el viento (una sudestada la sube aunque el río venga bajando); por eso se compara entre medias de días completos. No es el calado ni el límite de navegación. La ubicación del mareógrafo es aproximada."]
     return {"id": "es%d" % i, "categoria": "Nivel del río · mareógrafo del Servicio de Hidrografía Naval", "titulo": est["nombre"], "tipo": " · ".join(tipo),
-            "fuente": "Servicio de Hidrografía Naval (Argentina), Datos Horarios de Marea · ubicación aproximada", "clase": "estacion", "coord": None, "foto": None,
+            "fuente": "Red de mareógrafos del Servicio de Hidrografía Naval, publicada por el INA", "clase": "estacion", "coord": None, "foto": None,
             "ctx": ctx, "ctx_t": "Indicio y su evidencia", "ctx_f": "Se publican las lecturas tal como las informa el organismo."}
 
 
