@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-05T02:53:05Z",
+ "obtenido": "2026-12-05T11:46:28Z",
  "dias": 14,
  "fuentes": [
   {
@@ -7,7 +7,7 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 85,
+   "items": 83,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 379,
+   "items": 364,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -189,11 +189,10 @@
   {
    "dominio": "campograndenews.com.br",
    "url": "https://www.campograndenews.com.br/rss",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 20,
    "candidatos": 0,
-   "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 6
+   "fallos_seguidos": 0
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -264,7 +263,7 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 4,
+   "candidatos": 2,
    "fallos_seguidos": 0
   },
   {
@@ -1774,6 +1773,31 @@
  ],
  "sin_tipo": [
   {
+   "titulo": "Llegan 380 migrantes en barcazas a Canarias (España) durante la noche de viernes a sábado",
+   "url": "https://www.abc.com.py/internacionales/2026/12/05/llegan-380-migrantes-en-barcazas-a-canarias-espana-durante-la-noche-de-viernes-a-sabado/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-05",
+   "lugares": []
+  },
+  {
+   "titulo": "Alliana y Lula acuerdan una reunión por tarifa y Anexo C",
+   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/05/alliana-y-lula-acuerdan-una-reunion-por-tarifa-y-anexo-c/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "FETUR abrió una nueva etapa en Encarnación: el sector privado busca reactivar la integración turística y agilizar los cruces entre Itapúa, Misiones y Río Grande",
+   "url": "https://misionesonline.net/2026/12/05/fetur-abrio-una-nueva-etapa-en-encarnacion/",
+   "dominio": "misionesonline.net",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Encarnación"
+   ]
+  },
+  {
    "titulo": "Policías asistieron el nacimiento de una beba en una vivienda de Posadas",
    "url": "https://www.primeraedicion.com.ar/nota/101166559/policias-asistieron-el-nacimiento-de-una-beba-en-una-vivienda-de-posadas/",
    "dominio": "primeraedicion.com.ar",
@@ -1781,13 +1805,6 @@
    "lugares": [
     "Posadas"
    ]
-  },
-  {
-   "titulo": "PRF prevê atuar em hidrovias e ferrovias em 2027 e dobrar efetivo até 2030",
-   "url": "https://acritica.net/noticias/prf-preve-atuar-em-hidrovias-e-ferrovias-em-2027-e-dobrar-efetivo-ate-2030/",
-   "dominio": "acritica.net",
-   "fecha": "2026-12-05",
-   "lugares": []
   },
   {
    "titulo": "Falsos vendedores de plano de saúde são presos após golpe contra idoso",
@@ -1798,6 +1815,13 @@
     "Corumbá",
     "Ladário"
    ]
+  },
+  {
+   "titulo": "PRF prevê atuar em hidrovias e ferrovias em 2027 e dobrar efetivo até 2030",
+   "url": "https://acritica.net/noticias/prf-preve-atuar-em-hidrovias-e-ferrovias-em-2027-e-dobrar-efetivo-ate-2030/",
+   "dominio": "acritica.net",
+   "fecha": "2026-12-05",
+   "lugares": []
   },
   {
    "titulo": "Itaipú transfirió USD 419 millones al Estado y a la Ande hasta noviembre",
@@ -1818,58 +1842,12 @@
    ]
   },
   {
-   "titulo": "Parque Costero de Villa Hayes alcanza 37 % de avance y completa sus muros de contención",
-   "url": "http://www.lanacion.com.py/negocios/2026/12/04/parque-costero-de-villa-hayes-alcanza-37-de-avance-y-completa-sus-muros-de-contencion/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Villa Hayes"
-   ]
-  },
-  {
-   "titulo": "Alliana y Lula acuerdan reunión en Brasilia para avanzar sobre tarifa de Itaipú y Anexo C",
-   "url": "http://www.lanacion.com.py/politica/2026/12/04/alliana-y-lula-acuerdan-reunion-en-brasilia-para-avanzar-sobre-tarifa-de-itaipu-y-anexo-c/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Autos, camionetas y un ómnibus: Yacyretá prepara el remate de 25 vehículos",
-   "url": "http://www.lanacion.com.py/pais/2026/12/04/autos-camionetas-y-un-omnibus-yacyreta-prepara-el-remate-de-25-vehiculos/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Asunción",
-    "Yacyretá"
-   ]
-  },
-  {
    "titulo": "SENAD INTERVIENE FOCO DE VENTA DE DROGAS EN ENCARNACIÓN",
    "url": "https://senad.gov.py/senad-interviene-foco-de-venta-de-drogas-en-encarnacion/",
    "dominio": "senad.gov.py",
    "fecha": "2026-12-04",
    "lugares": [
     "Encarnación"
-   ]
-  },
-  {
-   "titulo": "Ponta Porã: PM de Sanga Puitã apreende cigarros e cigarros eletrônicos durante abordagem",
-   "url": "https://www.pontaporainforma.com.br/ponta-pora-pm-de-sanga-puita-apreende-cigarros-e-cigarros-eletronicos-durante-abordagem/",
-   "dominio": "pontaporainforma.com.br",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Ponta Porã: 4º BPM atende ocorrência de violência doméstica e encaminha autor à Delegacia da Mulher",
-   "url": "https://www.pontaporainforma.com.br/ponta-pora-4o-bpm-atende-ocorrencia-de-violencia-domestica-e-encaminha-autor-a-delegacia-da-mulher/",
-   "dominio": "pontaporainforma.com.br",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Ponta Porã"
    ]
   },
   {
@@ -1951,6 +1929,52 @@
    "fecha": "2026-12-04",
    "lugares": [
     "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Parque Costero de Villa Hayes alcanza 37 % de avance y completa sus muros de contención",
+   "url": "http://www.lanacion.com.py/negocios/2026/12/04/parque-costero-de-villa-hayes-alcanza-37-de-avance-y-completa-sus-muros-de-contencion/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Villa Hayes"
+   ]
+  },
+  {
+   "titulo": "Alliana y Lula acuerdan reunión en Brasilia para avanzar sobre tarifa de Itaipú y Anexo C",
+   "url": "http://www.lanacion.com.py/politica/2026/12/04/alliana-y-lula-acuerdan-reunion-en-brasilia-para-avanzar-sobre-tarifa-de-itaipu-y-anexo-c/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Autos, camionetas y un ómnibus: Yacyretá prepara el remate de 25 vehículos",
+   "url": "http://www.lanacion.com.py/pais/2026/12/04/autos-camionetas-y-un-omnibus-yacyreta-prepara-el-remate-de-25-vehiculos/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Asunción",
+    "Yacyretá"
+   ]
+  },
+  {
+   "titulo": "Ponta Porã: PM de Sanga Puitã apreende cigarros e cigarros eletrônicos durante abordagem",
+   "url": "https://www.pontaporainforma.com.br/ponta-pora-pm-de-sanga-puita-apreende-cigarros-e-cigarros-eletronicos-durante-abordagem/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Ponta Porã: 4º BPM atende ocorrência de violência doméstica e encaminha autor à Delegacia da Mulher",
+   "url": "https://www.pontaporainforma.com.br/ponta-pora-4o-bpm-atende-ocorrencia-de-violencia-domestica-e-encaminha-autor-a-delegacia-da-mulher/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-12-04",
+   "lugares": [
+    "Ponta Porã"
    ]
   },
   {
@@ -2832,31 +2856,6 @@
    "fecha": "2026-11-29",
    "lugares": [
     "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Itaipú niega haber pedido adelanto de royalties antes de la caída de Ueno",
-   "url": "https://www.abc.com.py/economia/2026/11/29/itaipu-niega-haber-pedido-adelanto-de-royalties-antes-de-la-caida-de-ueno/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Desbordan los ríos Jejuí, Aguaraymí y Aguaray Guazú; el río Paraguay sigue en repunte en San Pedro",
-   "url": "https://www.abc.com.py/clima/2026/11/29/desbordan-los-rios-jejui-aguaraymi-y-aguaray-guazu-el-rio-paraguay-sigue-en-repunte-en-san-pedro/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-29",
-   "lugares": []
-  },
-  {
-   "titulo": "Dos niños auxiliados, un ataque de perros y un derrame de mercurio: noche de emergencias en Posadas y Garupá",
-   "url": "https://www.primeraedicion.com.ar/nota/101164691/posadas-garupa-emergencias-ninos-ataque-perros-mercurio/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-11-29",
-   "lugares": [
-    "Posadas"
    ]
   }
  ]
