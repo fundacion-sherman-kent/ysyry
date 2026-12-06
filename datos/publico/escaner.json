@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-06T02:16:24Z",
+ "obtenido": "2026-12-06T11:44:13Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 26,
+   "items": 25,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -47,7 +47,7 @@
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
    "ok": true,
    "items": 100,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 80,
+   "items": 88,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -193,7 +193,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 2
+   "fallos_seguidos": 3
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -240,14 +240,14 @@
    "url": "https://www.diarioepoca.com/rss",
    "ok": true,
    "items": 20,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 15,
+   "items": 13,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -302,6 +302,43 @@
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "De Paraguay al conurbano: una encomienda con 73 celulares destapó una red de contrabando que movió 37 toneladas",
+   "url": "https://www.infobae.com/sociedad/policiales/2026/12/06/de-paraguay-al-conurbano-una-encomienda-con-73-celulares-destapo-una-red-de-contrabando-que-movio-37-toneladas/",
+   "dominio": "infobae.com",
+   "clase": "prensa",
+   "fecha": "2026-12-06",
+   "tipos": [
+    [
+     "detencion",
+     "Detención u operativo contra el crimen organizado"
+    ]
+   ],
+   "lugares": [
+    "Puerto Iguazú"
+   ],
+   "ubicacion": [
+    -25.6,
+    -54.57
+   ],
+   "zona": "z4",
+   "cantidad": {
+    "valor": 37.0,
+    "unidad": "toneladas"
+   },
+   "puntaje": 5,
+   "rio": false,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "infobae.com",
+     "clase": "prensa",
+     "url": "https://www.infobae.com/sociedad/policiales/2026/12/06/de-paraguay-al-conurbano-una-encomienda-con-73-celulares-destapo-una-red-de-contrabando-que-movio-37-toneladas/"
+    }
+   ],
+   "id": "6c91ec5e0f",
+   "verificado": true
+  },
   {
    "titulo": "Cayó una banda tenía base en Dubai y desde Argentina enviaba cocaína a Europa en barco",
    "url": "https://www.clarin.com/policiales/cayo-banda-base-dubai-argentina-enviaba-cocaina-europa-barco_0_1tchPm4uN8.html",
@@ -1908,6 +1945,38 @@
  ],
  "sin_tipo": [
   {
+   "titulo": "Llegan casi 700 migrantes más en ocho barcazas a la isla de El Hierro (España) el sábado",
+   "url": "https://www.abc.com.py/internacionales/2026/12/06/llegan-casi-700-migrantes-mas-en-ocho-barcazas-a-la-isla-de-el-hierro-espana-el-sabado/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-06",
+   "lugares": []
+  },
+  {
+   "titulo": "¿Tarifa social de Itaipú preservará la democracia?",
+   "url": "https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/12/06/tarifa-social-de-itaipu-preservara-la-democracia/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Descubren una abeja nativa sin aguijón en el Chaco paraguayo",
+   "url": "http://www.lanacion.com.py/gran-diario-domingo/2026/12/06/descubren-una-abeja-nativa-sin-aguijon-en-el-chaco-paraguayo/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Bahía Negra"
+   ]
+  },
+  {
+   "titulo": "Altos, la primera reducción franciscana del Río de la Plata",
+   "url": "http://www.lanacion.com.py/gran-diario-domingo/2026/12/06/altos-la-primera-reduccion-franciscana-del-rio-de-la-plata/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-06",
+   "lugares": []
+  },
+  {
    "titulo": "Avanza el Viaducto Las Residentas",
    "url": "http://www.lanacion.com.py/ojo/2026/12/05/avanza-el-viaducto-las-residentas/",
    "dominio": "lanacion.com.py",
@@ -1915,6 +1984,13 @@
    "lugares": [
     "Itaipú"
    ]
+  },
+  {
+   "titulo": "Llegan casi 700 migrantes más en ocho barcazas a la isla de El Hierro (España) el sábado",
+   "url": "https://www.infobae.com/america/agencias/2026/12/06/llegan-casi-700-migrantes-mas-en-ocho-barcazas-a-la-isla-de-el-hierro-espana-el-sabado/",
+   "dominio": "infobae.com",
+   "fecha": "2026-12-06",
+   "lugares": []
   },
   {
    "titulo": "Posadas: tras un operativo en el barrio San Lorenzo, cayó “El Gordo” por el robo de los 200 mil dólares",
@@ -1953,57 +2029,12 @@
    ]
   },
   {
-   "titulo": "Itaipú lleva agua, asistencia y conciencia ambiental al camino de los peregrinos",
-   "url": "http://www.lanacion.com.py/pais/2026/12/05/itaipu-lleva-agua-asistencia-y-conciencia-ambiental-al-camino-de-los-peregrinos/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Alliana anuncia un plan para recuperar las rutas: “Vamos a hacer una reparación masiva”",
-   "url": "http://www.lanacion.com.py/politica/2026/12/05/alliana-anuncia-un-plan-para-recuperar-las-rutas-vamos-a-hacer-una-reparacion-masiva/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Alliana y Lula acuerdan una reunión por tarifa y Anexo C",
-   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/05/alliana-y-lula-acuerdan-una-reunion-por-tarifa-y-anexo-c/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
    "titulo": "Equipes de força tarefa levam abastecimento para Porto Murtinho",
    "url": "https://correiodoestado.com.br/cidades/2026/12/05/equipes-de-forca-tarefa-levam-abastecimento-para-porto-murtinho.html",
    "dominio": "correiodoestado.com.br",
    "fecha": "2026-12-05",
    "lugares": [
     "Porto Murtinho"
-   ]
-  },
-  {
-   "titulo": "PM de Ponta Porã prende homem suspeito de ameaçar companheira e tentar atear fogo em residência",
-   "url": "https://www.pontaporainforma.com.br/pm-de-ponta-pora-prende-homem-suspeito-de-ameacar-companheira-e-tentar-atear-fogo-em-residencia/",
-   "dominio": "pontaporainforma.com.br",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Posadas | Detuvieron a un hombre que cruzó en rojo, chocó con otra moto y le encontraron cocaína",
-   "url": "https://misionesonline.net/2026/12/05/choque-posadas-motociclista-detenido/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Posadas"
    ]
   },
   {
@@ -2040,6 +2071,51 @@
    "fecha": "2026-12-05",
    "lugares": [
     "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Itaipú lleva agua, asistencia y conciencia ambiental al camino de los peregrinos",
+   "url": "http://www.lanacion.com.py/pais/2026/12/05/itaipu-lleva-agua-asistencia-y-conciencia-ambiental-al-camino-de-los-peregrinos/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Alliana anuncia un plan para recuperar las rutas: “Vamos a hacer una reparación masiva”",
+   "url": "http://www.lanacion.com.py/politica/2026/12/05/alliana-anuncia-un-plan-para-recuperar-las-rutas-vamos-a-hacer-una-reparacion-masiva/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Alliana y Lula acuerdan una reunión por tarifa y Anexo C",
+   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/05/alliana-y-lula-acuerdan-una-reunion-por-tarifa-y-anexo-c/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "PM de Ponta Porã prende homem suspeito de ameaçar companheira e tentar atear fogo em residência",
+   "url": "https://www.pontaporainforma.com.br/pm-de-ponta-pora-prende-homem-suspeito-de-ameacar-companheira-e-tentar-atear-fogo-em-residencia/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Posadas | Detuvieron a un hombre que cruzó en rojo, chocó con otra moto y le encontraron cocaína",
+   "url": "https://misionesonline.net/2026/12/05/choque-posadas-motociclista-detenido/",
+   "dominio": "misionesonline.net",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Posadas"
    ]
   },
   {
@@ -2951,50 +3027,6 @@
    "fecha": "2026-11-30",
    "lugares": [
     "Asunción"
-   ]
-  },
-  {
-   "titulo": "Tavapy: aprendieron a un hombre denunciado por abuso sexual de dos niñas",
-   "url": "http://www.lanacion.com.py/pais/2026/11/30/tavapy-aprendieron-a-un-hombre-denunciado-por-abuso-sexual-de-dos-ninas/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-30",
-   "lugares": [
-    "Alto Paraná"
-   ]
-  },
-  {
-   "titulo": "Roban 200 celulares en Ciudad del Este: sospechosos tenían más de tres órdenes de captura",
-   "url": "https://www.npy.com.py/noticias/nacionales/roban-200-celulares-en-ciudad-del-este-sospechosos-tenian-mas-de-tres-ordenes-de-captura",
-   "dominio": "npy.com.py",
-   "fecha": "2026-11-30",
-   "lugares": [
-    "Ciudad del Este"
-   ]
-  },
-  {
-   "titulo": "Denuncian uso de recursos de Itaipú en la casa de un gerente de la binacional",
-   "url": "https://www.abc.com.py/este/2026/11/30/denuncian-uso-de-recursos-de-itaipu-en-la-casa-de-un-gerente-de-la-binacional/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-30",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Río Paraguay desborda y deja aisladas a comunidades de Puerto Antequera",
-   "url": "https://www.abc.com.py/clima/2026/11/30/rio-paraguay-desborda-y-deja-aisladas-a-comunidades-de-puerto-antequera/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-30",
-   "lugares": []
-  },
-  {
-   "titulo": "Tarifa de Itaipú: Zárate dice que al costo no alcanza y Nicanor pide baja gradual",
-   "url": "https://www.abc.com.py/economia/2026/11/30/tarifa-de-itaipu-zarate-dice-que-al-costo-no-alcanza-y-nicanor-pide-baja-gradual/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-30",
-   "lugares": [
-    "Zárate",
-    "Itaipú"
    ]
   }
  ]
