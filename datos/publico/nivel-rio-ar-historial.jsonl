@@ -2452,3 +2452,6 @@
 {"id": 45, "estacion": "Ibicuy", "fecha": "2026-12-05", "nivel_m": 1.65}
 {"id": 57, "estacion": "Puerto Formosa", "fecha": "2026-12-05", "nivel_m": 5.89}
 {"id": 79, "estacion": "Concordia", "fecha": "2026-12-05", "nivel_m": 8.16}
+{"id": 85, "estacion": "Buenos Aires", "fecha": "2026-12-05", "nivel_m": 1.075}
+{"id": 1699, "estacion": "Nueva Palmira", "fecha": "2026-12-05", "nivel_m": 1.443}
+{"id": 1699, "estacion": "Nueva Palmira", "fecha": "2026-12-06", "nivel_m": 1.35}
