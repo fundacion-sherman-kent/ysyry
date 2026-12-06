@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-05T20:21:39Z",
+ "obtenido": "2026-12-06T02:16:24Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 27,
+   "items": 26,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 83,
+   "items": 80,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 367,
+   "items": 370,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -193,7 +193,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 2
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -208,7 +208,7 @@
    "url": "https://www.pontaporainforma.com.br/feed",
    "ok": true,
    "items": 10,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -256,7 +256,7 @@
    "url": "https://www.clarin.com/rss/policiales/",
    "ok": true,
    "items": 10,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -264,7 +264,7 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 2,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -302,6 +302,77 @@
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "Cayó una banda tenía base en Dubai y desde Argentina enviaba cocaína a Europa en barco",
+   "url": "https://www.clarin.com/policiales/cayo-banda-base-dubai-argentina-enviaba-cocaina-europa-barco_0_1tchPm4uN8.html",
+   "dominio": "clarin.com",
+   "clase": "prensa",
+   "fecha": "2026-12-05",
+   "tipos": [
+    [
+     "decomiso",
+     "Decomiso o incautación"
+    ]
+   ],
+   "lugares": [
+    "Dock Sud"
+   ],
+   "ubicacion": [
+    -34.65,
+    -58.35
+   ],
+   "zona": "z1",
+   "cantidad": {
+    "valor": 105.0,
+    "unidad": "kilos"
+   },
+   "puntaje": 6,
+   "rio": false,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "clarin.com",
+     "clase": "prensa",
+     "url": "https://www.clarin.com/policiales/cayo-banda-base-dubai-argentina-enviaba-cocaina-europa-barco_0_1tchPm4uN8.html"
+    }
+   ],
+   "id": "ba0a0ef912",
+   "verificado": true
+  },
+  {
+   "titulo": "Ponta Porã: PM de Nova Itamarati recupera caminhonete furtada e apreende droga",
+   "url": "https://www.pontaporainforma.com.br/ponta-pora-pm-de-nova-itamarati-recupera-caminhonete-furtada-e-apreende-droga/",
+   "dominio": "pontaporainforma.com.br",
+   "clase": "prensa",
+   "fecha": "2026-12-05",
+   "tipos": [
+    [
+     "decomiso",
+     "Decomiso o incautación"
+    ]
+   ],
+   "lugares": [
+    "Ponta Porã"
+   ],
+   "ubicacion": [
+    -22.54,
+    -55.73
+   ],
+   "zona": "z4",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": false,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "pontaporainforma.com.br",
+     "clase": "prensa",
+     "url": "https://www.pontaporainforma.com.br/ponta-pora-pm-de-nova-itamarati-recupera-caminhonete-furtada-e-apreende-droga/"
+    }
+   ],
+   "id": "701a930fba",
+   "verificado": true
+  },
   {
    "titulo": "Mariano Roque Alonso asiste a 30 familias afectadas por la crecida del río Paraguay",
    "url": "http://www.lanacion.com.py/pais/2026/12/05/mariano-roque-alonso-asiste-a-30-familias-afectadas-por-la-crecida-del-rio-paraguay/",
@@ -1837,6 +1908,33 @@
  ],
  "sin_tipo": [
   {
+   "titulo": "Avanza el Viaducto Las Residentas",
+   "url": "http://www.lanacion.com.py/ojo/2026/12/05/avanza-el-viaducto-las-residentas/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Posadas: tras un operativo en el barrio San Lorenzo, cayó “El Gordo” por el robo de los 200 mil dólares",
+   "url": "https://misionesonline.net/2026/12/05/robo-200-mil-dolares-posadas/",
+   "dominio": "misionesonline.net",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Apóstoles: un hombre terminó hospitalizado con múltiples fracturas tras una agresión",
+   "url": "https://misionesonline.net/2026/12/05/agresion-hombre-fracturas-faciales/",
+   "dominio": "misionesonline.net",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
    "titulo": "Un agente policial falleció tras chocar contra la baranda del viaducto en Asunción",
    "url": "http://www.lanacion.com.py/pais/2026/12/05/un-agente-policial-fallecio-tras-chocar-contra-la-baranda-del-viaducto-en-asuncion/",
    "dominio": "lanacion.com.py",
@@ -1900,6 +1998,51 @@
    ]
   },
   {
+   "titulo": "Posadas | Detuvieron a un hombre que cruzó en rojo, chocó con otra moto y le encontraron cocaína",
+   "url": "https://misionesonline.net/2026/12/05/choque-posadas-motociclista-detenido/",
+   "dominio": "misionesonline.net",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Detuvieron al tercer sospechoso por el robo de 200 mil dólares en Posadas",
+   "url": "https://www.primeraedicion.com.ar/nota/101166734/detuvieron-al-tercer-sospechoso-por-el-robo-de-200-mil-dolares-en-posadas/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Apuñalaron a un adolescente de 14 años en Posadas: demoraron a dos menores",
+   "url": "https://www.primeraedicion.com.ar/nota/101166695/apunalaron-a-un-adolescente-de-14-anos-en-posadas-demoraron-a-dos-menores/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "PM encontra motocicletas com ‘miolos da chave’ violados escondidas em uma casa",
+   "url": "https://www.douradosnews.com.br/policia/2026/12/05/pm-encontra-motocicletas-com-miolos-da-chave-violados-escondidas-em-uma-casa.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Homem é preso suspeito de ameaçar companheira e tentar incendiar residência",
+   "url": "https://www.douradosnews.com.br/policia/2026/12/05/homem-e-preso-suspeito-de-ameacar-companheira-e-tentar-incendiar-residencia.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-05",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
    "titulo": "PM de Antônio João conduz homem à delegacia por desacato, ameaça e resistência",
    "url": "https://www.pontaporainforma.com.br/pm-de-antonio-joao-conduz-homem-a-delegacia-por-desacato-ameaca-e-resistencia/",
    "dominio": "pontaporainforma.com.br",
@@ -1931,24 +2074,6 @@
    "titulo": "PM prende motorista com carga de cigarros e vapes na BR-463 em Ponta Porã",
    "url": "https://acritica.net/policia/apreensao-cigarros-ponta-pora/",
    "dominio": "acritica.net",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "PM encontra motocicletas com ‘miolos da chave’ violados escondidas em uma casa",
-   "url": "https://www.douradosnews.com.br/policia/2026/12/05/pm-encontra-motocicletas-com-miolos-da-chave-violados-escondidas-em-uma-casa.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Homem é preso suspeito de ameaçar companheira e tentar incendiar residência",
-   "url": "https://www.douradosnews.com.br/policia/2026/12/05/homem-e-preso-suspeito-de-ameacar-companheira-e-tentar-incendiar-residencia.html",
-   "dominio": "douradosnews.com.br",
    "fecha": "2026-12-05",
    "lugares": [
     "Ponta Porã"
@@ -2285,6 +2410,15 @@
    ]
   },
   {
+   "titulo": "SENAD DESTRUYE CULTIVOS DE MARIHUANA EQUIVALENTES A 18 TONELADAS EN CERRO CORÁ",
+   "url": "https://senad.gov.py/senad-destruye-cultivos-de-marihuana-equivalentes-a-18-toneladas-en-cerro-cora/",
+   "dominio": "senad.gov.py",
+   "fecha": "2026-12-03",
+   "lugares": [
+    "Pedro Juan Caballero"
+   ]
+  },
+  {
    "titulo": "Imputan a funcionario de Itaipú por presunta violencia familiar en Hernandarias",
    "url": "https://www.abc.com.py/policiales/2026/12/03/imputan-a-funcionario-de-itaipu-por-presunta-violencia-familiar-en-hernandarias/",
    "dominio": "abc.com.py",
@@ -2292,15 +2426,6 @@
    "lugares": [
     "Itaipú",
     "Hernandarias"
-   ]
-  },
-  {
-   "titulo": "SENAD DESTRUYE CULTIVOS DE MARIHUANA EQUIVALENTES A 18 TONELADAS EN CERRO CORÁ",
-   "url": "https://senad.gov.py/senad-destruye-cultivos-de-marihuana-equivalentes-a-18-toneladas-en-cerro-cora/",
-   "dominio": "senad.gov.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Pedro Juan Caballero"
    ]
   },
   {
@@ -2870,57 +2995,6 @@
    "lugares": [
     "Zárate",
     "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Ueno Bank, Itaipú y máquinas de votación: los temas que tratará el Senado",
-   "url": "https://www.abc.com.py/politica/2026/11/30/ueno-bank-itaipu-y-maquinas-de-votacion-los-temas-que-tratara-el-senado/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-30",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Bloque democrático tiende a rechazar a Hugo Zárate para Itaipú y Constitucionales suspende audiencias",
-   "url": "https://www.abc.com.py/politica/2026/11/30/bloque-democratico-tiende-a-rechazar-a-hugo-zarate-para-itaipu-y-constitucionales-suspende-audiencias/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-30",
-   "lugares": [
-    "Zárate",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "LN PM: edición del 30 de noviembre",
-   "url": "http://www.lanacion.com.py/tapa-lnpm/2026/11/30/ln-pm-edicion-del-30-de-noviembre/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-30",
-   "lugares": []
-  },
-  {
-   "titulo": "Paraguay y Argentina reactivan proyectos para construir dos represas sobre el río Paraná",
-   "url": "http://www.lanacion.com.py/politica/2026/11/30/paraguay-y-argentina-reactivan-proyectos-para-construir-dos-represas-sobre-el-rio-parana/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-11-30",
-   "lugares": []
-  },
-  {
-   "titulo": "Imputan a cinco policías por liberación de un presunto integrante del PCC en el Departamento Judicial",
-   "url": "https://www.npy.com.py/noticias/nacionales/imputan-a-cinco-policias-por-liberacion-de-un-presunto-integrante-del-pcc-en-el-departamento-judicial",
-   "dominio": "npy.com.py",
-   "fecha": "2026-11-30",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Posadas: Casi 10 millones de pesos en mercadería secuestrada en 15 días",
-   "url": "https://www.primeraedicion.com.ar/nota/101164994/posadas-casi-10-millones-de-pesos-en-mercaderia-secuestrada-en-15-dias/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-11-30",
-   "lugares": [
-    "Posadas"
    ]
   }
  ]
