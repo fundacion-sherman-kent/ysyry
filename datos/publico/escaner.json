@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-06T11:44:13Z",
+ "obtenido": "2026-12-06T20:22:34Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 25,
+   "items": 16,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -47,7 +47,7 @@
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 88,
+   "items": 93,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 370,
+   "items": 373,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -193,7 +193,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 3
+   "fallos_seguidos": 4
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -208,7 +208,7 @@
    "url": "https://www.pontaporainforma.com.br/feed",
    "ok": true,
    "items": 10,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -247,7 +247,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 13,
+   "items": 10,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -1945,16 +1945,18 @@
  ],
  "sin_tipo": [
   {
-   "titulo": "Llegan casi 700 migrantes más en ocho barcazas a la isla de El Hierro (España) el sábado",
-   "url": "https://www.abc.com.py/internacionales/2026/12/06/llegan-casi-700-migrantes-mas-en-ocho-barcazas-a-la-isla-de-el-hierro-espana-el-sabado/",
+   "titulo": "PLRA advierte a Alliana y Cartes que no negocien Itaipú a espaldas de la ciudadanía",
+   "url": "https://www.abc.com.py/politica/2026/12/06/plra-advierte-a-alliana-y-cartes-que-no-negocien-itaipu-a-espaldas-de-la-ciudadania/",
    "dominio": "abc.com.py",
    "fecha": "2026-12-06",
-   "lugares": []
+   "lugares": [
+    "Itaipú"
+   ]
   },
   {
-   "titulo": "¿Tarifa social de Itaipú preservará la democracia?",
-   "url": "https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/12/06/tarifa-social-de-itaipu-preservara-la-democracia/",
-   "dominio": "abc.com.py",
+   "titulo": "PLRA presentará su propuesta técnica y política sobre el Anexo C y tarifa de Itaipú",
+   "url": "http://www.lanacion.com.py/politica/2026/12/06/plra-presentara-su-propuesta-tecnica-y-politica-sobre-el-anexo-c-y-tarifa-de-itaipu/",
+   "dominio": "lanacion.com.py",
    "fecha": "2026-12-06",
    "lugares": [
     "Itaipú"
@@ -1980,6 +1982,94 @@
    "titulo": "Avanza el Viaducto Las Residentas",
    "url": "http://www.lanacion.com.py/ojo/2026/12/05/avanza-el-viaducto-las-residentas/",
    "dominio": "lanacion.com.py",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Bomberos rescataron a un perro que había caído a un arroyo en Posadas",
+   "url": "https://www.primeraedicion.com.ar/nota/101166809/bomberos-rescataron-a-un-perro-que-habia-caido-a-un-arroyo-en-posadas/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Buscan a una adolescente de 16 años que se ausentó de un hogar en Corrientes",
+   "url": "https://www.diarioepoca.com/1397024-buscan-a-una-adolescente-de-16-anos-que-se-ausento-de-un-hogar-en-corrientes?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "Murió un policía correntino tras ser atropellado en la Ruta 5",
+   "url": "https://www.diarioepoca.com/1397022-murio-un-policia-correntino-tras-ser-atropellado-en-la-ruta-5?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "Río Paraguay sube 18 cm en Asunción y está al borde de la alerta roja",
+   "url": "https://www.abc.com.py/clima/2026/12/06/rio-paraguay-sube-18-cm-en-asuncion-y-esta-al-borde-de-la-alerta-roja/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Itaipú destinó US$ 684 millones a programas socioambientales el primer semestre de 2026",
+   "url": "https://www.abc.com.py/economia/2026/12/06/itaipu-destino-us-684-millones-a-programas-socioambientales-el-primer-semestre-de-2026/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Vítima identifica suspeito de furto de moto por câmeras e homem acaba preso",
+   "url": "https://www.douradosnews.com.br/policia/2026/12/06/vitima-identifica-suspeito-de-furto-de-moto-por-cameras-e-homem-acaba-preso.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Casal furta ferramentas avaliadas em mais de R$ 2 mil e acaba identificado",
+   "url": "https://www.douradosnews.com.br/policia/2026/12/06/casal-furta-ferramentas-avaliadas-em-mais-de-r-2-mil-e-acaba-identificado.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Após ameaçar filho da ex, homem é preso por descumprir medida protetiva",
+   "url": "https://www.douradosnews.com.br/policia/2026/12/06/apos-ameacar-filho-da-ex-homem-e-preso-por-descumprir-medida-protetiva.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Llegan casi 700 migrantes más en ocho barcazas a la isla de El Hierro (España) el sábado",
+   "url": "https://www.abc.com.py/internacionales/2026/12/06/llegan-casi-700-migrantes-mas-en-ocho-barcazas-a-la-isla-de-el-hierro-espana-el-sabado/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-06",
+   "lugares": []
+  },
+  {
+   "titulo": "¿Tarifa social de Itaipú preservará la democracia?",
+   "url": "https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/12/06/tarifa-social-de-itaipu-preservara-la-democracia/",
+   "dominio": "abc.com.py",
    "fecha": "2026-12-06",
    "lugares": [
     "Itaipú"
@@ -2935,98 +3025,6 @@
    "lugares": [
     "Itaipú",
     "Yacyretá"
-   ]
-  },
-  {
-   "titulo": "Paraguay y Argentina reactivan proyectos para construir represas",
-   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/01/paraguay-y-argentina-reactivan-proyectos-para-construir-represas/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Brasil y Argentina ponen en marcha una nueva aduana en la Triple Frontera",
-   "url": "https://www.perfil.com/nea/brasil-y-argentina-ponen-en-marcha-una-nueva-aduana-en-la-triple-frontera-axezO2J4ZSFX",
-   "dominio": "perfil.com",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Triple Frontera",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Polícia ouve testemunha e busca imagens de assassino de estudante de medicina",
-   "url": "https://www.campograndenews.com.br/cidades/interior/policia-ouve-testemunha-e-busca-imagens-de-assassino-de-estudante-de-medicina",
-   "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Rio Paraguai atinge maior nível desde 2023 em Porto Murtinho",
-   "url": "https://correiodoestado.com.br/cidades/2026/12/01/rio-paraguai-atinge-maior-nivel-desde-2023-em-porto-murtinho.html",
-   "dominio": "correiodoestado.com.br",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Porto Murtinho"
-   ]
-  },
-  {
-   "titulo": "Región | Expertos confirmaron que la represa de Itaipú mantiene su máxima seguridad tras 40 años de operación",
-   "url": "https://misionesonline.net/2026/12/01/region-itaipu-seguridad/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Inversores chinos evalúan instalar una planta de biomasa forestal en Puerto Esperanza",
-   "url": "https://misionesonline.net/2026/12/01/evaluan-instalar-una-planta-de-biomasa-en-puerto-esperanza/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Una alerta vecinal permitió detener a un presunto robacables en Posadas",
-   "url": "https://www.primeraedicion.com.ar/nota/101165178/una-alerta-vecinal-permitio-detener-a-un-presunto-robacables-en-posadas/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Insultó a policías, arrojó piedras y terminó detenida",
-   "url": "https://www.primeraedicion.com.ar/nota/101165177/mujer-detenida-posadas-arrojo-piedras-patrullero/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "O que muda para quem atravessa a fronteira entre Brasil e Argentina com a abertura da nova aduana no Paraná",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/30/aduana-fronteira-entre-brasil-e-argentina.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-11-30",
-   "lugares": [
-    "Foz do Iguaçu",
-    "Puerto Iguazú"
-   ]
-  },
-  {
-   "titulo": "Operativo policial en Asunción: tres demorados y vairos objetos incautados",
-   "url": "https://www.abc.com.py/policiales/2026/11/30/operativo-policial-en-asuncion-tres-demorados-y-vairos-objetos-incautados/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-11-30",
-   "lugares": [
-    "Asunción"
    ]
   }
  ]
