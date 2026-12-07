@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-07T02:28:07Z",
+ "obtenido": "2026-12-07T13:06:34Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 12,
+   "items": 11,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -39,7 +39,7 @@
    "url": "https://www.clarin.com/rss/lo-ultimo/",
    "ok": true,
    "items": 10,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 92,
+   "items": 93,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 328,
+   "items": 307,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -189,10 +189,11 @@
   {
    "dominio": "campograndenews.com.br",
    "url": "https://www.campograndenews.com.br/rss",
-   "ok": true,
-   "items": 20,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "HTTP Error 403: Forbidden",
+   "fallos_seguidos": 1
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -223,7 +224,7 @@
    "url": "https://www.misionesonline.net/feed/",
    "ok": true,
    "items": 10,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -246,7 +247,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 11,
+   "items": 10,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -263,7 +264,7 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -301,6 +302,76 @@
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "Incautaron 46 kilos de cocaína que tenían como destino Misiones y detuvieron a cuatro sospechosos",
+   "url": "https://misionesonline.net/2026/12/07/cocaina-que-tenian-como-destino-misiones/",
+   "dominio": "misionesonline.net",
+   "clase": "prensa",
+   "fecha": "2026-12-07",
+   "tipos": [
+    [
+     "decomiso",
+     "Decomiso o incautación"
+    ],
+    [
+     "estado",
+     "Operativo de una fuerza del Estado"
+    ]
+   ],
+   "lugares": [
+    "Misiones (ubicación imprecisa)"
+   ],
+   "ubicacion": [
+    -26.9,
+    -54.7
+   ],
+   "zona": "general",
+   "cantidad": {
+    "valor": 46.0,
+    "unidad": "kilos"
+   },
+   "puntaje": 7,
+   "rio": false,
+   "imprecisa": true,
+   "medios": [
+    {
+     "dominio": "misionesonline.net",
+     "clase": "prensa",
+     "url": "https://misionesonline.net/2026/12/07/cocaina-que-tenian-como-destino-misiones/"
+    }
+   ],
+   "id": "58fbe67bb0",
+   "verificado": true
+  },
+  {
+   "titulo": "Súper Niño en Argentina, EN VIVO: cuándo llegará el pico de las lluvias y cuáles serán las provincias más afectadas",
+   "url": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-llegara-pico-lluvias-provincias-afectadas_0_vWpNiIfAFq.html",
+   "dominio": "clarin.com",
+   "clase": "prensa",
+   "fecha": "2026-12-07",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "clarin.com",
+     "clase": "prensa",
+     "url": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-llegara-pico-lluvias-provincias-afectadas_0_vWpNiIfAFq.html"
+    }
+   ],
+   "id": "12185b95d2",
+   "verificado": true
+  },
   {
    "titulo": "De Paraguay al conurbano: una encomienda con 73 celulares destapó una red de contrabando que movió 37 toneladas",
    "url": "https://www.infobae.com/sociedad/policiales/2026/12/06/de-paraguay-al-conurbano-una-encomienda-con-73-celulares-destapo-una-red-de-contrabando-que-movio-37-toneladas/",
@@ -1868,6 +1939,70 @@
  ],
  "sin_tipo": [
   {
+   "titulo": "Ñandutí, ao po’i y cerámica protagonizarán la próxima feria SoMOs Artesanía 2026",
+   "url": "http://www.lanacion.com.py/pais/2026/12/07/nanduti-ao-poi-y-ceramica-protagonizaran-la-proxima-feria-somos-artesania-2026/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-07",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Encarnación: hallan sin vida a un hombre de 57 años en aguas del río Paraná",
+   "url": "http://www.lanacion.com.py/pais/2026/12/07/encarnacion-hallan-sin-vida-a-un-hombre-de-57-anos-en-aguas-del-rio-parana/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-07",
+   "lugares": [
+    "Encarnación"
+   ]
+  },
+  {
+   "titulo": "Fiscalía allana puesto de la Patrulla Caminera e incauta un alcoholímetro en Canindeyú",
+   "url": "http://www.lanacion.com.py/pais/2026/12/07/fiscalia-allana-puesto-de-la-patrulla-caminera-e-incauta-un-alcoholimetro-en-canindeyu/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-07",
+   "lugares": [
+    "Canindeyú"
+   ]
+  },
+  {
+   "titulo": "Cataratas se llevó el Seven del Club CAPRI",
+   "url": "https://www.primeraedicion.com.ar/nota/101167053/cataratas-se-llevo-el-seven-del-club-capri/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-07",
+   "lugares": [
+    "Puerto Iguazú",
+    "Triple Frontera"
+   ]
+  },
+  {
+   "titulo": "Violencia familiar, amenazas y disturbios: siete detenidos en operativos en Misiones",
+   "url": "https://www.primeraedicion.com.ar/nota/101167026/violencia-familiar-amenazas-disturbios-siete-detenidos-misiones/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-07",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Le preguntaron la hora, le arrebataron el celular y terminaron detenidas",
+   "url": "https://www.primeraedicion.com.ar/nota/101166891/posadas-preguntaron-hora-robo-celular-dos-detenidas/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-07",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Itaipú tiene US$ 778 millones en Paraguay, pero su balance de junio no decía en qué bancos",
+   "url": "https://www.abc.com.py/economia/2026/12/07/itaipu-tiene-us-778-millones-en-paraguay-pero-su-balance-de-junio-no-decia-en-que-bancos/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-07",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
    "titulo": "Brasil y Paraguay definieron una nueva reunión para negociar la tarifa de Itaipú y la revisión del Anexo C",
    "url": "https://misionesonline.net/2026/12/06/brasil-paraguay-itaipu-anexo-c/",
    "dominio": "misionesonline.net",
@@ -1892,6 +2027,42 @@
    "fecha": "2026-12-06",
    "lugares": [
     "Itaipú"
+   ]
+  },
+  {
+   "titulo": "PLRA advierte a Alliana y Cartes que no negocien Itaipú a espaldas de la ciudadanía",
+   "url": "https://www.abc.com.py/politica/2026/12/06/plra-advierte-a-alliana-y-cartes-que-no-negocien-itaipu-a-espaldas-de-la-ciudadania/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Río Paraguay sube 18 cm en Asunción y está al borde de la alerta roja",
+   "url": "https://www.abc.com.py/clima/2026/12/06/rio-paraguay-sube-18-cm-en-asuncion-y-esta-al-borde-de-la-alerta-roja/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Itaipú destinó US$ 684 millones a programas socioambientales el primer semestre de 2026",
+   "url": "https://www.abc.com.py/economia/2026/12/06/itaipu-destino-us-684-millones-a-programas-socioambientales-el-primer-semestre-de-2026/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Vítima identifica suspeito de furto de moto por câmeras e homem acaba preso",
+   "url": "https://www.douradosnews.com.br/policia/2026/12/06/vitima-identifica-suspeito-de-furto-de-moto-por-cameras-e-homem-acaba-preso.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Ponta Porã"
    ]
   },
   {
@@ -1929,47 +2100,11 @@
    ]
   },
   {
-   "titulo": "PLRA advierte a Alliana y Cartes que no negocien Itaipú a espaldas de la ciudadanía",
-   "url": "https://www.abc.com.py/politica/2026/12/06/plra-advierte-a-alliana-y-cartes-que-no-negocien-itaipu-a-espaldas-de-la-ciudadania/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-06",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Río Paraguay sube 18 cm en Asunción y está al borde de la alerta roja",
-   "url": "https://www.abc.com.py/clima/2026/12/06/rio-paraguay-sube-18-cm-en-asuncion-y-esta-al-borde-de-la-alerta-roja/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-06",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Itaipú destinó US$ 684 millones a programas socioambientales el primer semestre de 2026",
-   "url": "https://www.abc.com.py/economia/2026/12/06/itaipu-destino-us-684-millones-a-programas-socioambientales-el-primer-semestre-de-2026/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-06",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
    "titulo": "Patrimônio Mundial no Pantanal pode crescer 35,6% com reservas da Serra do Amolar",
    "url": "https://acritica.net/meio-ambiente/patrimonio-mundial-pantanal-unesco-ampliacao-35-6-serra-do-amolar/",
    "dominio": "acritica.net",
    "fecha": "2026-12-06",
    "lugares": []
-  },
-  {
-   "titulo": "Vítima identifica suspeito de furto de moto por câmeras e homem acaba preso",
-   "url": "https://www.douradosnews.com.br/policia/2026/12/06/vitima-identifica-suspeito-de-furto-de-moto-por-cameras-e-homem-acaba-preso.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-06",
-   "lugares": [
-    "Ponta Porã"
-   ]
   },
   {
    "titulo": "Casal furta ferramentas avaliadas em mais de R$ 2 mil e acaba identificado",
@@ -2880,70 +3015,6 @@
    "fecha": "2026-12-02",
    "lugares": [
     "Asunción"
-   ]
-  },
-  {
-   "titulo": "Sanesul vai assumir cobrança da taxa de coleta de lixo em Ponta Porã por 12 meses",
-   "url": "https://www.pontaporainforma.com.br/sanesul-vai-assumir-cobranca-da-taxa-de-coleta-de-lixo-em-ponta-pora-por-12-meses/",
-   "dominio": "pontaporainforma.com.br",
-   "fecha": "2026-12-02",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Robaron bicicletas y materiales de construcción, los vendieron y terminaron bajo investigación: hay un detenido",
-   "url": "https://misionesonline.net/2026/12/02/robaron-bicicletas-y-materiales-de-construccion/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-12-02",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Extraditan a la Argentina al cuatrero brasileño que sembraba el terror en las costas del río Uruguay",
-   "url": "https://www.clarin.com/policiales/extraditan-argentina-cuatrero-brasileno-sembraba-terror-costas-rio-uruguay_0_4d2uGIwpAd.html",
-   "dominio": "clarin.com",
-   "fecha": "2026-12-02",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "JORNADAS DE CAPACITACIÓN Y SOCIALIZACIÓN DEL MECIP EN CIUDAD DEL ESTE",
-   "url": "https://annp.gov.py/?p=24391",
-   "dominio": "annp.gov.py",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Ciudad del Este"
-   ]
-  },
-  {
-   "titulo": "Operação contra tráfico internacional de pessoas resgata nove mulheres e mira esquema suspeito de recrutar paraguaias para exploração sexual no Paraná",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/01/operacao-contra-trafico-internacional-de-pessoas-pr.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Marechal Cândido Rondon"
-   ]
-  },
-  {
-   "titulo": "Menos de 24 horas após abertura, aduana na fronteira entre Brasil e Argentina registra primeira grande apreensão",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/01/apreensao-aduana-nova-argentina.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Foz do Iguaçu",
-    "Puerto Iguazú"
-   ]
-  },
-  {
-   "titulo": "Após alerta do FBI, estudante de medicina brasileiro é preso no Paraguai suspeito de usar IA para planejar crime contra companheira grávida",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/01/apos-alerta-do-fbi-estudante-de-medicina-brasileiro-e-preso-no-paraguai.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Foz do Iguaçu"
    ]
   }
  ]
