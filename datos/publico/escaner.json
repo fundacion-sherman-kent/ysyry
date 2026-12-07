@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-06T20:22:34Z",
+ "obtenido": "2026-12-07T02:28:07Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 16,
+   "items": 12,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 93,
+   "items": 92,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 373,
+   "items": 328,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -189,11 +189,10 @@
   {
    "dominio": "campograndenews.com.br",
    "url": "https://www.campograndenews.com.br/rss",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 20,
    "candidatos": 0,
-   "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 4
+   "fallos_seguidos": 0
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -247,7 +246,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 10,
+   "items": 11,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -1865,92 +1864,25 @@
    ],
    "id": "94039af96b",
    "verificado": true
-  },
-  {
-   "titulo": "Senad desarticula dos focos de microtráfico y se incautan de más de 500 dosis de droga en Sajonia",
-   "url": "http://www.lanacion.com.py/judiciales/2026/11/22/senad-desarticula-dos-focos-de-microtrafico-y-se-incautan-de-mas-de-500-dosis-de-droga-en-sajonia/",
-   "dominio": "lanacion.com.py",
-   "clase": "prensa",
-   "fecha": "2026-11-22",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ],
-    [
-     "detencion",
-     "Detención u operativo contra el crimen organizado"
-    ],
-    [
-     "estado",
-     "Operativo de una fuerza del Estado"
-    ]
-   ],
-   "lugares": [
-    "Asunción"
-   ],
-   "ubicacion": [
-    -25.28,
-    -57.63
-   ],
-   "zona": "z5",
-   "cantidad": null,
-   "puntaje": 8,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "lanacion.com.py",
-     "clase": "prensa",
-     "url": "http://www.lanacion.com.py/judiciales/2026/11/22/senad-desarticula-dos-focos-de-microtrafico-y-se-incautan-de-mas-de-500-dosis-de-droga-en-sajonia/"
-    }
-   ],
-   "id": "79f63ad719",
-   "verificado": true
-  },
-  {
-   "titulo": "Allanamiento en Luque vincula a “piratas del asfalto” con el rapto de dos policías en Asunción",
-   "url": "https://www.abc.com.py/policiales/2026/11/22/allanamiento-en-luque-vincula-a-piratas-del-asfalto-con-el-rapto-de-dos-policias-en-asuncion/",
-   "dominio": "abc.com.py",
-   "clase": "prensa",
-   "fecha": "2026-11-22",
-   "tipos": [
-    [
-     "pirateria",
-     "Piratería o robo de carga"
-    ]
-   ],
-   "lugares": [
-    "Asunción"
-   ],
-   "ubicacion": [
-    -25.28,
-    -57.63
-   ],
-   "zona": "z5",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "abc.com.py",
-     "clase": "prensa",
-     "url": "https://www.abc.com.py/policiales/2026/11/22/allanamiento-en-luque-vincula-a-piratas-del-asfalto-con-el-rapto-de-dos-policias-en-asuncion/"
-    }
-   ],
-   "id": "d37e5eed58",
-   "verificado": true
   }
  ],
  "sin_tipo": [
   {
-   "titulo": "PLRA advierte a Alliana y Cartes que no negocien Itaipú a espaldas de la ciudadanía",
-   "url": "https://www.abc.com.py/politica/2026/12/06/plra-advierte-a-alliana-y-cartes-que-no-negocien-itaipu-a-espaldas-de-la-ciudadania/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-06",
+   "titulo": "Brasil y Paraguay definieron una nueva reunión para negociar la tarifa de Itaipú y la revisión del Anexo C",
+   "url": "https://misionesonline.net/2026/12/06/brasil-paraguay-itaipu-anexo-c/",
+   "dominio": "misionesonline.net",
+   "fecha": "2026-12-07",
    "lugares": [
     "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Dolor por la muerte de un policía en Corrientes: lo atropellaron cuando iba a trabajar y el conductor escapó",
+   "url": "https://misionesonline.net/2026/12/06/corrientes-policia-tragedia/",
+   "dominio": "misionesonline.net",
+   "fecha": "2026-12-07",
+   "lugares": [
+    "Corrientes"
    ]
   },
   {
@@ -1977,6 +1909,85 @@
    "dominio": "lanacion.com.py",
    "fecha": "2026-12-06",
    "lugares": []
+  },
+  {
+   "titulo": "PM de Aral Moreira atende ocorrência de violência doméstica após mulher ameaçar marido com faca",
+   "url": "https://www.pontaporainforma.com.br/pm-de-aral-moreira-atende-ocorrencia-de-violencia-domestica-apos-mulher-ameacar-marido-com-faca/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Aral Moreira"
+   ]
+  },
+  {
+   "titulo": "Posadas: un detenido y un prófugo, tras intentar robarle la moto a un joven",
+   "url": "https://www.primeraedicion.com.ar/nota/101166899/posadas-un-detenido-y-un-profugo-tras-intentar-robarle-la-moto-a-un-joven/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "PLRA advierte a Alliana y Cartes que no negocien Itaipú a espaldas de la ciudadanía",
+   "url": "https://www.abc.com.py/politica/2026/12/06/plra-advierte-a-alliana-y-cartes-que-no-negocien-itaipu-a-espaldas-de-la-ciudadania/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Río Paraguay sube 18 cm en Asunción y está al borde de la alerta roja",
+   "url": "https://www.abc.com.py/clima/2026/12/06/rio-paraguay-sube-18-cm-en-asuncion-y-esta-al-borde-de-la-alerta-roja/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Itaipú destinó US$ 684 millones a programas socioambientales el primer semestre de 2026",
+   "url": "https://www.abc.com.py/economia/2026/12/06/itaipu-destino-us-684-millones-a-programas-socioambientales-el-primer-semestre-de-2026/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Patrimônio Mundial no Pantanal pode crescer 35,6% com reservas da Serra do Amolar",
+   "url": "https://acritica.net/meio-ambiente/patrimonio-mundial-pantanal-unesco-ampliacao-35-6-serra-do-amolar/",
+   "dominio": "acritica.net",
+   "fecha": "2026-12-06",
+   "lugares": []
+  },
+  {
+   "titulo": "Vítima identifica suspeito de furto de moto por câmeras e homem acaba preso",
+   "url": "https://www.douradosnews.com.br/policia/2026/12/06/vitima-identifica-suspeito-de-furto-de-moto-por-cameras-e-homem-acaba-preso.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Casal furta ferramentas avaliadas em mais de R$ 2 mil e acaba identificado",
+   "url": "https://www.douradosnews.com.br/policia/2026/12/06/casal-furta-ferramentas-avaliadas-em-mais-de-r-2-mil-e-acaba-identificado.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Após ameaçar filho da ex, homem é preso por descumprir medida protetiva",
+   "url": "https://www.douradosnews.com.br/policia/2026/12/06/apos-ameacar-filho-da-ex-homem-e-preso-por-descumprir-medida-protetiva.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-06",
+   "lugares": [
+    "Ponta Porã"
+   ]
   },
   {
    "titulo": "Avanza el Viaducto Las Residentas",
@@ -2012,51 +2023,6 @@
    "fecha": "2026-12-06",
    "lugares": [
     "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Río Paraguay sube 18 cm en Asunción y está al borde de la alerta roja",
-   "url": "https://www.abc.com.py/clima/2026/12/06/rio-paraguay-sube-18-cm-en-asuncion-y-esta-al-borde-de-la-alerta-roja/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-06",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Itaipú destinó US$ 684 millones a programas socioambientales el primer semestre de 2026",
-   "url": "https://www.abc.com.py/economia/2026/12/06/itaipu-destino-us-684-millones-a-programas-socioambientales-el-primer-semestre-de-2026/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-06",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Vítima identifica suspeito de furto de moto por câmeras e homem acaba preso",
-   "url": "https://www.douradosnews.com.br/policia/2026/12/06/vitima-identifica-suspeito-de-furto-de-moto-por-cameras-e-homem-acaba-preso.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-06",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Casal furta ferramentas avaliadas em mais de R$ 2 mil e acaba identificado",
-   "url": "https://www.douradosnews.com.br/policia/2026/12/06/casal-furta-ferramentas-avaliadas-em-mais-de-r-2-mil-e-acaba-identificado.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-06",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Após ameaçar filho da ex, homem é preso por descumprir medida protetiva",
-   "url": "https://www.douradosnews.com.br/policia/2026/12/06/apos-ameacar-filho-da-ex-homem-e-preso-por-descumprir-medida-protetiva.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-06",
-   "lugares": [
-    "Ponta Porã"
    ]
   },
   {
@@ -2978,53 +2944,6 @@
    "fecha": "2026-12-01",
    "lugares": [
     "Foz do Iguaçu"
-   ]
-  },
-  {
-   "titulo": "Hernandarias: Fiscalía ordena búsqueda de una adolescente y su hijo",
-   "url": "https://www.abc.com.py/policiales/2026/12/01/hernandarias-fiscalia-ordena-busqueda-de-una-adolescente-y-su-hijo/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Hernandarias"
-   ]
-  },
-  {
-   "titulo": "Piden que un fiscal de Asunción investigue denuncia contra la gestión del gobernador Méndez",
-   "url": "https://www.abc.com.py/nacionales/chaco/2026/12/01/piden-que-un-fiscal-de-asuncion-investigue-denuncia-contra-la-gestion-del-gobernador-mendez/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Itaipú ya generó en 2026 más energía que en todo 2025 y aún le queda un mes",
-   "url": "https://www.abc.com.py/economia/2026/12/01/itaipu-ya-genero-en-2026-mas-energia-que-en-todo-2025-y-aun-le-queda-un-mes/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Zacarías Irún defiende a Zárate por depósitos de Itaipú en Ueno y niega que tenga responsabilidad",
-   "url": "https://www.abc.com.py/politica/2026/12/01/zacarias-irun-defiende-a-zarate-por-depositos-de-itaipu-en-ueno-y-niega-que-tenga-responsabilidad/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Zárate",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Comisión pide a Itaipú y Yacyretá nóminas de funcionarios y detalles de pagos mensuales",
-   "url": "http://www.lanacion.com.py/politica/2026/12/01/comision-pide-a-itaipu-y-yacyreta-nominas-de-funcionarios-y-detalles-de-pagos-mensuales/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-01",
-   "lugares": [
-    "Itaipú",
-    "Yacyretá"
    ]
   }
  ]
