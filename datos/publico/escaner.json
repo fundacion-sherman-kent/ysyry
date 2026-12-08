@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-08T04:16:57Z",
+ "obtenido": "2026-12-08T18:08:20Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 16,
+   "items": 14,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 86,
+   "items": 88,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 356,
+   "items": 340,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -189,11 +189,10 @@
   {
    "dominio": "campograndenews.com.br",
    "url": "https://www.campograndenews.com.br/rss",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 20,
    "candidatos": 0,
-   "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 2
+   "fallos_seguidos": 0
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -247,7 +246,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 13,
+   "items": 17,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -264,7 +263,7 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 3,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -1887,6 +1886,25 @@
  ],
  "sin_tipo": [
   {
+   "titulo": "¿Hasta cuándo tiene tiempo el Senado para tratar el acuerdo de Hugo Zárate para Itaipú?",
+   "url": "https://www.abc.com.py/politica/2026/12/08/hasta-cuando-tiene-tiempo-el-senado-para-tratar-el-acuerdo-de-hugo-zarate-para-itaipu/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-08",
+   "lugares": [
+    "Zárate",
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "En el Este, aprehenden a tres hombres por asalto en el que simularon ser deliverys",
+   "url": "http://www.lanacion.com.py/pais/2026/12/08/en-el-este-aprehenden-a-tres-hombres-por-asalto-en-el-que-simularon-ser-deliverys/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-08",
+   "lugares": [
+    "Ciudad del Este"
+   ]
+  },
+  {
    "titulo": "SEN asiste a familias en el Chaco y sigue evacuando en los bañados",
    "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/08/sen-asiste-a-familias-en-el-chaco-y-sigue-evacuando-en-los-banados/",
    "dominio": "lanacion.com.py",
@@ -1902,6 +1920,34 @@
    "fecha": "2026-12-08",
    "lugares": [
     "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Investigan un presunto femicidio en Puerto Rico: hallaron asesinada a puñaladas a una mujer de 32 años y hay un demorado",
+   "url": "https://misionesonline.net/2026/12/08/femicidio-en-puerto-rico/",
+   "dominio": "misionesonline.net",
+   "fecha": "2026-12-08",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Intentó vender una notebook pero no sabía la contraseña: era robada y fue detenido",
+   "url": "https://www.primeraedicion.com.ar/nota/101167347/intento-vender-una-notebook-pero-no-sabia-la-contrasena-era-robada-y-fue-detenido/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-08",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Misiones cerró el último fin de semana largo del 2026 con contrastes turísticos",
+   "url": "https://www.primeraedicion.com.ar/nota/101167378/turismo-misiones-iguazu-ocupacion-fin-semana-largo-diciembre-2026/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-08",
+   "lugares": [
+    "Posadas",
+    "Puerto Iguazú"
    ]
   },
   {
@@ -2914,52 +2960,6 @@
    "dominio": "agenciabrasil.ebc.com.br",
    "fecha": "2026-12-03",
    "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Refuerzan el servicio eléctrico de Iguazú ante el inicio de la temporada alta",
-   "url": "https://www.primeraedicion.com.ar/nota/101166089/puerto-iguazu-cortes-luz-operativo-emergencia-energia-misiones/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Puerto Iguazú"
-   ]
-  },
-  {
-   "titulo": "Atropelló a un motociclista y escapó: conductor buscado en Posadas",
-   "url": "https://www.primeraedicion.com.ar/nota/101166030/atropello-a-un-motociclista-y-escapo-conductor-buscado-en-posadas/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Corrientes: identificaron a tres sospechosos por el asalto y la tortura a un estanciero",
-   "url": "https://www.primeraedicion.com.ar/nota/101165966/corrientes-identificaron-a-tres-sospechosos-por-el-asalto-y-la-tortura-a-un-estanciero/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Valdés propuso a Adrián Luna Vázquez como nuevo Fiscal de Estado",
-   "url": "https://www.diarioepoca.com/1396800-valdes-propuso-a-adrian-luna-vazquez-como-nuevo-fiscal-de-estado?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Itaipú y Ueno Bank: Hugo Zárate debería estar preso, afirma Canese",
-   "url": "https://www.abc.com.py/economia/2026/12/03/itaipu-y-ueno-bank-zarate-deberia-estar-preso-afirma-canese/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Zárate",
     "Itaipú"
    ]
   }
