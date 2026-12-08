@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-07T13:06:34Z",
+ "obtenido": "2026-12-08T04:16:57Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 11,
+   "items": 16,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -39,7 +39,7 @@
    "url": "https://www.clarin.com/rss/lo-ultimo/",
    "ok": true,
    "items": 10,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 93,
+   "items": 86,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -159,14 +159,14 @@
    "url": "https://www.npy.com.py/index.rss",
    "ok": true,
    "items": 18,
-   "candidatos": 2,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 307,
+   "items": 356,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -193,7 +193,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 2
   },
   {
    "dominio": "correiodoestado.com.br",
@@ -224,7 +224,7 @@
    "url": "https://www.misionesonline.net/feed/",
    "ok": true,
    "items": 10,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -247,7 +247,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 10,
+   "items": 13,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -264,7 +264,7 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 0,
+   "candidatos": 3,
    "fallos_seguidos": 0
   },
   {
@@ -344,6 +344,40 @@
    "verificado": true
   },
   {
+   "titulo": "Nivel del río Paraguay en Asunción sube 20 centímetros y roza alerta roja",
+   "url": "https://www.abc.com.py/clima/2026/12/07/nivel-del-rio-paraguay-en-asuncion-sube-20-centimetros-y-roza-alerta-roja/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-07",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/clima/2026/12/07/nivel-del-rio-paraguay-en-asuncion-sube-20-centimetros-y-roza-alerta-roja/"
+    }
+   ],
+   "id": "6aba90eb85",
+   "verificado": true
+  },
+  {
    "titulo": "Súper Niño en Argentina, EN VIVO: cuándo llegará el pico de las lluvias y cuáles serán las provincias más afectadas",
    "url": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-llegara-pico-lluvias-provincias-afectadas_0_vWpNiIfAFq.html",
    "dominio": "clarin.com",
@@ -370,6 +404,64 @@
     }
    ],
    "id": "12185b95d2",
+   "verificado": true
+  },
+  {
+   "titulo": "Crecida del río Paraguay: 250 familias están albergadas en Puerto Botánico",
+   "url": "https://www.abc.com.py/nacionales/2026/12/07/crecida-del-rio-paraguay-250-familias-estan-albergadas-en-puerto-botanico/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-07",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/nacionales/2026/12/07/crecida-del-rio-paraguay-250-familias-estan-albergadas-en-puerto-botanico/"
+    }
+   ],
+   "id": "4fafa395a1",
+   "verificado": true
+  },
+  {
+   "titulo": "Crecida del río Paraguay: Esta es la zona del país más afectada, según la SEN",
+   "url": "https://www.abc.com.py/nacionales/2026/12/07/crecida-del-rio-paraguay-esta-es-la-zona-del-pais-mas-afectada-segun-la-sen/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-07",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/nacionales/2026/12/07/crecida-del-rio-paraguay-esta-es-la-zona-del-pais-mas-afectada-segun-la-sen/"
+    }
+   ],
+   "id": "a79f3e6f0e",
    "verificado": true
   },
   {
@@ -1791,153 +1883,108 @@
    ],
    "id": "ecd474db9a",
    "verificado": true
-  },
-  {
-   "titulo": "Ciudad del Este: incautan dos fusiles de guerra y desarticulan estructura criminal",
-   "url": "http://www.lanacion.com.py/pais/2026/11/23/ciudad-del-este-incautan-dos-fusiles-de-guerra-y-desarticulan-estructura-criminal/",
-   "dominio": "lanacion.com.py",
-   "clase": "prensa",
-   "fecha": "2026-11-23",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ],
-    [
-     "detencion",
-     "Detención u operativo contra el crimen organizado"
-    ],
-    [
-     "estado",
-     "Operativo de una fuerza del Estado"
-    ]
-   ],
-   "lugares": [
-    "Ciudad del Este"
-   ],
-   "ubicacion": [
-    -25.51,
-    -54.61
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 8,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "lanacion.com.py",
-     "clase": "prensa",
-     "url": "http://www.lanacion.com.py/pais/2026/11/23/ciudad-del-este-incautan-dos-fusiles-de-guerra-y-desarticulan-estructura-criminal/"
-    }
-   ],
-   "id": "ea02c3c944",
-   "verificado": true
-  },
-  {
-   "titulo": "SENAD CAPTURA A CUATRO PERSONAS CON FUSILES Y MUNICIONES DE ALTO CALIBRE EN CIUDAD DEL ESTE",
-   "url": "https://senad.gov.py/senad-captura-a-cuatro-personas-con-fusiles-y-municiones-de-alto-calibre-en-ciudad-del-este/",
-   "dominio": "senad.gov.py",
-   "clase": "oficial",
-   "fecha": "2026-11-23",
-   "tipos": [
-    [
-     "detencion",
-     "Detención u operativo contra el crimen organizado"
-    ]
-   ],
-   "lugares": [
-    "Ciudad del Este"
-   ],
-   "ubicacion": [
-    -25.51,
-    -54.61
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "senad.gov.py",
-     "clase": "oficial",
-     "url": "https://senad.gov.py/senad-captura-a-cuatro-personas-con-fusiles-y-municiones-de-alto-calibre-en-ciudad-del-este/"
-    }
-   ],
-   "id": "8b32a7f518",
-   "verificado": true
-  },
-  {
-   "titulo": "Hidrólogo de Yacyretá expone en la NASA avances sobre el pronóstico del río Paraná",
-   "url": "http://www.lanacion.com.py/pais/2026/11/23/hidrologo-de-yacyreta-expone-en-la-nasa-avances-sobre-el-pronostico-del-rio-parana/",
-   "dominio": "lanacion.com.py",
-   "clase": "prensa",
-   "fecha": "2026-11-23",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [
-    "Yacyretá"
-   ],
-   "ubicacion": [
-    -27.4,
-    -56.72
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "lanacion.com.py",
-     "clase": "prensa",
-     "url": "http://www.lanacion.com.py/pais/2026/11/23/hidrologo-de-yacyreta-expone-en-la-nasa-avances-sobre-el-pronostico-del-rio-parana/"
-    }
-   ],
-   "id": "cf777fded7",
-   "verificado": true
-  },
-  {
-   "titulo": "Imputan a joven detenido con dos fusiles de uso privativo de las fuerzas públicas",
-   "url": "http://www.lanacion.com.py/pais/2026/11/23/imputan-a-joven-detenido-con-dos-fusiles-de-uso-privativo-de-las-fuerzas-publicas/",
-   "dominio": "lanacion.com.py",
-   "clase": "prensa",
-   "fecha": "2026-11-23",
-   "tipos": [
-    [
-     "detencion",
-     "Detención u operativo contra el crimen organizado"
-    ]
-   ],
-   "lugares": [
-    "Alto Paraná"
-   ],
-   "ubicacion": [
-    -25.3,
-    -54.8
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 4,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "lanacion.com.py",
-     "clase": "prensa",
-     "url": "http://www.lanacion.com.py/pais/2026/11/23/imputan-a-joven-detenido-con-dos-fusiles-de-uso-privativo-de-las-fuerzas-publicas/"
-    }
-   ],
-   "id": "94039af96b",
-   "verificado": true
   }
  ],
  "sin_tipo": [
+  {
+   "titulo": "SEN asiste a familias en el Chaco y sigue evacuando en los bañados",
+   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/08/sen-asiste-a-familias-en-el-chaco-y-sigue-evacuando-en-los-banados/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-08",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Liberales plantearán tarifa justa para Itaipú",
+   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/08/liberales-plantearan-tarifa-justa-para-itaipu/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-08",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Puesto de asistencia de Itaipú ya recibió a 200.000 peregrinos",
+   "url": "http://www.lanacion.com.py/pais/2026/12/07/puesto-de-asistencia-de-itaipu-ya-recibio-a-200000-peregrinos/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-07",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "ANNP moderniza la Terminal Portuaria de Encarnación con obras en áreas operativas y administrativas",
+   "url": "http://www.lanacion.com.py/negocios/2026/12/07/annp-moderniza-la-terminal-portuaria-de-encarnacion-con-obras-en-areas-operativas-y-administrativas/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-07",
+   "lugares": [
+    "Encarnación"
+   ]
+  },
+  {
+   "titulo": "Compraba hacienda con cheques sin fondos: detuvieron a un hombre por una presunta estafa de más de $1000 millones",
+   "url": "https://www.lanacion.com.ar/economia/campo/compraba-hacienda-con-cheques-sin-fondos-detuvieron-a-un-hombre-por-una-presunta-estafa-de-mas-de-nid07122026/",
+   "dominio": "lanacion.com.ar",
+   "fecha": "2026-12-07",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "Secuestraron 13 motos y seis autos durante operativos contra maniobras peligrosas",
+   "url": "https://www.diarioepoca.com/1397129-secuestraron-13-motos-y-seis-autos-durante-operativos-contra-maniobras-peligrosas?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-07",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "Río Paraguay sigue creciendo, aísla comunidades y deja a Antequera sin agua potable",
+   "url": "https://www.abc.com.py/clima/2026/12/07/rio-paraguay-sigue-creciendo-aisla-comunidades-y-deja-a-antequera-sin-agua-potable/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-07",
+   "lugares": []
+  },
+  {
+   "titulo": "Caso Ueno: más colorados disidentes se sumarían al rechazo de Hugo Zárate para Itaipú",
+   "url": "https://www.abc.com.py/politica/2026/12/07/caso-ueno-mas-colorados-disidentes-se-sumarian-al-rechazo-de-hugo-zarate-para-itaipu/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-07",
+   "lugares": [
+    "Zárate",
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Caso Ueno: Wiens insta a Alliana retirar la nominación de Hugo Zárate para Itaipú",
+   "url": "https://www.abc.com.py/politica/2026/12/07/caso-ueno-wiens-insta-a-alliana-retirar-la-nominacion-de-hugo-zarate-para-itaipu/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-07",
+   "lugares": [
+    "Zárate",
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Itaipú tiene US$ 778 millones en Paraguay, pero su balance de junio no decía en qué bancos",
+   "url": "https://www.abc.com.py/economia/2026/12/07/itaipu-tiene-us-778-millones-en-paraguay-pero-su-balance-de-junio-no-decia-en-que-bancos/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-07",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Idoso é espancado por causa da aposentadoria e tem prótese dentária quebrada com golpe de garrafa",
+   "url": "https://www.douradosnews.com.br/regiao/2026/12/07/idoso-e-espancado-por-causa-da-aposentadoria-e-tem-protese-dentaria-quebrada-com-golpe-de-garrafa.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-07",
+   "lugares": [
+    "Mundo Novo"
+   ]
+  },
   {
    "titulo": "Ñandutí, ao po’i y cerámica protagonizarán la próxima feria SoMOs Artesanía 2026",
    "url": "http://www.lanacion.com.py/pais/2026/12/07/nanduti-ao-poi-y-ceramica-protagonizaran-la-proxima-feria-somos-artesania-2026/",
@@ -1991,15 +2038,6 @@
    "fecha": "2026-12-07",
    "lugares": [
     "Posadas"
-   ]
-  },
-  {
-   "titulo": "Itaipú tiene US$ 778 millones en Paraguay, pero su balance de junio no decía en qué bancos",
-   "url": "https://www.abc.com.py/economia/2026/12/07/itaipu-tiene-us-778-millones-en-paraguay-pero-su-balance-de-junio-no-decia-en-que-bancos/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-07",
-   "lugares": [
-    "Itaipú"
    ]
   },
   {
@@ -2923,98 +2961,6 @@
    "lugares": [
     "Zárate",
     "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Itaipú ordena auditoría por Ueno: Zárate, el director que firmó la habilitación, bajo la lupa",
-   "url": "https://www.abc.com.py/economia/2026/12/03/itaipu-ordena-auditoria-por-ueno-zarate-el-director-que-firmo-la-habilitacion-bajo-la-lupa/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Zárate",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Menos de 48 horas após abertura, aduana na fronteira entre Brasil e Argentina registra apreensões de vapes, cabelo humano e 28 caixas de vinho",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/02/menos-de-48-horas-apos-abertura-aduana-apreensao.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-02",
-   "lugares": [
-    "Foz do Iguaçu"
-   ]
-  },
-  {
-   "titulo": "Itaipu abre auditoria especial para investigar aplicação de R$ 1 bilhão no Ueno Bank, banco que teve operações suspensas no Paraguai",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/02/itaipu-abre-auditoria-especial-ueno-bank.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-02",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Cigarros eletrônicos, cabelo humano e sucatas: veja o que foi apreendido em menos de 24 horas após abertura da nova aduana na fronteira entre Brasil e Argentina",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/02/cigarros-eletronicos-cabelo-humano-apreendido-nova-aduana-brasil-e-argentina.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-02",
-   "lugares": [
-    "Foz do Iguaçu",
-    "Puerto Iguazú"
-   ]
-  },
-  {
-   "titulo": "Soledad Núñez inicia traslados por El Niño: el río Paraguay alcanzó 4,25 metros en Asunción",
-   "url": "https://www.abc.com.py/nacionales/2026/12/02/soledad-nunez-inicia-traslados-por-el-nino-el-rio-paraguay-alcanzo-425-metros-en-asuncion/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-02",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Directores de Itaipú comparecerán ante el Senado en medio de dudas sobre Hugo Zárate",
-   "url": "https://www.abc.com.py/politica/2026/12/02/directores-de-itaipu-compareceran-ante-el-senado-en-medio-de-dudas-sobre-hugo-zarate/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-02",
-   "lugares": [
-    "Zárate",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Gobierno destinará USD 40 millones de Itaipú para comprar medicamentos, anuncia Barrios",
-   "url": "http://www.lanacion.com.py/politica/2026/12/02/gobierno-destinara-usd-40-millones-de-itaipu-para-comprar-medicamentos-anuncia-barrios/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-02",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Misiones perdió 188 mil pasajeros aéreos en diez meses y enciende una alarma para el turismo",
-   "url": "https://www.perfil.com/nea/misiones-perdio-188-mil-pasajeros-aereos-en-diez-meses-y-enciende-una-alarma-para-el-turismo-a1Prf4h1MulZ",
-   "dominio": "perfil.com",
-   "fecha": "2026-12-02",
-   "lugares": [
-    "Posadas",
-    "Puerto Iguazú"
-   ]
-  },
-  {
-   "titulo": "Altura de los ríos en la Argentina, según Prefectura: esta es la situación en el Río de la Plata hoy, miércoles 2 de diciembre",
-   "url": "https://www.lanacion.com.ar/sociedad/altura-de-los-rios-en-la-argentina-segun-prefectura-esta-es-la-situacion-en-el-rio-de-la-plata-hoy-nid02122026/",
-   "dominio": "lanacion.com.ar",
-   "fecha": "2026-12-02",
-   "lugares": []
-  },
-  {
-   "titulo": "El republicano de 73 años que Trump propone para ocupar un cargo clave en Texas, a semanas de la asunción de Hinojosa",
-   "url": "https://www.lanacion.com.ar/estados-unidos/texas/el-republicano-de-73-anos-que-trump-propone-para-ocupar-un-cargo-clave-en-texas-a-semanas-de-la-nid02122026/",
-   "dominio": "lanacion.com.ar",
-   "fecha": "2026-12-02",
-   "lugares": [
-    "Asunción"
    ]
   }
  ]
