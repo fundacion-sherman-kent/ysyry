@@ -85,8 +85,8 @@
    "fecha_lectura": "07-12-2026",
    "maximo_historico": "8.94m --> 30-05-1983",
    "minimo_historico": "-1.21m --> 01-11-2024",
-   "nivel": "5.37 m",
-   "variacion_24h": "-2 cm"
+   "nivel": "5.57 m",
+   "variacion_24h": "18 cm"
   },
   {
    "estacion": "Asunción",
@@ -254,5 +254,5 @@
   "nota": "Actualizado a diario por el organismo, no en vivo",
   "url": "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"
  },
- "obtenido": "2026-12-07T12:53:10Z"
+ "obtenido": "2026-12-08T04:06:03Z"
 }
