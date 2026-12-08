@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-08T11:22:52Z",
+ "obtenido": "2026-12-08T23:49:09Z",
  "fuente": {
   "nombre": "Mareógrafos de la red del Servicio de Hidrografía Naval (Argentina), publicados por el INA",
   "url": "https://alerta.ina.gob.ar/",
@@ -11,8 +11,8 @@
    "lat": -35.015,
    "lon": -57.536,
    "propietario": "Servicio de Hidrografía Naval",
-   "hora_local": "2026-12-08 07:54",
-   "nivel_m": 1.32,
+   "hora_local": "2026-12-08 19:54",
+   "nivel_m": 0.99,
    "media_dia_m": 1.505,
    "dia_media": "2026-12-07",
    "var_cm": 56
@@ -22,8 +22,8 @@
    "lat": -34.626,
    "lon": -57.927,
    "propietario": "CARP",
-   "hora_local": "2026-12-08 07:48",
-   "nivel_m": 1.64,
+   "hora_local": "2026-12-08 12:42",
+   "nivel_m": 1.02,
    "media_dia_m": 1.434,
    "dia_media": "2026-12-07",
    "var_cm": 45
