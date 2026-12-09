@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-09T03:41:03Z",
+ "obtenido": "2026-12-09T20:40:56Z",
  "dias": 14,
  "fuentes": [
   {
@@ -7,14 +7,14 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 17,
+   "items": 16,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 2,
    "fallos_seguidos": 0
   },
   {
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 90,
+   "items": 89,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -87,7 +87,7 @@
    "url": "https://es.mongabay.com/feed/",
    "ok": true,
    "items": 30,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -157,17 +157,16 @@
   {
    "dominio": "npy.com.py",
    "url": "https://www.npy.com.py/index.rss",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 18,
    "candidatos": 0,
-   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 0
   },
   {
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 384,
+   "items": 362,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -247,7 +246,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 18,
+   "items": 21,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -264,7 +263,7 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 0,
+   "candidatos": 2,
    "fallos_seguidos": 0
   },
   {
@@ -288,7 +287,7 @@
    "url": "https://www.douradosnews.com.br/rss",
    "ok": true,
    "items": 30,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -302,6 +301,136 @@
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "Se incautan de más de 229 kilos de presunta marihuana en Ñeembucú a orillas del río Paraguay",
+   "url": "http://www.lanacion.com.py/pais/2026/12/09/se-incautan-de-mas-de-229-kilos-de-presunta-marihuana-en-neembucu-a-orillas-del-rio-paraguay/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-09",
+   "tipos": [
+    [
+     "decomiso",
+     "Decomiso o incautación"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": {
+    "valor": 229.0,
+    "unidad": "kilos"
+   },
+   "puntaje": 6,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais/2026/12/09/se-incautan-de-mas-de-229-kilos-de-presunta-marihuana-en-neembucu-a-orillas-del-rio-paraguay/"
+    }
+   ],
+   "id": "2461801e5d",
+   "verificado": true
+  },
+  {
+   "titulo": "Crecida del río Paraguay obliga a familias de Alberdi a abandonar sus viviendas",
+   "url": "https://www.abc.com.py/clima/2026/12/09/crecida-del-rio-paraguay-obliga-a-familias-de-alberdi-a-abandonar-sus-viviendas/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-09",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Alberdi"
+   ],
+   "ubicacion": [
+    -26.2,
+    -58.14
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/clima/2026/12/09/crecida-del-rio-paraguay-obliga-a-familias-de-alberdi-a-abandonar-sus-viviendas/"
+    }
+   ],
+   "id": "6240d59be1",
+   "verificado": true
+  },
+  {
+   "titulo": "Operação mira grupo contrabandista e cumpre mandados em Dourados e Mundo Novo",
+   "url": "https://www.douradosnews.com.br/policia/2026/12/09/operacao-mira-grupo-contrabandista-e-cumpre-mandados-em-dourados-e-mundo-novo.html",
+   "dominio": "douradosnews.com.br",
+   "clase": "prensa",
+   "fecha": "2026-12-09",
+   "tipos": [
+    [
+     "detencion",
+     "Detención u operativo contra el crimen organizado"
+    ]
+   ],
+   "lugares": [
+    "Mundo Novo",
+    "Dourados"
+   ],
+   "ubicacion": [
+    -23.94,
+    -54.28
+   ],
+   "zona": "z4",
+   "cantidad": null,
+   "puntaje": 4,
+   "rio": false,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "douradosnews.com.br",
+     "clase": "prensa",
+     "url": "https://www.douradosnews.com.br/policia/2026/12/09/operacao-mira-grupo-contrabandista-e-cumpre-mandados-em-dourados-e-mundo-novo.html"
+    }
+   ],
+   "id": "b08a818939",
+   "verificado": true
+  },
+  {
+   "titulo": "Sole Núñez apela a la unidad ante el temporal y la crecida del río Paraguay",
+   "url": "https://www.abc.com.py/nacionales/2026/12/09/sole-nunez-apela-a-la-unidad-ante-el-temporal-y-la-crecida-del-rio-paraguay/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-09",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/nacionales/2026/12/09/sole-nunez-apela-a-la-unidad-ante-el-temporal-y-la-crecida-del-rio-paraguay/"
+    }
+   ],
+   "id": "7bed091c2d",
+   "verificado": true
+  },
   {
    "titulo": "Asunción registra la crecida más importante y entra en zona de alerta",
    "url": "http://www.lanacion.com.py/negocios/2026/12/08/asuncion-registra-la-crecida-mas-importante-y-entra-en-zona-de-alerta/",
@@ -1854,6 +1983,29 @@
  ],
  "sin_tipo": [
   {
+   "titulo": "Desborde del río Paraguay agrava la emergencia en Puerto Antequera: falta agua potable y esperan asistencia",
+   "url": "https://www.abc.com.py/clima/2026/12/09/desborde-del-rio-paraguay-agrava-la-emergencia-en-puerto-antequera-falta-agua-potable-y-esperan-asistencia/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-09",
+   "lugares": []
+  },
+  {
+   "titulo": "Itaipú alcanza récord nunca visto en el mundo en producción de energía",
+   "url": "http://www.lanacion.com.py/negocios/2026/12/09/itaipu-alcanza-record-nunca-visto-en-el-mundo-en-produccion-de-energia/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-09",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "La Jangada, diversión plena junto al río",
+   "url": "http://www.lanacion.com.py/foco/2026/12/09/la-jangada-diversion-plena-junto-al-rio/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-09",
+   "lugares": []
+  },
+  {
    "titulo": "Harán 1.ª carga de biodiésel puro en las embarcaciones",
    "url": "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/09/haran-1-carga-de-biodiesel-puro-en-las-embarcaciones/",
    "dominio": "lanacion.com.py",
@@ -1863,12 +2015,84 @@
    ]
   },
   {
+   "titulo": "Dispusieron el sumario de tres militares por los ejercicios en el río Uruguay que terminaron con la muerte de tres efectivos",
+   "url": "https://ladiaria.com.uy/politica/articulo/2026/12/dispusieron-el-sumario-de-tres-militares-por-los-ejercicios-en-el-rio-uruguay-que-terminaron-con-la-muerte-de-tres-efectivos/",
+   "dominio": "ladiaria.com.uy",
+   "fecha": "2026-12-09",
+   "lugares": []
+  },
+  {
+   "titulo": "PF mira nova geração de grupo familiar ligado a contrabando e tráfico",
+   "url": "https://www.campograndenews.com.br/cidades/interior/pf-mira-nova-geracao-de-grupo-familiar-ligado-a-contrabando-e-trafico",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-09",
+   "lugares": [
+    "Mundo Novo",
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "Ex-policiais civis do Paraná condenados à prisão por desvio de mercadorias do Paraguai apreendidas estão foragidos",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/09/ex-policiais-civis-do-parana-foragidos.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-09",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Quase um mês após crime, suspeito de matar homem com barra de ferro dentro de academia no Paraná é preso",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/09/quase-um-mes-apos-crime-suspeito-de-matar-homem-na-academia.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-09",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Senado apura acuerdo para Hugo Zárate en Itaipú y lo incluye sorpresivamente en sesión ordinaria",
+   "url": "https://www.abc.com.py/politica/2026/12/09/senado-apura-acuerdo-para-hugo-zarate-en-itaipu-y-lo-incluye-sorpresivamente-en-sesion-extra/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-09",
+   "lugares": [
+    "Zárate",
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Itaipú pagó US$ 88 millones en convenios el semestre pasado, sobre todo para renovar Furnas en Brasil",
+   "url": "https://www.abc.com.py/economia/2026/12/09/itaipu-pago-us-88-millones-en-convenios-el-semestre-pasado-sobre-todo-para-renovar-furnas-en-brasil/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-09",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Senador Nelsinho Trad garante liberação de R$ 1,79 milhão para a saúde de três municípios de Mato Grosso do Sul",
+   "url": "https://acritica.net/politica/nelsinho-trad-r-1-79-milhao-saude-corumba-ivinhema-rio-verde-de-mato-grosso/",
+   "dominio": "acritica.net",
+   "fecha": "2026-12-09",
+   "lugares": [
+    "Corumbá"
+   ]
+  },
+  {
    "titulo": "En el Este, aprehenden a tres hombres por asalto en el que simularon ser deliverys",
    "url": "http://www.lanacion.com.py/pais/2026/12/08/en-el-este-aprehenden-a-tres-hombres-por-asalto-en-el-que-simularon-ser-deliverys/",
    "dominio": "lanacion.com.py",
    "fecha": "2026-12-08",
    "lugares": [
     "Ciudad del Este"
+   ]
+  },
+  {
+   "titulo": "Río Paraguay llega a 5,50 metros en Asunción, umbral de alerta roja",
+   "url": "https://www.abc.com.py/clima/2026/12/08/rio-paraguay-llega-a-550-metros-en-asuncion-umbral-de-alerta-roja/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-08",
+   "lugares": [
+    "Asunción"
    ]
   },
   {
@@ -1897,15 +2121,6 @@
    "fecha": "2026-12-08",
    "lugares": [
     "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Río Paraguay llega a 5,50 metros en Asunción, umbral de alerta roja",
-   "url": "https://www.abc.com.py/clima/2026/12/08/rio-paraguay-llega-a-550-metros-en-asuncion-umbral-de-alerta-roja/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-08",
-   "lugares": [
-    "Asunción"
    ]
   },
   {
@@ -2837,99 +3052,6 @@
    "fecha": "2026-12-03",
    "lugares": [
     "Triple Frontera"
-   ]
-  },
-  {
-   "titulo": "Imputan a uno de los supuestos autores del asalto donde dejaron una bala en el bolsillo de la víctima",
-   "url": "http://www.lanacion.com.py/pais/2026/12/03/imputan-a-uno-de-los-supuestos-autores-del-asalto-donde-dejaron-una-bala-en-el-bolsillo-de-la-victima/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Hernandarias"
-   ]
-  },
-  {
-   "titulo": "Alliana anuncia que duplicará maquinaria del MOPC para mantenimiento de rutas",
-   "url": "http://www.lanacion.com.py/negocios/2026/12/03/alliana-anuncia-que-duplicara-maquinaria-del-mopc-para-mantenimiento-de-rutas/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "PRF apreende 894 celulares e R$ 80 mil em Dourados",
-   "url": "https://correiodoestado.com.br/cidades/2026/12/03/prf-apreende-894-celulares-e-r-80-mil-em-dourados.html",
-   "dominio": "correiodoestado.com.br",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Dourados"
-   ]
-  },
-  {
-   "titulo": "Atraparon a tres chaqueños involucrados en una estafa en Posadas",
-   "url": "https://www.primeraedicion.com.ar/nota/101166210/hoyatraparon-a-tres-chaquenos-involucrados-en-una-estafa-en-posadas/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Zárate, compadre de Zacarías Irún: Comisión del Senado avala a directores de Itaipú pese a escándalo de depósitos en Ueno",
-   "url": "https://www.abc.com.py/economia/2026/12/03/zarate-compadre-de-zacarias-irun-comision-del-senado-avala-a-directores-de-itaipu-pese-a-escandalo-de-depositos-en-ueno/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Zárate",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Zárate se desentiende de la colocación de fondos de Itaipú en Ueno y apunta a la Dirección Financiera",
-   "url": "https://www.abc.com.py/politica/2026/12/03/zarate-se-desentiende-sobre-la-colocacion-de-fondos-de-itaipu-en-ueno-y-apunta-a-la-direccion-financiera/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Zárate",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Yacyretá: evocan 53 años del  Tratado publicitando la buena producción en el 2026",
-   "url": "https://www.abc.com.py/economia/2026/12/03/yacyreta-a-53-anos-del-tratado-en-11-meses-ya-genero-mas-que-en-todo-2025/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Yacyretá"
-   ]
-  },
-  {
-   "titulo": "Agua rojiza y cortes constantes: vecinos del Área 6 exigen solución a Itaipú",
-   "url": "https://www.abc.com.py/este/2026/12/03/agua-rojiza-y-cortes-constantes-vecinos-del-area-6-exigen-solucion-a-itaipu/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Zacarías Irún sobre designación de Zarate: “El más indicado para ser director porque viene del pulmón de Itaipú”",
-   "url": "https://www.abc.com.py/politica/2026/12/03/zacarias-irun-sobre-designacion-de-zarate-el-mas-indicado-para-ser-director-porque-viene-del-pulmon-de-itaipu/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Zárate",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Itaipú y Tesãi entregan equipos médicos a 25 unidades de salud de Caazapá",
-   "url": "http://www.lanacion.com.py/pais/2026/12/03/itaipu-y-tesai-entregan-equipos-medicos-a-25-unidades-de-salud-de-caazapa/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Itaipú"
    ]
   }
  ]
