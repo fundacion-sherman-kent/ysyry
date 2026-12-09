@@ -1,0 +1,32 @@
+{
+ "id": "Q-2026-009",
+ "estado": "publicada",
+ "creada": "2026-12-09",
+ "vence": "2026-12-24",
+ "banda": "improbable",
+ "confianza": "baja",
+ "enunciado": "¿El nivel del río en la estación Zárate marcará 2,20 m o más (su cota de evacuación) al menos un día entre el 10 y el 24 de diciembre de 2026?",
+ "origen": "Alerta candidata NAV-2 · Delta y Río de la Plata (Issue 34): Zárate y Villa Paranacito sobre su cota de alerta.",
+ "estimaciones": {
+  "metodo": "Banda propuesta por el modelo y aceptada por la dirección, sin estimación independiente de la dirección: NO es un acuerdo entre dos estimaciones separadas. La estimación del modelo quedó sellada con un hash SHA-256 en el registro privado el 9/12/2026, antes de que la dirección la conociera. Las estimaciones se rotulan como asistidas por un modelo.",
+  "direccion": "improbable (adopta la del modelo)",
+  "modelo_claude": "improbable (30 %)",
+  "sello_sha256": "5e6cf894b6e4b6c224ad38296773fe05a44a9d70957554ab2f4836451bf39c69"
+ },
+ "disenso": {
+  "decimo_hombre": "Sostiene que SÍ ocurrirá (el consenso es improbable).",
+  "dictamen": "Zárate ya marcó 2,42 m el 3/12 y 2,04 m el 8/12: dos picos en seis días, con el Delta muy sensible a viento del sudeste y mareas de sicigia de diciembre; en una ventana de 15 días basta un solo día por encima de 2,20 m. Evidencia en contra de este dictamen: son picos de un día (1,02 m el 2/12, 1,49 m el 4/12, 1,12 m el 7/12), y aguas arriba el Paraná no sube (Rosario 4,91 m, -2 cm; San Nicolás 3,83 m)."
+ },
+ "datos_de_partida": "Prefectura Naval Argentina vía INA, 8/12: Zárate 2,04 m (alerta 2,00 m; evacuación 2,20 m), con variación de +92 cm en un día; máximo del historial (25/9 al 8/12, 73 días) 2,42 m el 3/12. Villa Paranacito 1,84 m (alerta 2,30 m). Rosario 4,91 m (-2 cm).",
+ "criterio": {
+  "tipo": "nivel_estacion",
+  "red": "ar",
+  "estacion": "Zárate",
+  "operador": ">=",
+  "umbral_m": 2.2,
+  "desde": "2026-12-10",
+  "hasta": "2026-12-24"
+ },
+ "publicada_el": "2026-12-09",
+ "resolucion": "Automática el 25/12/2026 contra las lecturas diarias de Zárate de la Prefectura Naval Argentina, publicadas por el INA (historial público del repositorio). Si hay menos lecturas que la mitad de los días del período, queda «sin datos suficientes» y no cuenta."
+}
