@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-08T18:08:20Z",
+ "obtenido": "2026-12-09T03:41:03Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 14,
+   "items": 17,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 88,
+   "items": 90,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -157,16 +157,17 @@
   {
    "dominio": "npy.com.py",
    "url": "https://www.npy.com.py/index.rss",
-   "ok": true,
-   "items": 18,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+   "fallos_seguidos": 1
   },
   {
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 340,
+   "items": 384,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -246,7 +247,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 17,
+   "items": 18,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -255,7 +256,7 @@
    "url": "https://www.clarin.com/rss/policiales/",
    "ok": true,
    "items": 10,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -263,7 +264,7 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -301,6 +302,41 @@
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "Asunción registra la crecida más importante y entra en zona de alerta",
+   "url": "http://www.lanacion.com.py/negocios/2026/12/08/asuncion-registra-la-crecida-mas-importante-y-entra-en-zona-de-alerta/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-08",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Villeta",
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.51,
+    -57.56
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/negocios/2026/12/08/asuncion-registra-la-crecida-mas-importante-y-entra-en-zona-de-alerta/"
+    }
+   ],
+   "id": "73b44c086d",
+   "verificado": true
+  },
   {
    "titulo": "Incautaron 46 kilos de cocaína que tenían como destino Misiones y detuvieron a cuatro sospechosos",
    "url": "https://misionesonline.net/2026/12/07/cocaina-que-tenian-como-destino-misiones/",
@@ -1814,85 +1850,16 @@
    ],
    "id": "90dda89a1c",
    "verificado": false
-  },
-  {
-   "titulo": "Requisa en cárcel de Minga Guazú: incautan celulares, armas blancas y drogas",
-   "url": "https://www.abc.com.py/este/2026/11/24/requisa-en-carcel-de-minga-guazu-incautan-celulares-armas-blancas-y-drogas/",
-   "dominio": "abc.com.py",
-   "clase": "prensa",
-   "fecha": "2026-11-24",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ]
-   ],
-   "lugares": [
-    "Minga Guazú"
-   ],
-   "ubicacion": [
-    -25.5,
-    -54.8
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "abc.com.py",
-     "clase": "prensa",
-     "url": "https://www.abc.com.py/este/2026/11/24/requisa-en-carcel-de-minga-guazu-incautan-celulares-armas-blancas-y-drogas/"
-    }
-   ],
-   "id": "60dc77fb71",
-   "verificado": true
-  },
-  {
-   "titulo": "Encuentran dos cuerpos carbonizados dentro de un auto en Zárate y se sospecha que fueron víctimas de una venganza narco",
-   "url": "https://www.lanacion.com.ar/seguridad/encuentran-dos-cuerpos-carbonizados-dentro-de-un-auto-en-zarate-y-se-sospecha-que-fueron-victimas-de-nid24112026/",
-   "dominio": "lanacion.com.ar",
-   "clase": "prensa",
-   "fecha": "2026-11-24",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ]
-   ],
-   "lugares": [
-    "Zárate"
-   ],
-   "ubicacion": [
-    -34.1,
-    -59.03
-   ],
-   "zona": "z1",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "lanacion.com.ar",
-     "clase": "prensa",
-     "url": "https://www.lanacion.com.ar/seguridad/encuentran-dos-cuerpos-carbonizados-dentro-de-un-auto-en-zarate-y-se-sospecha-que-fueron-victimas-de-nid24112026/"
-    }
-   ],
-   "id": "ecd474db9a",
-   "verificado": true
   }
  ],
  "sin_tipo": [
   {
-   "titulo": "¿Hasta cuándo tiene tiempo el Senado para tratar el acuerdo de Hugo Zárate para Itaipú?",
-   "url": "https://www.abc.com.py/politica/2026/12/08/hasta-cuando-tiene-tiempo-el-senado-para-tratar-el-acuerdo-de-hugo-zarate-para-itaipu/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-08",
+   "titulo": "Harán 1.ª carga de biodiésel puro en las embarcaciones",
+   "url": "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/09/haran-1-carga-de-biodiesel-puro-en-las-embarcaciones/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-09",
    "lugares": [
-    "Zárate",
-    "Itaipú"
+    "Villeta"
    ]
   },
   {
@@ -1911,6 +1878,54 @@
    "fecha": "2026-12-08",
    "lugares": [
     "Asunción"
+   ]
+  },
+  {
+   "titulo": "Polícia identifica grupo que saiu da fronteira para furtar Hilux",
+   "url": "https://www.campograndenews.com.br/cidades/interior/policia-identifica-grupo-que-saiu-da-fronteira-para-furtar-hilux",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-08",
+   "lugares": [
+    "Salto del Guairá",
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "Recuperaron elementos robados de una iglesia en Corrientes",
+   "url": "https://www.diarioepoca.com/1397223-recuperaron-elementos-robados-de-una-iglesia-en-corrientes?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-08",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "Río Paraguay llega a 5,50 metros en Asunción, umbral de alerta roja",
+   "url": "https://www.abc.com.py/clima/2026/12/08/rio-paraguay-llega-a-550-metros-en-asuncion-umbral-de-alerta-roja/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-08",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Tarifa de Itaipú: exdirectora financiera acusa a Zárate de invertir la lógica del Anexo C",
+   "url": "https://www.abc.com.py/economia/2026/12/08/tarifa-de-itaipu-exdirectora-financiera-acusa-a-zarate-de-invertir-la-logica-del-anexo-c/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-08",
+   "lugares": [
+    "Zárate",
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "¿Hasta cuándo tiene tiempo el Senado para tratar el acuerdo de Hugo Zárate para Itaipú?",
+   "url": "https://www.abc.com.py/politica/2026/12/08/hasta-cuando-tiene-tiempo-el-senado-para-tratar-el-acuerdo-de-hugo-zarate-para-itaipu/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-08",
+   "lugares": [
+    "Zárate",
+    "Itaipú"
    ]
   },
   {
@@ -2912,52 +2927,6 @@
    "titulo": "Itaipú y Tesãi entregan equipos médicos a 25 unidades de salud de Caazapá",
    "url": "http://www.lanacion.com.py/pais/2026/12/03/itaipu-y-tesai-entregan-equipos-medicos-a-25-unidades-de-salud-de-caazapa/",
    "dominio": "lanacion.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Viaducto del Km 10 de Ciudad del Este registra un avance físico del 74,5 %",
-   "url": "http://www.lanacion.com.py/negocios/2026/12/03/viaducto-del-km-10-de-ciudad-del-este-registra-un-avance-fisico-del-745/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Ciudad del Este",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Itaipú supera su producción de 2025 y proyecta cerrar el año con más de 81 millones de MWh",
-   "url": "http://www.lanacion.com.py/negocios/2026/12/03/itaipu-supera-su-produccion-de-2025-y-proyecta-cerrar-el-ano-con-mas-de-81-millones-de-mwh/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Más de 7.000 policías reforzarán la seguridad durante el fin de semana largo en Paraguay",
-   "url": "http://www.lanacion.com.py/pais/2026/12/03/mas-de-7000-policias-reforzaran-la-seguridad-durante-el-fin-de-semana-largo-en-paraguay/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Gobierno destinará USD 40 millones de Itaipú para comprar medicamentos",
-   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/03/gobierno-destinara-usd-40-millones-de-itaipu-para-comprar-medicamentos/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "SP: batida de caminhão com carros na Dutra deixa cinco mortos",
-   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-batida-de-caminhao-com-carros-na-dutra-deixa-cinco-mortos",
-   "dominio": "agenciabrasil.ebc.com.br",
    "fecha": "2026-12-03",
    "lugares": [
     "Itaipú"
