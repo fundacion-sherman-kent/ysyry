@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-08T18:04:19Z",
+ "obtenido": "2026-12-09T03:38:19Z",
  "fuente": {
   "nombre": "Servicio Meteorológico Nacional (Argentina), estado del tiempo presente",
   "url": "https://www.smn.gob.ar/",
@@ -8,43 +8,43 @@
  "estaciones": [
   {
    "nombre": "La Plata",
-   "fecha": "08-diciembre-2026",
-   "hora": "14:00",
-   "direccion": "Norte",
+   "fecha": "09-diciembre-2026",
+   "hora": "00:00",
+   "direccion": "Este",
    "kmh": 9,
-   "estado": "Nublado"
+   "estado": "Despejado"
   },
   {
    "nombre": "Punta Indio B.A.",
    "fecha": "08-diciembre-2026",
-   "hora": "14:00",
-   "direccion": "Este",
-   "kmh": 20,
-   "estado": "Nublado"
+   "hora": "20:00",
+   "direccion": "Sudeste",
+   "kmh": 24,
+   "estado": "Despejado"
   },
   {
    "nombre": "San Fernando",
-   "fecha": "08-diciembre-2026",
-   "hora": "14:00",
-   "direccion": "Noreste",
-   "kmh": 13,
-   "estado": "Parcialmente nublado"
+   "fecha": "09-diciembre-2026",
+   "hora": "00:00",
+   "direccion": "Este",
+   "kmh": 9,
+   "estado": "Despejado"
   },
   {
    "nombre": "Aeroparque Buenos Aires",
-   "fecha": "08-diciembre-2026",
-   "hora": "14:00",
-   "direccion": "Norte",
-   "kmh": 14,
-   "estado": "Nublado"
+   "fecha": "09-diciembre-2026",
+   "hora": "00:00",
+   "direccion": "Este",
+   "kmh": 13,
+   "estado": "Despejado"
   },
   {
    "nombre": "Buenos Aires",
-   "fecha": "08-diciembre-2026",
-   "hora": "14:00",
-   "direccion": "Norte",
-   "kmh": 11,
-   "estado": "Nublado"
+   "fecha": "09-diciembre-2026",
+   "hora": "00:00",
+   "direccion": "Este",
+   "kmh": 7,
+   "estado": "Despejado"
   }
  ]
 }
