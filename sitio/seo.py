@@ -39,6 +39,8 @@ def main(carpeta):
     (c / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                    '  <url><loc>%s</loc><lastmod>%s</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>\n</urlset>\n' % (direccion.APP, hoy),
                                    encoding="utf-8", newline="\n")
+    # Verificación de propiedad en Google Search Console (no borrar: Google la vuelve a comprobar).
+    (c / "google23fc207dda913295.html").write_text("google-site-verification: google23fc207dda913295.html", encoding="utf-8", newline="")
     print("robots.txt y sitemap.xml escritos en", c)
 
 
