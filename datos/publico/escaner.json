@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-09T20:40:56Z",
+ "obtenido": "2026-12-10T09:27:36Z",
  "dias": 14,
  "fuentes": [
   {
@@ -7,7 +7,7 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 2,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -55,14 +55,14 @@
    "url": "https://www.perfil.com/feed",
    "ok": true,
    "items": 50,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 89,
+   "items": 79,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 362,
+   "items": 328,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -191,7 +191,7 @@
    "url": "https://www.campograndenews.com.br/rss",
    "ok": true,
    "items": 20,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -246,7 +246,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 21,
+   "items": 23,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -263,7 +263,7 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 2,
+   "candidatos": 3,
    "fallos_seguidos": 0
   },
   {
@@ -301,6 +301,79 @@
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "Polícia prende dois com 837 kg de maconha em carro na saída para Sidrolândia",
+   "url": "https://www.campograndenews.com.br/cidades/capital/policia-prende-dois-com-837-kg-de-maconha-em-carro-na-saida-para-sidrolandia",
+   "dominio": "campograndenews.com.br",
+   "clase": "prensa",
+   "fecha": "2026-12-10",
+   "tipos": [
+    [
+     "decomiso",
+     "Decomiso o incautación"
+    ]
+   ],
+   "lugares": [
+    "Ponta Porã"
+   ],
+   "ubicacion": [
+    -22.54,
+    -55.73
+   ],
+   "zona": "z4",
+   "cantidad": {
+    "valor": 837.0,
+    "unidad": "kg"
+   },
+   "puntaje": 6,
+   "rio": false,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "campograndenews.com.br",
+     "clase": "prensa",
+     "url": "https://www.campograndenews.com.br/cidades/capital/policia-prende-dois-com-837-kg-de-maconha-em-carro-na-saida-para-sidrolandia"
+    }
+   ],
+   "id": "c055d67c97",
+   "verificado": true
+  },
+  {
+   "titulo": "El Niño golpea a Clorinda: hay 1.200 evacuados y crece la preocupación por el río Paraná",
+   "url": "https://www.perfil.com/sociedad/el-nino-golpea-a-clorinda-hay-1.200-evacuados-y-crece-la-preocupacion-por-el-rio-parana-aXcML6S3Tsv7",
+   "dominio": "perfil.com",
+   "clase": "prensa",
+   "fecha": "2026-12-10",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Clorinda",
+    "Formosa",
+    "Corrientes"
+   ],
+   "ubicacion": [
+    -25.29,
+    -57.72
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "perfil.com",
+     "clase": "prensa",
+     "url": "https://www.perfil.com/sociedad/el-nino-golpea-a-clorinda-hay-1.200-evacuados-y-crece-la-preocupacion-por-el-rio-parana-aXcML6S3Tsv7"
+    }
+   ],
+   "id": "fa56940b6a",
+   "verificado": true
+  },
   {
    "titulo": "Se incautan de más de 229 kilos de presunta marihuana en Ñeembucú a orillas del río Paraguay",
    "url": "http://www.lanacion.com.py/pais/2026/12/09/se-incautan-de-mas-de-229-kilos-de-presunta-marihuana-en-neembucu-a-orillas-del-rio-paraguay/",
@@ -365,6 +438,40 @@
     }
    ],
    "id": "6240d59be1",
+   "verificado": true
+  },
+  {
+   "titulo": "Río Paraguay sube en Asunción y anuncian que la crecida continuará",
+   "url": "https://www.abc.com.py/nacionales/2026/12/09/rio-paraguay-sube-en-asuncion-y-anuncian-que-la-crecida-continuara/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-09",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/nacionales/2026/12/09/rio-paraguay-sube-en-asuncion-y-anuncian-que-la-crecida-continuara/"
+    }
+   ],
+   "id": "3a22d46b11",
    "verificado": true
   },
   {
@@ -1811,183 +1918,58 @@
    ],
    "id": "7d7168664f",
    "verificado": true
-  },
-  {
-   "titulo": "TJMS eleva pena de homem preso com quase 600 kg de drogas na fronteira",
-   "url": "https://correiodoestado.com.br/cidades/2026/11/25/tjms-eleva-pena-de-homem-preso-com-quase-600-kg-de-drogas-na-fronteira.html",
-   "dominio": "correiodoestado.com.br",
-   "clase": "prensa",
-   "fecha": "2026-11-25",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ]
-   ],
-   "lugares": [
-    "Ponta Porã"
-   ],
-   "ubicacion": [
-    -22.54,
-    -55.73
-   ],
-   "zona": "z4",
-   "cantidad": {
-    "valor": 600.0,
-    "unidad": "kg"
-   },
-   "puntaje": 6,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "correiodoestado.com.br",
-     "clase": "prensa",
-     "url": "https://correiodoestado.com.br/cidades/2026/11/25/tjms-eleva-pena-de-homem-preso-com-quase-600-kg-de-drogas-na-fronteira.html"
-    }
-   ],
-   "id": "f1c4ed705a",
-   "verificado": true
-  },
-  {
-   "titulo": "Allanan casa del Paraná Country y se incautan de armas, municiones, chalecos y adelgazantes",
-   "url": "http://www.lanacion.com.py/pais/2026/11/24/allanan-casa-del-parana-country-e-incautan-armas-municiones-chalecos-antibala-y-adelgazantes/",
-   "dominio": "lanacion.com.py",
-   "clase": "prensa",
-   "fecha": "2026-11-25",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ]
-   ],
-   "lugares": [
-    "Hernandarias"
-   ],
-   "ubicacion": [
-    -25.4,
-    -54.64
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "lanacion.com.py",
-     "clase": "prensa",
-     "url": "http://www.lanacion.com.py/pais/2026/11/24/allanan-casa-del-parana-country-e-incautan-armas-municiones-chalecos-antibala-y-adelgazantes/"
-    }
-   ],
-   "id": "c6da03b3ae",
-   "verificado": true
-  },
-  {
-   "titulo": "Detienen a un hombre e incautan dos pistolas durante un allanamiento en Ciudad del Este",
-   "url": "http://www.lanacion.com.py/pais/2026/11/25/detienen-a-un-hombre-e-incautan-dos-pistolas-durante-un-allanamiento-en-ciudad-del-este/",
-   "dominio": "lanacion.com.py",
-   "clase": "prensa",
-   "fecha": "2026-11-25",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ]
-   ],
-   "lugares": [
-    "Ciudad del Este"
-   ],
-   "ubicacion": [
-    -25.51,
-    -54.61
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "lanacion.com.py",
-     "clase": "prensa",
-     "url": "http://www.lanacion.com.py/pais/2026/11/25/detienen-a-un-hombre-e-incautan-dos-pistolas-durante-un-allanamiento-en-ciudad-del-este/"
-    }
-   ],
-   "id": "400801c33c",
-   "verificado": true
-  },
-  {
-   "titulo": "Secuestraron un cargamento de bebidas valuado en $46,8 millones en Corrientes",
-   "url": "https://www.diarioepoca.com/1396080-secuestraron-un-cargamento-de-bebidas-valuado-en-468-millones-en-corrientes?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "clase": "prensa",
-   "fecha": "2026-11-25",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ]
-   ],
-   "lugares": [
-    "Corrientes"
-   ],
-   "ubicacion": [
-    -27.47,
-    -58.83
-   ],
-   "zona": "z5",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "diarioepoca.com",
-     "clase": "prensa",
-     "url": "https://www.diarioepoca.com/1396080-secuestraron-un-cargamento-de-bebidas-valuado-en-468-millones-en-corrientes?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed"
-    }
-   ],
-   "id": "01641b614e",
-   "verificado": false
-  },
-  {
-   "titulo": "Cierran tres pasos fronterizos por la crecida del río Uruguay",
-   "url": "https://www.diarioepoca.com/1396085-cierran-tres-pasos-fronterizos-por-la-crecida-del-rio-uruguay?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "clase": "prensa",
-   "fecha": "2026-11-25",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "diarioepoca.com",
-     "clase": "prensa",
-     "url": "https://www.diarioepoca.com/1396085-cierran-tres-pasos-fronterizos-por-la-crecida-del-rio-uruguay?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed"
-    }
-   ],
-   "id": "90dda89a1c",
-   "verificado": false
   }
  ],
  "sin_tipo": [
   {
-   "titulo": "Desborde del río Paraguay agrava la emergencia en Puerto Antequera: falta agua potable y esperan asistencia",
-   "url": "https://www.abc.com.py/clima/2026/12/09/desborde-del-rio-paraguay-agrava-la-emergencia-en-puerto-antequera-falta-agua-potable-y-esperan-asistencia/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-09",
+   "titulo": "Itaipú alcanza récord en la producción de energía",
+   "url": "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/10/itaipu-alcanza-record-en-la-produccion-de-energia/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-10",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Pastera en Ituzaingó: más dudas que certezas",
+   "url": "https://www.lanacion.com.ar/opinion/pastera-en-ituzaingo-mas-dudas-que-certezas-nid10122026/",
+   "dominio": "lanacion.com.ar",
+   "fecha": "2026-12-10",
    "lugares": []
+  },
+  {
+   "titulo": "Una tromba marina sorprendió a un buque en el río Paraná",
+   "url": "https://www.lanacion.com.ar/sociedad/una-tromba-marina-sorprendio-a-un-buque-en-el-rio-parana-nid09122026/",
+   "dominio": "lanacion.com.ar",
+   "fecha": "2026-12-10",
+   "lugares": []
+  },
+  {
+   "titulo": "Pelea a cuchillazos entre hermanos casi termina en desgracia",
+   "url": "https://www.diarioepoca.com/1397336-pelea-a-cuchillazos-entre-hermanos-casi-termina-en-desgracia?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-10",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Polícia Militar prende em flagrante autor de furto na região de fronteira",
+   "url": "https://www.douradosnews.com.br/regiao/2026/12/10/policia-militar-prende-em-flagrante-autor-de-furto-na-regiao-de-fronteira.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-10",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Senado presta acuerdo constitucional para nuevos directivos de la Itaipú Binacional",
+   "url": "http://www.lanacion.com.py/politica/2026/12/09/senado-presta-acuerdo-constitucional-para-nuevos-directivos-de-la-itaipu-binacional/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-09",
+   "lugares": [
+    "Itaipú"
+   ]
   },
   {
    "titulo": "Itaipú alcanza récord nunca visto en el mundo en producción de energía",
@@ -1999,20 +1981,11 @@
    ]
   },
   {
-   "titulo": "La Jangada, diversión plena junto al río",
-   "url": "http://www.lanacion.com.py/foco/2026/12/09/la-jangada-diversion-plena-junto-al-rio/",
-   "dominio": "lanacion.com.py",
+   "titulo": "Inumet y Metsul alertan por ciclón extratropical en Uruguay: a qué hora empieza y cuáles serán las zonas más complicadas",
+   "url": "https://www.elobservador.com.uy/nacional/inumet-y-metsul-alertan-ciclon-extratropical-uruguay-que-hora-empieza-y-cuales-seran-las-zonas-mas-complicadas-n6066643",
+   "dominio": "elobservador.com.uy",
    "fecha": "2026-12-09",
    "lugares": []
-  },
-  {
-   "titulo": "Harán 1.ª carga de biodiésel puro en las embarcaciones",
-   "url": "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/09/haran-1-carga-de-biodiesel-puro-en-las-embarcaciones/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-09",
-   "lugares": [
-    "Villeta"
-   ]
   },
   {
    "titulo": "Dispusieron el sumario de tres militares por los ejercicios en el río Uruguay que terminaron con la muerte de tres efectivos",
@@ -2022,13 +1995,12 @@
    "lugares": []
   },
   {
-   "titulo": "PF mira nova geração de grupo familiar ligado a contrabando e tráfico",
-   "url": "https://www.campograndenews.com.br/cidades/interior/pf-mira-nova-geracao-de-grupo-familiar-ligado-a-contrabando-e-trafico",
-   "dominio": "campograndenews.com.br",
+   "titulo": "Homem é preso suspeito de estuprar amiga de 11 anos da filha após marcar encontros pelas redes sociais no Paraná",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/09/homem-e-preso-suspeito-de-estuprar-amiga-da-filha.ghtml",
+   "dominio": "g1.globo.com",
    "fecha": "2026-12-09",
    "lugares": [
-    "Mundo Novo",
-    "Dourados"
+    "Foz do Iguaçu"
    ]
   },
   {
@@ -2050,6 +2022,23 @@
    ]
   },
   {
+   "titulo": "Senado da luz verde a Hugo Zárate como director de Itaipú, entre duros cuestionamientos",
+   "url": "https://www.abc.com.py/economia/2026/12/09/senado-da-luz-verde-a-hugo-zarate-como-director-de-itaipu-entre-duros-cuestionamientos/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-09",
+   "lugares": [
+    "Zárate",
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Desborde del río Paraguay agrava la emergencia en Puerto Antequera: falta agua potable y esperan asistencia",
+   "url": "https://www.abc.com.py/clima/2026/12/09/desborde-del-rio-paraguay-agrava-la-emergencia-en-puerto-antequera-falta-agua-potable-y-esperan-asistencia/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-09",
+   "lugares": []
+  },
+  {
    "titulo": "Senado apura acuerdo para Hugo Zárate en Itaipú y lo incluye sorpresivamente en sesión ordinaria",
    "url": "https://www.abc.com.py/politica/2026/12/09/senado-apura-acuerdo-para-hugo-zarate-en-itaipu-y-lo-incluye-sorpresivamente-en-sesion-extra/",
    "dominio": "abc.com.py",
@@ -2057,6 +2046,32 @@
    "lugares": [
     "Zárate",
     "Itaipú"
+   ]
+  },
+  {
+   "titulo": "La Jangada, diversión plena junto al río",
+   "url": "http://www.lanacion.com.py/foco/2026/12/09/la-jangada-diversion-plena-junto-al-rio/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-09",
+   "lugares": []
+  },
+  {
+   "titulo": "Harán 1.ª carga de biodiésel puro en las embarcaciones",
+   "url": "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/09/haran-1-carga-de-biodiesel-puro-en-las-embarcaciones/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-09",
+   "lugares": [
+    "Villeta"
+   ]
+  },
+  {
+   "titulo": "PF mira nova geração de grupo familiar ligado a contrabando e tráfico",
+   "url": "https://www.campograndenews.com.br/cidades/interior/pf-mira-nova-geracao-de-grupo-familiar-ligado-a-contrabando-e-trafico",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-09",
+   "lugares": [
+    "Mundo Novo",
+    "Dourados"
    ]
   },
   {
@@ -2970,88 +2985,6 @@
    "fecha": "2026-12-04",
    "lugares": [
     "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Ypytá: resultado de la constitución judicial será agregado al expediente",
-   "url": "http://www.lanacion.com.py/judiciales/2026/12/03/ypyta-resultado-de-la-constitucion-judicial-sera-agregado-al-expediente/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Pedro Juan Caballero"
-   ]
-  },
-  {
-   "titulo": "Testigo clave: \"Laudelina se quebró y contó la verdad: fue un accidente\"",
-   "url": "https://www.diarioepoca.com/1396861-testigo-clave-laudelina-se-quebro-y-conto-la-verdad-fue-un-accidente?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "SENAD DESTRUYE CULTIVOS DE MARIHUANA EQUIVALENTES A 18 TONELADAS EN CERRO CORÁ",
-   "url": "https://senad.gov.py/senad-destruye-cultivos-de-marihuana-equivalentes-a-18-toneladas-en-cerro-cora/",
-   "dominio": "senad.gov.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Pedro Juan Caballero"
-   ]
-  },
-  {
-   "titulo": "Imputan a funcionario de Itaipú por presunta violencia familiar en Hernandarias",
-   "url": "https://www.abc.com.py/policiales/2026/12/03/imputan-a-funcionario-de-itaipu-por-presunta-violencia-familiar-en-hernandarias/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Itaipú",
-    "Hernandarias"
-   ]
-  },
-  {
-   "titulo": "Fiscalía recupera parte de barandas de seguridad hurtadas de la Costanera de Encarnación",
-   "url": "https://www.abc.com.py/policiales/2026/12/03/fiscalia-recupera-parte-de-barandas-de-seguridad-hurtadas-de-la-costanera-de-encarnacion/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Encarnación"
-   ]
-  },
-  {
-   "titulo": "Condenan a 10 años de prisión a un hombre por abuso sexual de una niña en Ciudad del Este",
-   "url": "http://www.lanacion.com.py/pais/2026/12/03/condenan-a-10-anos-de-prision-a-un-hombre-por-abuso-sexual-de-una-nina-en-ciudad-del-este/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Ciudad del Este"
-   ]
-  },
-  {
-   "titulo": "Comisión del Senado da dictamen favorable a directores de Itaipú",
-   "url": "http://www.lanacion.com.py/politica/2026/12/03/comision-del-senado-da-dictamen-favorable-a-directores-de-itaipu/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Acusan ante el JEM a fiscales de CDE por mal desempeño en sus funciones",
-   "url": "http://www.lanacion.com.py/judiciales/2026/12/03/acusan-ante-el-jem-a-fiscales-de-cde-por-mal-desempeno-en-sus-funciones/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Alto Paraná"
-   ]
-  },
-  {
-   "titulo": "Evalúan estudio de prefactibilidad para construir un teleférico turístico en la Triple Frontera",
-   "url": "http://www.lanacion.com.py/negocios/2026/12/03/evaluan-estudio-de-prefactibilidad-para-construir-un-teleferico-turistico-en-la-triple-frontera/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-03",
-   "lugares": [
-    "Triple Frontera"
    ]
   }
  ]
