@@ -1,5 +1,5 @@
 {
- "estado": "publicada",
+ "estado": "resuelta",
  "creada": "2026-11-16",
  "banda": "improbable",
  "confianza": "baja",
@@ -28,5 +28,8 @@
  },
  "datos_de_partida": "Prefectura Naval Argentina vía INA, Rosario: 3,96 m (3/11), 4,30 m (10/11) y 4,63 m (14/11), subiendo 7 a 10 cm por día. Cotas oficiales: alerta 5,00 m, evacuación 5,25 m. Aguas arriba, 14/11: Paraná 5,64 m (+6 cm por día, desacelerando desde +20) y Santa Fe 5,66 m (+12 cm por día; su cota de evacuación es 5,70 m). La diferencia Santa Fe – Rosario creció de 0,49 m (3/11) a 1,03 m (14/11): la onda se atenúa hacia el sur. Corrientes ya baja (6,67 m, −5 cm por día).",
  "publicada_el": "2026-11-16",
- "resolucion": "Automática el 11/12/2026 contra las lecturas diarias de Rosario de la Prefectura Naval Argentina, publicadas por el INA (historial público del repositorio). Si hay menos lecturas que la mitad de los días del período, queda «sin datos suficientes» y no cuenta."
+ "resolucion": "Automática el 11/12/2026 contra las lecturas diarias de Rosario de la Prefectura Naval Argentina, publicadas por el INA (historial público del repositorio). Si hay menos lecturas que la mitad de los días del período, queda «sin datos suficientes» y no cuenta.",
+ "resultado": false,
+ "valor_observado": "4.99 m",
+ "resuelta_el": "2026-12-11"
 }
