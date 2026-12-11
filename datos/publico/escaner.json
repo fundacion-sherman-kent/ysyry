@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-10T09:27:36Z",
+ "obtenido": "2026-12-11T05:46:57Z",
  "dias": 14,
  "fuentes": [
   {
@@ -7,14 +7,14 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 16,
+   "items": 17,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 3,
    "fallos_seguidos": 0
   },
   {
@@ -55,14 +55,14 @@
    "url": "https://www.perfil.com/feed",
    "ok": true,
    "items": 50,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 79,
+   "items": 82,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -159,14 +159,14 @@
    "url": "https://www.npy.com.py/index.rss",
    "ok": true,
    "items": 18,
-   "candidatos": 0,
+   "candidatos": 2,
    "fallos_seguidos": 0
   },
   {
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 328,
+   "items": 378,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -191,7 +191,7 @@
    "url": "https://www.campograndenews.com.br/rss",
    "ok": true,
    "items": 20,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -246,7 +246,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 23,
+   "items": 28,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -263,7 +263,7 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 3,
+   "candidatos": 2,
    "fallos_seguidos": 0
   },
   {
@@ -287,7 +287,7 @@
    "url": "https://www.douradosnews.com.br/rss",
    "ok": true,
    "items": 30,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -301,6 +301,40 @@
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "Nivel del río Paraguay se duplicó en 14 días y rescataron 220 barcazas",
+   "url": "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/11/nivel-del-rio-paraguay-se-duplico-en-14-dias-y-rescataron-220-barcazas/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-11",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Villeta"
+   ],
+   "ubicacion": [
+    -25.51,
+    -57.56
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/11/nivel-del-rio-paraguay-se-duplico-en-14-dias-y-rescataron-220-barcazas/"
+    }
+   ],
+   "id": "3aa3ee8002",
+   "verificado": true
+  },
   {
    "titulo": "Polícia prende dois com 837 kg de maconha em carro na saída para Sidrolândia",
    "url": "https://www.campograndenews.com.br/cidades/capital/policia-prende-dois-com-837-kg-de-maconha-em-carro-na-saida-para-sidrolandia",
@@ -372,6 +406,161 @@
     }
    ],
    "id": "fa56940b6a",
+   "verificado": true
+  },
+  {
+   "titulo": "Concepción bajo agua: más familias damnificadas con el desborde del Arroyo Guazú",
+   "url": "http://www.lanacion.com.py/pais/2026/12/10/concepcion-bajo-agua-mas-familias-damnificadas-con-el-desborde-del-arroyo-guazu/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-10",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Concepción"
+   ],
+   "ubicacion": [
+    -23.4,
+    -57.43
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais/2026/12/10/concepcion-bajo-agua-mas-familias-damnificadas-con-el-desborde-del-arroyo-guazu/"
+    }
+   ],
+   "id": "98620852d8",
+   "verificado": true
+  },
+  {
+   "titulo": "Alberdi entra en emergencia por  crecida del río Paraguay: más de 50 familias ya fueron evacuadas",
+   "url": "https://www.abc.com.py/clima/2026/12/10/alberdi-entra-en-emergencia-por-la-crecida-del-rio-paraguay-mas-de-50-familias-ya-fueron-evacuadas/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-10",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Alberdi"
+   ],
+   "ubicacion": [
+    -26.2,
+    -58.14
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/clima/2026/12/10/alberdi-entra-en-emergencia-por-la-crecida-del-rio-paraguay-mas-de-50-familias-ya-fueron-evacuadas/"
+    }
+   ],
+   "id": "9430a9470c",
+   "verificado": true
+  },
+  {
+   "titulo": "COP propone “Posta Solidaria” para ayudar a damnificados por la crecida del río Paraguay",
+   "url": "https://www.abc.com.py/deportes/polideportivo/2026/12/10/cop-propone-posta-solidaria-para-ayudar-a-damnificados-por-la-crecida-del-rio-paraguay/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-10",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/deportes/polideportivo/2026/12/10/cop-propone-posta-solidaria-para-ayudar-a-damnificados-por-la-crecida-del-rio-paraguay/"
+    }
+   ],
+   "id": "ea8dbddd5b",
+   "verificado": true
+  },
+  {
+   "titulo": "Familias reclaman asistencia urgente en el refugio de Puerto Botánico: \"Estamos en el barro, sin agua ni luz\"",
+   "url": "https://www.npy.com.py/noticias/nacionales/familias-reclaman-asistencia-urgente-en-el-refugio-de-puerto-botanico-estamos-en-el-barro-sin-agua-ni-luz",
+   "dominio": "npy.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-10",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "npy.com.py",
+     "clase": "prensa",
+     "url": "https://www.npy.com.py/noticias/nacionales/familias-reclaman-asistencia-urgente-en-el-refugio-de-puerto-botanico-estamos-en-el-barro-sin-agua-ni-luz"
+    }
+   ],
+   "id": "1b61e85341",
+   "verificado": true
+  },
+  {
+   "titulo": "Crecida del río Paraguay deja aisladas a familias en Remansito",
+   "url": "https://www.abc.com.py/nacionales/2026/12/10/crecida-del-rio-paraguay-deja-aisladas-a-familias-en-remansito/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-10",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/nacionales/2026/12/10/crecida-del-rio-paraguay-deja-aisladas-a-familias-en-remansito/"
+    }
+   ],
+   "id": "122d235707",
    "verificado": true
   },
   {
@@ -1787,140 +1976,72 @@
    ],
    "id": "521af8a46e",
    "verificado": true
-  },
-  {
-   "titulo": "Yacyretá abrió todas sus compuertas ante un nuevo incremento del caudal del Paraná",
-   "url": "https://www.primeraedicion.com.ar/nota/101163841/yacyreta-abrio-18-compuertas-nueva-crecida-rio-parana/",
-   "dominio": "primeraedicion.com.ar",
-   "clase": "prensa",
-   "fecha": "2026-11-26",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [
-    "Yacyretá"
-   ],
-   "ubicacion": [
-    -27.4,
-    -56.72
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "primeraedicion.com.ar",
-     "clase": "prensa",
-     "url": "https://www.primeraedicion.com.ar/nota/101163841/yacyreta-abrio-18-compuertas-nueva-crecida-rio-parana/"
-    }
-   ],
-   "id": "6dd4fad92e",
-   "verificado": true
-  },
-  {
-   "titulo": "Abandonó cocaína valuada en más de $41 millones",
-   "url": "https://www.primeraedicion.com.ar/nota/101163821/puerto-iguazu-abandono-cocaina-41-millones-escapo-policia/",
-   "dominio": "primeraedicion.com.ar",
-   "clase": "prensa",
-   "fecha": "2026-11-26",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ]
-   ],
-   "lugares": [
-    "Puerto Iguazú"
-   ],
-   "ubicacion": [
-    -25.6,
-    -54.57
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "primeraedicion.com.ar",
-     "clase": "prensa",
-     "url": "https://www.primeraedicion.com.ar/nota/101163821/puerto-iguazu-abandono-cocaina-41-millones-escapo-policia/"
-    }
-   ],
-   "id": "3d16ff79d3",
-   "verificado": true
-  },
-  {
-   "titulo": "EBY alerta sobre una nueva crecida del río Paraná en Ayolas",
-   "url": "https://www.abc.com.py/clima/2026/11/26/eby-alerta-sobre-una-nueva-crecida-del-rio-parana-en-ayolas/",
-   "dominio": "abc.com.py",
-   "clase": "prensa",
-   "fecha": "2026-11-26",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [
-    "Ayolas"
-   ],
-   "ubicacion": [
-    -27.39,
-    -56.84
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "abc.com.py",
-     "clase": "prensa",
-     "url": "https://www.abc.com.py/clima/2026/11/26/eby-alerta-sobre-una-nueva-crecida-del-rio-parana-en-ayolas/"
-    }
-   ],
-   "id": "03eb6c1049",
-   "verificado": true
-  },
-  {
-   "titulo": "Efecto El Niño en la región | Preocupación en Porto Mauá por las reiteradas crecidas del río Uruguay que paralizan el paso fronterizo con Misiones",
-   "url": "https://misionesonline.net/2026/11/26/porto-maua-brasil-el-nino-misiones/",
-   "dominio": "misionesonline.net",
-   "clase": "prensa",
-   "fecha": "2026-11-26",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "misionesonline.net",
-     "clase": "prensa",
-     "url": "https://misionesonline.net/2026/11/26/porto-maua-brasil-el-nino-misiones/"
-    }
-   ],
-   "id": "7d7168664f",
-   "verificado": true
   }
  ],
  "sin_tipo": [
+  {
+   "titulo": "El Tren Bioceánico y la Hidrovía Amazónica: dos proyectos que reviven en la Amazonía peruana",
+   "url": "https://es.mongabay.com/podcast/2026/12/el-tren-bioceanico-y-la-hidrovia-amazonica-dos-proyectos-que-reviven-en-la-amazonia-peruana/",
+   "dominio": "es.mongabay.com",
+   "fecha": "2026-12-11",
+   "lugares": []
+  },
+  {
+   "titulo": "PM de Ponta Porã prende homem por porte ilegal de arma de fogo e violência doméstica",
+   "url": "https://www.pontaporainforma.com.br/pm-de-ponta-pora-prende-homem-por-porte-ilegal-de-arma-de-fogo-e-violencia-domestica/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-12-11",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Demorado por incumplir una prohibición de acercamiento hacia su padre",
+   "url": "https://www.primeraedicion.com.ar/nota/101168058/posadas-joven-demorado-desobediencia-judicial/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-11",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Aeropuerto Guaraní realizará simulacro de accidente aéreo para evaluar respuesta operativa",
+   "url": "http://www.lanacion.com.py/negocios/2026/12/10/aeropuerto-guarani-realizara-simulacro-de-accidente-aereo-para-evaluar-respuesta-operativa/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-10",
+   "lugares": [
+    "Alto Paraná",
+    "Minga Guazú"
+   ]
+  },
+  {
+   "titulo": "Autoridades del MIC visitan a mipyme afectada por el ciclón y comprometen asistencia",
+   "url": "http://www.lanacion.com.py/negocios/2026/12/10/autoridades-del-mic-visitan-a-mipyme-afectada-por-el-ciclon-y-comprometen-asistencia/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-10",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Paraná confirma 20º tornado em 2026; fenômeno teve ventos entre 116 km/h e 180 km/h",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/10/parana-confirma-20o-tornado-em-2026.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-10",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Hugo Zárate en Itaipú: Espínola cuestiona a los disidentes colorados que votaron por su designación",
+   "url": "https://www.abc.com.py/politica/2026/12/10/mauri-espinola-arremete-contra-los-nembo-colorados-disidentes-que-votaron-por-zarate-en-itaipu/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-10",
+   "lugares": [
+    "Zárate",
+    "Itaipú"
+   ]
+  },
   {
    "titulo": "Itaipú alcanza récord en la producción de energía",
    "url": "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/10/itaipu-alcanza-record-en-la-produccion-de-energia/",
@@ -1963,31 +2084,6 @@
    ]
   },
   {
-   "titulo": "Senado presta acuerdo constitucional para nuevos directivos de la Itaipú Binacional",
-   "url": "http://www.lanacion.com.py/politica/2026/12/09/senado-presta-acuerdo-constitucional-para-nuevos-directivos-de-la-itaipu-binacional/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-09",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Itaipú alcanza récord nunca visto en el mundo en producción de energía",
-   "url": "http://www.lanacion.com.py/negocios/2026/12/09/itaipu-alcanza-record-nunca-visto-en-el-mundo-en-produccion-de-energia/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-09",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Inumet y Metsul alertan por ciclón extratropical en Uruguay: a qué hora empieza y cuáles serán las zonas más complicadas",
-   "url": "https://www.elobservador.com.uy/nacional/inumet-y-metsul-alertan-ciclon-extratropical-uruguay-que-hora-empieza-y-cuales-seran-las-zonas-mas-complicadas-n6066643",
-   "dominio": "elobservador.com.uy",
-   "fecha": "2026-12-09",
-   "lugares": []
-  },
-  {
    "titulo": "Dispusieron el sumario de tres militares por los ejercicios en el río Uruguay que terminaron con la muerte de tres efectivos",
    "url": "https://ladiaria.com.uy/politica/articulo/2026/12/dispusieron-el-sumario-de-tres-militares-por-los-ejercicios-en-el-rio-uruguay-que-terminaron-con-la-muerte-de-tres-efectivos/",
    "dominio": "ladiaria.com.uy",
@@ -2022,6 +2118,38 @@
    ]
   },
   {
+   "titulo": "Desborde del río Paraguay agrava la emergencia en Puerto Antequera: falta agua potable y esperan asistencia",
+   "url": "https://www.abc.com.py/clima/2026/12/09/desborde-del-rio-paraguay-agrava-la-emergencia-en-puerto-antequera-falta-agua-potable-y-esperan-asistencia/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-09",
+   "lugares": []
+  },
+  {
+   "titulo": "Senado presta acuerdo constitucional para nuevos directivos de la Itaipú Binacional",
+   "url": "http://www.lanacion.com.py/politica/2026/12/09/senado-presta-acuerdo-constitucional-para-nuevos-directivos-de-la-itaipu-binacional/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-09",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Itaipú alcanza récord nunca visto en el mundo en producción de energía",
+   "url": "http://www.lanacion.com.py/negocios/2026/12/09/itaipu-alcanza-record-nunca-visto-en-el-mundo-en-produccion-de-energia/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-09",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Inumet y Metsul alertan por ciclón extratropical en Uruguay: a qué hora empieza y cuáles serán las zonas más complicadas",
+   "url": "https://www.elobservador.com.uy/nacional/inumet-y-metsul-alertan-ciclon-extratropical-uruguay-que-hora-empieza-y-cuales-seran-las-zonas-mas-complicadas-n6066643",
+   "dominio": "elobservador.com.uy",
+   "fecha": "2026-12-09",
+   "lugares": []
+  },
+  {
    "titulo": "Senado da luz verde a Hugo Zárate como director de Itaipú, entre duros cuestionamientos",
    "url": "https://www.abc.com.py/economia/2026/12/09/senado-da-luz-verde-a-hugo-zarate-como-director-de-itaipu-entre-duros-cuestionamientos/",
    "dominio": "abc.com.py",
@@ -2030,13 +2158,6 @@
     "Zárate",
     "Itaipú"
    ]
-  },
-  {
-   "titulo": "Desborde del río Paraguay agrava la emergencia en Puerto Antequera: falta agua potable y esperan asistencia",
-   "url": "https://www.abc.com.py/clima/2026/12/09/desborde-del-rio-paraguay-agrava-la-emergencia-en-puerto-antequera-falta-agua-potable-y-esperan-asistencia/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-09",
-   "lugares": []
   },
   {
    "titulo": "Senado apura acuerdo para Hugo Zárate en Itaipú y lo incluye sorpresivamente en sesión ordinaria",
@@ -2924,67 +3045,6 @@
    "fecha": "2026-12-04",
    "lugares": [
     "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Llegan más de 600 migrantes este viernes a Canarias (España) en siete barcazas",
-   "url": "https://www.abc.com.py/internacionales/2026/12/04/llegan-mas-de-600-migrantes-este-viernes-a-canarias-espana-en-siete-barcazas/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-04",
-   "lugares": []
-  },
-  {
-   "titulo": "Lula e presidente do Paraguai dão prioridade a acordo de Itaipu",
-   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu",
-   "dominio": "agenciabrasil.ebc.com.br",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Lula e presidente do Paraguai priorizam acordo sobre Itaipu durante Cúpula do Mercosul",
-   "url": "https://www.pontaporainforma.com.br/lula-e-presidente-do-paraguai-itaipu/",
-   "dominio": "pontaporainforma.com.br",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Posadas | Detuvieron a una mujer acusada de golpear a su hija de 14 años en barrio Fátima",
-   "url": "https://misionesonline.net/2026/12/04/posadas-detuvieron-a-una-mujer-acusada-de-golpear-a-su-hija-de-14-anos-en-barrio-fatima/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Verano 2027: cuánto necesita una familia para pasar unos días en Puerto Iguazú",
-   "url": "https://www.primeraedicion.com.ar/nota/101166454/verano-2027-cuanto-cuesta-vacacionar-iguazu-familia/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Puerto Iguazú"
-   ]
-  },
-  {
-   "titulo": "Iguazú: el turismo extranjero sostiene la actividad, pero no a todos por igual",
-   "url": "https://www.primeraedicion.com.ar/nota/101166450/turismo-iguazu-extranjeros-ocupacion-hotelera-caida-visitante-argentino/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Puerto Iguazú"
-   ]
-  },
-  {
-   "titulo": "Itaipú prevé producir más de 81 millones de MWh este año",
-   "url": "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/04/itaipu-preve-producir-mas-de-81-millones-de-mwh-este-ano/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Itaipú"
    ]
   }
  ]
