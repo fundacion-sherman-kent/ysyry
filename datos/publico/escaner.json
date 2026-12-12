@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-11T23:17:52Z",
+ "obtenido": "2026-12-12T14:42:31Z",
  "dias": 14,
  "fuentes": [
   {
@@ -7,14 +7,14 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 16,
+   "items": 18,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 7,
+   "candidatos": 4,
    "fallos_seguidos": 0
   },
   {
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 90,
+   "items": 79,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 368,
+   "items": 362,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -199,7 +199,7 @@
    "url": "https://www.correiodoestado.com.br/rss",
    "ok": true,
    "items": 30,
-   "candidatos": 2,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -225,7 +225,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 2
   },
   {
    "dominio": "primeraedicion.com.ar",
@@ -240,14 +240,14 @@
    "url": "https://www.diarioepoca.com/rss",
    "ok": true,
    "items": 20,
-   "candidatos": 2,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 24,
+   "items": 17,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -256,7 +256,7 @@
    "url": "https://www.clarin.com/rss/policiales/",
    "ok": true,
    "items": 10,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -264,7 +264,7 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 4,
+   "candidatos": 3,
    "fallos_seguidos": 0
   },
   {
@@ -302,6 +302,170 @@
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "Los narcos uruguayos ya pisan fuerte en Argentina: cientos de kilos de cocaína tiradas desde avionetas y venganzas sangrientas",
+   "url": "https://www.clarin.com/policiales/narcos-uruguayos-pisan-fuerte-argentina-cientos-kilos-cocaina-tiradas-avionetas-venganzas-sangrientas_0_Pjp47USRpW.html",
+   "dominio": "clarin.com",
+   "clase": "prensa",
+   "fecha": "2026-12-12",
+   "tipos": [
+    [
+     "decomiso",
+     "Decomiso o incautación"
+    ]
+   ],
+   "lugares": [
+    "Santa Fe"
+   ],
+   "ubicacion": [
+    -31.63,
+    -60.7
+   ],
+   "zona": "z3",
+   "cantidad": {
+    "valor": 400.0,
+    "unidad": "kilos"
+   },
+   "puntaje": 6,
+   "rio": false,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "clarin.com",
+     "clase": "prensa",
+     "url": "https://www.clarin.com/policiales/narcos-uruguayos-pisan-fuerte-argentina-cientos-kilos-cocaina-tiradas-avionetas-venganzas-sangrientas_0_Pjp47USRpW.html"
+    }
+   ],
+   "id": "4967fba1ca",
+   "verificado": true
+  },
+  {
+   "titulo": "Más de 1.000 damnificados por crecida del río Paraguay",
+   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/12/mas-de-1000-damnificados-por-crecida-del-rio-paraguay/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-12",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción",
+    "Concepción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/12/mas-de-1000-damnificados-por-crecida-del-rio-paraguay/"
+    }
+   ],
+   "id": "8f68528cab",
+   "verificado": true
+  },
+  {
+   "titulo": "Incautan 3.500 dosis de crack en Ciudad del Este",
+   "url": "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/12/incautan-3500-dosis-de-crack-en-ciudad-del-este/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-12",
+   "tipos": [
+    [
+     "decomiso",
+     "Decomiso o incautación"
+    ]
+   ],
+   "lugares": [
+    "Ciudad del Este"
+   ],
+   "ubicacion": [
+    -25.51,
+    -54.61
+   ],
+   "zona": "z4",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": false,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/12/incautan-3500-dosis-de-crack-en-ciudad-del-este/"
+    }
+   ],
+   "id": "8a0070d895",
+   "verificado": true
+  },
+  {
+   "titulo": "Crecida del río Paraguay: albergarán en Falcón a damnificados del Bajo Chaco",
+   "url": "https://www.abc.com.py/nacionales/chaco/2026/12/12/crecida-del-rio-paraguay-albergaran-en-falcon-a-damnificados-del-bajo-chaco/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-12",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/nacionales/chaco/2026/12/12/crecida-del-rio-paraguay-albergaran-en-falcon-a-damnificados-del-bajo-chaco/"
+    }
+   ],
+   "id": "d831902dcf",
+   "verificado": true
+  },
+  {
+   "titulo": "Crecida del río Paraguay: “preparados para lo peor”",
+   "url": "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/12/crecida-del-rio-paraguay-preparados-para-lo-peor/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-12",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/12/crecida-del-rio-paraguay-preparados-para-lo-peor/"
+    }
+   ],
+   "id": "4f616a4513",
+   "verificado": true
+  },
   {
    "titulo": "Cae “la que tiene todo” con más de 3.500 dosis de crack en Ciudad del Este",
    "url": "http://www.lanacion.com.py/pais/2026/12/11/cae-la-que-tiene-todo-con-mas-de-3500-dosis-de-crack-en-ciudad-del-este/",
@@ -2395,84 +2559,87 @@
    ],
    "id": "b14953e9ba",
    "verificado": false
-  },
-  {
-   "titulo": "Retiraron armas caseras, celulares y bebidas artesanales de la cárcel de Misiones",
-   "url": "http://www.lanacion.com.py/pais/2026/11/27/retiraron-armas-caseras-celulares-y-bebidas-artesanales-de-la-carcel-de-misiones/",
-   "dominio": "lanacion.com.py",
-   "clase": "prensa",
-   "fecha": "2026-11-27",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ]
-   ],
-   "lugares": [
-    "Misiones (ubicación imprecisa)"
-   ],
-   "ubicacion": [
-    -26.9,
-    -54.7
-   ],
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": false,
-   "imprecisa": true,
-   "medios": [
-    {
-     "dominio": "lanacion.com.py",
-     "clase": "prensa",
-     "url": "http://www.lanacion.com.py/pais/2026/11/27/retiraron-armas-caseras-celulares-y-bebidas-artesanales-de-la-carcel-de-misiones/"
-    }
-   ],
-   "id": "bd49e482b9",
-   "verificado": true
-  },
-  {
-   "titulo": "PF apreende duas armas .50 em Ponta Porã e investiga possível ataque a autoridades",
-   "url": "https://correiodoestado.com.br/cidades/2026/11/27/pf-apreende-duas-armas-50-em-ponta-pora-e-investiga-possivel-ataque-a-autoridades.html",
-   "dominio": "correiodoestado.com.br",
-   "clase": "prensa",
-   "fecha": "2026-11-27",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ]
-   ],
-   "lugares": [
-    "Ponta Porã"
-   ],
-   "ubicacion": [
-    -22.54,
-    -55.73
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "correiodoestado.com.br",
-     "clase": "prensa",
-     "url": "https://correiodoestado.com.br/cidades/2026/11/27/pf-apreende-duas-armas-50-em-ponta-pora-e-investiga-possivel-ataque-a-autoridades.html"
-    }
-   ],
-   "id": "521af8a46e",
-   "verificado": true
   }
  ],
  "sin_tipo": [
   {
-   "titulo": "Cuestionado dirigente de ZI: de estar “de luto” por Santiago Peña a ser recontratado en Itaipú",
-   "url": "https://www.abc.com.py/este/2026/12/11/dirigente-de-zi-de-estar-de-luto-por-santiago-pena-a-ser-recontratado-en-itaipu/",
+   "titulo": "Puerto Antequera enfrenta momentos críticos: el Río Paraguay avanza y se aguardan respuestas del Gobierno",
+   "url": "https://www.abc.com.py/nacionales/2026/12/12/puerto-antequera-enfrenta-momentos-criticos-el-rio-paraguay-avanza-y-se-aguardan-respuestas-del-gobierno/",
    "dominio": "abc.com.py",
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
+   "lugares": []
+  },
+  {
+   "titulo": "Itaipú moviliza 7 camiones con 90 toneladas de alimentos para asistir a damnificados en Asunción",
+   "url": "http://www.lanacion.com.py/pais/2026/12/12/itaipu-moviliza-7-camiones-con-90-toneladas-de-alimentos-para-asistir-a-damnificados-en-asuncion/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-12",
    "lugares": [
+    "Asunción",
     "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Aeropuerto Guaraní: Dinac simuló accidente aéreo para evaluar respuesta ante emergencia",
+   "url": "http://www.lanacion.com.py/pais/2026/12/11/aeropuerto-guarani-dinac-simulo-accidente-aereo-para-evaluar-respuesta-ante-emergencia/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-12",
+   "lugares": [
+    "Minga Guazú"
+   ]
+  },
+  {
+   "titulo": "Carreta com minério de ferro tomba e pega fogo em rodovia",
+   "url": "https://www.campograndenews.com.br/cidades/interior/carreta-com-minerio-de-ferro-tomba-e-pega-fogo-em-rodovia",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-12",
+   "lugares": [
+    "Corumbá"
+   ]
+  },
+  {
+   "titulo": "Homem morto após marido descobrir traição da esposa: o que se sabe sobre assassinato com barra de ferro em academia do Paraná",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/12/homem-morto-apos-marido-descobrir-traicao-o-que-se-sabe.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-12",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Valdés destacó la inversión en formación policial durante el egreso de 571 nuevos cabos",
+   "url": "https://www.diarioepoca.com/1397530-valdes-destaco-la-inversion-en-formacion-policial-durante-el-egreso-de-571-nuevos-cabos?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-12",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "La ministra Ana Miño detalló el plan para agrupar las escuelas rurales",
+   "url": "https://www.diarioepoca.com/1397526-la-ministra-ana-mino-detallo-el-plan-para-agrupar-las-escuelas-rurales?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-12",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "\"Dignificar el uniforme\", el mensaje de Polich a los nuevos policías de Corrientes",
+   "url": "https://www.diarioepoca.com/1397524-dignificar-el-uniforme-el-mensaje-de-polich-a-los-nuevos-policias-de-corrientes?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-12",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "Ponte sobre Rio Paraguai terá última interdição do ano na terça",
+   "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/12/ponte-sobre-rio-paraguai-tera-ultima-interdicao-do-ano-na-terca.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-12",
+   "lugares": [
+    "Corumbá"
    ]
   },
   {
@@ -2482,6 +2649,34 @@
    "fecha": "2026-12-11",
    "lugares": [
     "Ciudad del Este"
+   ]
+  },
+  {
+   "titulo": "Mulher é flagrada com 640 ampolas de emagrecedores do Paraguai escondidas em caixas de chocolate no Paraná",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/11/mulher-e-flagrada-com-emagrecedores-do-paraguai.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-11",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Quedó preso un jefe de policial de Reconquista, acusado de abusar de dos subordinadas",
+   "url": "https://www.lanacion.com.ar/seguridad/quedo-preso-un-jefe-de-policial-de-reconquista-acusado-de-abusar-de-dos-subordinadas-nid11122026/",
+   "dominio": "lanacion.com.ar",
+   "fecha": "2026-12-11",
+   "lugares": [
+    "Reconquista",
+    "Santa Fe"
+   ]
+  },
+  {
+   "titulo": "Cuestionado dirigente de ZI: de estar “de luto” por Santiago Peña a ser recontratado en Itaipú",
+   "url": "https://www.abc.com.py/este/2026/12/11/dirigente-de-zi-de-estar-de-luto-por-santiago-pena-a-ser-recontratado-en-itaipu/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-11",
+   "lugares": [
+    "Itaipú"
    ]
   },
   {
@@ -2540,16 +2735,6 @@
    ]
   },
   {
-   "titulo": "Quedó preso un jefe de policial de Reconquista, acusado de abusar de dos subordinadas",
-   "url": "https://www.lanacion.com.ar/seguridad/quedo-preso-un-jefe-de-policial-de-reconquista-acusado-de-abusar-de-dos-subordinadas-nid11122026/",
-   "dominio": "lanacion.com.ar",
-   "fecha": "2026-12-11",
-   "lugares": [
-    "Reconquista",
-    "Santa Fe"
-   ]
-  },
-  {
    "titulo": "El Tren Bioceánico y la Hidrovía Amazónica: dos proyectos que reviven en la Amazonía peruana",
    "url": "https://es.mongabay.com/podcast/2026/12/el-tren-bioceanico-y-la-hidrovia-amazonica-dos-proyectos-que-reviven-en-la-amazonia-peruana/",
    "dominio": "es.mongabay.com",
@@ -2568,15 +2753,6 @@
   {
    "titulo": "Nove policiais civis são denunciados por esquema de venda ilegal de veículos apreendidos em delegacias do Paraná",
    "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/11/nove-policiais-civis-sao-denunciados-por-esquema-venda-ilegal-de-veiculos.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-11",
-   "lugares": [
-    "Foz do Iguaçu"
-   ]
-  },
-  {
-   "titulo": "Mulher é flagrada com 640 ampolas de emagrecedores do Paraguai escondidas em caixas de chocolate no Paraná",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/11/mulher-e-flagrada-com-emagrecedores-do-paraguai.ghtml",
    "dominio": "g1.globo.com",
    "fecha": "2026-12-11",
    "lugares": [
@@ -3450,84 +3626,6 @@
    "fecha": "2026-12-05",
    "lugares": [
     "Porto Murtinho"
-   ]
-  },
-  {
-   "titulo": "Llegan 380 migrantes en barcazas a Canarias (España) durante la noche de viernes a sábado",
-   "url": "https://www.abc.com.py/internacionales/2026/12/05/llegan-380-migrantes-en-barcazas-a-canarias-espana-durante-la-noche-de-viernes-a-sabado/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-05",
-   "lugares": []
-  },
-  {
-   "titulo": "FETUR abrió una nueva etapa en Encarnación: el sector privado busca reactivar la integración turística y agilizar los cruces entre Itapúa, Misiones y Río Grande",
-   "url": "https://misionesonline.net/2026/12/05/fetur-abrio-una-nueva-etapa-en-encarnacion/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Encarnación"
-   ]
-  },
-  {
-   "titulo": "Policías asistieron el nacimiento de una beba en una vivienda de Posadas",
-   "url": "https://www.primeraedicion.com.ar/nota/101166559/policias-asistieron-el-nacimiento-de-una-beba-en-una-vivienda-de-posadas/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Falsos vendedores de plano de saúde são presos após golpe contra idoso",
-   "url": "https://www.douradosnews.com.br/regiao/2026/12/05/falsos-vendedores-de-plano-de-saude-sao-presos-apos-golpe-contra-idoso.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Corumbá",
-    "Ladário"
-   ]
-  },
-  {
-   "titulo": "PRF prevê atuar em hidrovias e ferrovias em 2027 e dobrar efetivo até 2030",
-   "url": "https://acritica.net/noticias/prf-preve-atuar-em-hidrovias-e-ferrovias-em-2027-e-dobrar-efetivo-ate-2030/",
-   "dominio": "acritica.net",
-   "fecha": "2026-12-05",
-   "lugares": []
-  },
-  {
-   "titulo": "SENAD INTERVIENE FOCO DE VENTA DE DROGAS EN ENCARNACIÓN",
-   "url": "https://senad.gov.py/senad-interviene-foco-de-venta-de-drogas-en-encarnacion/",
-   "dominio": "senad.gov.py",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Encarnación"
-   ]
-  },
-  {
-   "titulo": "Policial penal é suspeito de liderar organização criminosa que transportava drogas do Paraná para São Paulo",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/04/policial-penal-e-suspeito-de-liderar-organizacao-criminosa.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Foz do Iguaçu"
-   ]
-  },
-  {
-   "titulo": "Galhadas, peles de veado e carne de cordeiro in natura são apreendidas na nova aduana na fronteira entre Brasil e Argentina; VÍDEO",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/04/galhadas-peles-de-veado-apreensoes-nova-aduana-brasil-argentina-video.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Foz do Iguaçu"
-   ]
-  },
-  {
-   "titulo": "Plata de Itaipú en Paraguay saltó 45% en seis meses y llega a US$ 778 millones",
-   "url": "https://www.abc.com.py/economia/2026/12/04/plata-de-itaipu-en-paraguay-salto-45-en-seis-meses-y-llega-a-us-778-millones/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-04",
-   "lugares": [
-    "Itaipú"
    ]
   }
  ]
