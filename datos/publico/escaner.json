@@ -1,12 +1,12 @@
 {
- "obtenido": "2026-12-13T05:55:47Z",
+ "obtenido": "2026-12-13T21:21:27Z",
  "dias": 14,
  "fuentes": [
   {
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
-   "items": 99,
+   "items": 100,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 21,
+   "items": 18,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 3,
+   "candidatos": 2,
    "fallos_seguidos": 0
   },
   {
@@ -47,7 +47,7 @@
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 89,
+   "items": 96,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 370,
+   "items": 380,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -225,7 +225,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 3
+   "fallos_seguidos": 4
   },
   {
    "dominio": "primeraedicion.com.ar",
@@ -303,6 +303,40 @@
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
   {
+   "titulo": "Nivel del río Paraguay en Asunción sube 55 centímetros en apenas dos días",
+   "url": "https://www.abc.com.py/nacionales/2026/12/13/nivel-del-rio-paraguay-en-asuncion-sube-55-centimetros-en-apenas-dos-dias/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-13",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/nacionales/2026/12/13/nivel-del-rio-paraguay-en-asuncion-sube-55-centimetros-en-apenas-dos-dias/"
+    }
+   ],
+   "id": "e148372982",
+   "verificado": true
+  },
+  {
    "titulo": "El hundimiento de un acorazado nazi en el Río de la Plata, en la primera batalla naval que se libró en la Segunda Guerra Mundial",
    "url": "https://www.infobae.com/historias/2026/12/13/el-hundimiento-de-un-acorazado-nazi-en-el-rio-de-la-plata-en-la-primera-batalla-naval-que-se-libro-en-la-segunda-guerra-mundial/",
    "dominio": "infobae.com",
@@ -358,6 +392,93 @@
     }
    ],
    "id": "5a809c0dc3",
+   "verificado": true
+  },
+  {
+   "titulo": "Cartes impulsa asistencia alimentaria a familias desplazadas por la crecida del río Paraguay",
+   "url": "http://www.lanacion.com.py/politica/2026/12/13/cartes-impulsa-asistencia-alimentaria-a-familias-desplazadas-por-la-crecida-del-rio-paraguay/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-13",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/politica/2026/12/13/cartes-impulsa-asistencia-alimentaria-a-familias-desplazadas-por-la-crecida-del-rio-paraguay/"
+    }
+   ],
+   "id": "03ed738160",
+   "verificado": true
+  },
+  {
+   "titulo": "Cafym: crecida del río favorece la navegación, pero advierten sobre riesgos si sigue subiendo",
+   "url": "http://www.lanacion.com.py/negocios/2026/12/13/cafym-crecida-del-rio-favorece-la-navegacion-pero-advierten-sobre-riesgos-si-sigue-subiendo/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-13",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/negocios/2026/12/13/cafym-crecida-del-rio-favorece-la-navegacion-pero-advierten-sobre-riesgos-si-sigue-subiendo/"
+    }
+   ],
+   "id": "4aa322a69c",
+   "verificado": true
+  },
+  {
+   "titulo": "Crecida del río Paraná: dos localidades evacuadas y otras nueve bajo alerta este domingo",
+   "url": "https://www.perfil.com/clima/crecida-del-rio-parana-dos-localidades-evacuadas-y-otras-nueve-bajo-alerta-a50-aOltH6C2uDy5",
+   "dominio": "perfil.com",
+   "clase": "prensa",
+   "fecha": "2026-12-13",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "perfil.com",
+     "clase": "prensa",
+     "url": "https://www.perfil.com/clima/crecida-del-rio-parana-dos-localidades-evacuadas-y-otras-nueve-bajo-alerta-a50-aOltH6C2uDy5"
+    }
+   ],
+   "id": "175213847d",
    "verificado": true
   },
   {
@@ -2621,6 +2742,143 @@
  ],
  "sin_tipo": [
   {
+   "titulo": "Ayolas: río Paraná avanza sobre zonas bajas y obliga a nuevas evacuaciones",
+   "url": "https://www.abc.com.py/clima/2026/12/13/ayolas-rio-parana-avanza-sobre-zonas-bajas-y-obliga-a-nuevas-evacuaciones/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-13",
+   "lugares": [
+    "Ayolas"
+   ]
+  },
+  {
+   "titulo": "Itaipú: Paraguay pedirá a Brasil más tiempo y mantener la tarifa de US$ 19,28",
+   "url": "https://www.abc.com.py/economia/2026/12/13/itaipu-paraguay-pedira-a-brasil-mas-tiempo-y-mantener-la-tarifa-de-us-1928/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-13",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Debido al temporal, Rock en Py Fest confirma nueva fecha para febrero de 2027",
+   "url": "http://www.lanacion.com.py/espectaculo/2026/12/13/debido-al-temporal-rock-en-py-fest-confirma-nueva-fecha-para-febrero-de-2027/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-13",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Dos casos con tobilleras electrónicas movilizan a la Policía en Ciudad del Este",
+   "url": "http://www.lanacion.com.py/pais/2026/12/13/dos-casos-con-tobilleras-electronicas-movilizan-a-la-policia-en-ciudad-del-este/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-13",
+   "lugares": [
+    "Ciudad del Este"
+   ]
+  },
+  {
+   "titulo": "Policía Nacional suma solidaridad a sus tareas de asistencia tras el temporal en Asunción",
+   "url": "http://www.lanacion.com.py/politica/2026/12/13/policia-nacional-suma-solidaridad-a-sus-tareas-de-asistencia-tras-el-temporal-en-asuncion/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-13",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Policía que disparó contra una pareja que salía de una fiesta fue imputado",
+   "url": "http://www.lanacion.com.py/pais/2026/12/13/policia-que-disparo-contra-una-pareja-que-salia-de-una-fiesta-fue-imputado/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-13",
+   "lugares": [
+    "Alto Paraná"
+   ]
+  },
+  {
+   "titulo": "Brasil plantearía reducir tarifa de Itaipú en 2027",
+   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/13/brasil-plantearia-reducir-tarifa-de-itaipu-en-2027/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-13",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Ponte do Rio Paraguai terá última interdição do ano a partir de terça",
+   "url": "https://www.campograndenews.com.br/cidades/interior/ponte-do-rio-paraguai-tera-ultima-interdicao-do-ano-a-partir-de-terca",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-13",
+   "lugares": [
+    "Corumbá"
+   ]
+  },
+  {
+   "titulo": "Porto Murtinho, Jateí e Campo Grande são campeões da Copa Assomasul",
+   "url": "https://www.campograndenews.com.br/esportes/porto-murtinho-jatei-e-campo-grande-sao-campeoes-da-copa-assomasul",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-13",
+   "lugares": [
+    "Porto Murtinho"
+   ]
+  },
+  {
+   "titulo": "Chuva quase dobra média histórica e Rio Paraguai chega a 6,31 metros em Porto Murtinho",
+   "url": "https://correiodoestado.com.br/cidades/2026/12/13/chuva-quase-dobra-media-historica-e-rio-paraguai-chega-a-631-metros-em-porto-murtinho.html",
+   "dominio": "correiodoestado.com.br",
+   "fecha": "2026-12-13",
+   "lugares": [
+    "Porto Murtinho"
+   ]
+  },
+  {
+   "titulo": "Itaipu bate recorde mundial de geração de energia; entenda como a produção da usina pode impactar a conta de luz",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/13/itaipu-bate-recorde-mundial-de-geracao-de-energia-entenda.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-13",
+   "lugares": [
+    "Foz do Iguaçu",
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Brasileiro suspeito de envolvimento com fábrica de emagrecedores falsificados no Paraguai foi identificado por contrato de aluguel",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/13/brasileiro-suspeito-de-envolvimento-com-fabrica-de-emagrecedores-falsificados-no-paraguai.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-13",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Porto Murtinho bate Maracaju e volta a ganhar a Copa Assomasul depois de 15 anos",
+   "url": "https://acritica.net/esportes/porto-murtinho-maracaju-copa-assomasul-2026-final-jatei-campo-grande/",
+   "dominio": "acritica.net",
+   "fecha": "2026-12-13",
+   "lugares": [
+    "Porto Murtinho"
+   ]
+  },
+  {
+   "titulo": "Hidrelétrica de Itaipu bate recorde mundial na geração de energia",
+   "url": "https://www.douradosnews.com.br/noticias/economia/2026/12/13/hidreletrica-de-itaipu-bate-recorde-mundial-na-geracao-de-energia.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-13",
+   "lugares": [
+    "Foz do Iguaçu",
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Porto Murtinho, Jateí e Campo Grande são campeões da Copa Assomasul",
+   "url": "https://www.douradosnews.com.br/noticias/esportes/2026/12/13/porto-murtinho-jatei-e-campo-grande-sao-campeoes-da-copa-assomasul.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-13",
+   "lugares": [
+    "Porto Murtinho"
+   ]
+  },
+  {
    "titulo": "36% de todo lo generado en Itaipú",
    "url": "https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/12/13/36-de-todo-lo-generado-en-itaipu/",
    "dominio": "abc.com.py",
@@ -2639,21 +2897,30 @@
    ]
   },
   {
-   "titulo": "Brasil plantearía reducir tarifa de Itaipú en 2027",
-   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/13/brasil-plantearia-reducir-tarifa-de-itaipu-en-2027/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-13",
+   "titulo": "Homem morto após marido descobrir traição da esposa: o que se sabe sobre assassinato com barra de ferro em academia do Paraná",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/12/homem-morto-apos-marido-descobrir-traicao-o-que-se-sabe.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-12",
    "lugares": [
-    "Itaipú"
+    "Foz do Iguaçu"
    ]
   },
   {
-   "titulo": "Brasileiro suspeito de envolvimento com fábrica de emagrecedores falsificados no Paraguai foi identificado por contrato de aluguel",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/13/brasileiro-suspeito-de-envolvimento-com-fabrica-de-emagrecedores-falsificados-no-paraguai.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-13",
+   "titulo": "Surgen inesperadas conexiones entre ejecuciones narco en Recoleta y Pilar y los bombardeos de cocaína en el sur de Santa Fe",
+   "url": "https://www.lanacion.com.ar/seguridad/surgen-inesperadas-conexiones-entre-ejecuciones-narco-en-recoleta-y-pilar-y-los-bombardeos-de-nid12122026/",
+   "dominio": "lanacion.com.ar",
+   "fecha": "2026-12-12",
    "lugares": [
-    "Foz do Iguaçu"
+    "Santa Fe"
+   ]
+  },
+  {
+   "titulo": "Río Paraguay subió 30 centímetros en solo un día en Asunción: ¿dónde más aumentó el nivel?",
+   "url": "https://www.abc.com.py/clima/2026/12/12/rio-paraguay-subio-30-centimetros-en-solo-un-dia-en-asuncion-donde-mas-aumento-el-nivel/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-12",
+   "lugares": [
+    "Asunción"
    ]
   },
   {
@@ -2703,15 +2970,6 @@
    ]
   },
   {
-   "titulo": "Homem morto após marido descobrir traição da esposa: o que se sabe sobre assassinato com barra de ferro em academia do Paraná",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/12/homem-morto-apos-marido-descobrir-traicao-o-que-se-sabe.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-12",
-   "lugares": [
-    "Foz do Iguaçu"
-   ]
-  },
-  {
    "titulo": "Estafa millonaria a familias de futbolistas: allanaron una vivienda en Posadas",
    "url": "https://www.primeraedicion.com.ar/nota/101168669/estafa-millonaria-a-familias-de-futbolistas-allanaron-una-vivienda-en-posadas/",
    "dominio": "primeraedicion.com.ar",
@@ -2727,24 +2985,6 @@
    "fecha": "2026-12-12",
    "lugares": [
     "Puerto Iguazú"
-   ]
-  },
-  {
-   "titulo": "Surgen inesperadas conexiones entre ejecuciones narco en Recoleta y Pilar y los bombardeos de cocaína en el sur de Santa Fe",
-   "url": "https://www.lanacion.com.ar/seguridad/surgen-inesperadas-conexiones-entre-ejecuciones-narco-en-recoleta-y-pilar-y-los-bombardeos-de-nid12122026/",
-   "dominio": "lanacion.com.ar",
-   "fecha": "2026-12-12",
-   "lugares": [
-    "Santa Fe"
-   ]
-  },
-  {
-   "titulo": "Río Paraguay subió 30 centímetros en solo un día en Asunción: ¿dónde más aumentó el nivel?",
-   "url": "https://www.abc.com.py/clima/2026/12/12/rio-paraguay-subio-30-centimetros-en-solo-un-dia-en-asuncion-donde-mas-aumento-el-nivel/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-12",
-   "lugares": [
-    "Asunción"
    ]
   },
   {
@@ -2818,15 +3058,6 @@
    ]
   },
   {
-   "titulo": "Desmantelan focos de distribución de drogas en Ciudad del Este y Villarrica",
-   "url": "https://www.abc.com.py/policiales/2026/12/11/desmantelan-focos-de-distribucion-de-drogas-en-ciudad-del-este-y-villarrica/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-11",
-   "lugares": [
-    "Ciudad del Este"
-   ]
-  },
-  {
    "titulo": "Mulher é flagrada com 640 ampolas de emagrecedores do Paraguai escondidas em caixas de chocolate no Paraná",
    "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/11/mulher-e-flagrada-com-emagrecedores-do-paraguai.ghtml",
    "dominio": "g1.globo.com",
@@ -2843,6 +3074,15 @@
    "lugares": [
     "Reconquista",
     "Santa Fe"
+   ]
+  },
+  {
+   "titulo": "Desmantelan focos de distribución de drogas en Ciudad del Este y Villarrica",
+   "url": "https://www.abc.com.py/policiales/2026/12/11/desmantelan-focos-de-distribucion-de-drogas-en-ciudad-del-este-y-villarrica/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-11",
+   "lugares": [
+    "Ciudad del Este"
    ]
   },
   {
@@ -3570,119 +3810,6 @@
    "fecha": "2026-12-06",
    "lugares": [
     "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Avanza el Viaducto Las Residentas",
-   "url": "http://www.lanacion.com.py/ojo/2026/12/05/avanza-el-viaducto-las-residentas/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-06",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Bomberos rescataron a un perro que había caído a un arroyo en Posadas",
-   "url": "https://www.primeraedicion.com.ar/nota/101166809/bomberos-rescataron-a-un-perro-que-habia-caido-a-un-arroyo-en-posadas/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-06",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Buscan a una adolescente de 16 años que se ausentó de un hogar en Corrientes",
-   "url": "https://www.diarioepoca.com/1397024-buscan-a-una-adolescente-de-16-anos-que-se-ausento-de-un-hogar-en-corrientes?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-12-06",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Murió un policía correntino tras ser atropellado en la Ruta 5",
-   "url": "https://www.diarioepoca.com/1397022-murio-un-policia-correntino-tras-ser-atropellado-en-la-ruta-5?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-12-06",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Llegan casi 700 migrantes más en ocho barcazas a la isla de El Hierro (España) el sábado",
-   "url": "https://www.abc.com.py/internacionales/2026/12/06/llegan-casi-700-migrantes-mas-en-ocho-barcazas-a-la-isla-de-el-hierro-espana-el-sabado/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-06",
-   "lugares": []
-  },
-  {
-   "titulo": "¿Tarifa social de Itaipú preservará la democracia?",
-   "url": "https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/12/06/tarifa-social-de-itaipu-preservara-la-democracia/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-06",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Llegan casi 700 migrantes más en ocho barcazas a la isla de El Hierro (España) el sábado",
-   "url": "https://www.infobae.com/america/agencias/2026/12/06/llegan-casi-700-migrantes-mas-en-ocho-barcazas-a-la-isla-de-el-hierro-espana-el-sabado/",
-   "dominio": "infobae.com",
-   "fecha": "2026-12-06",
-   "lugares": []
-  },
-  {
-   "titulo": "Posadas: tras un operativo en el barrio San Lorenzo, cayó “El Gordo” por el robo de los 200 mil dólares",
-   "url": "https://misionesonline.net/2026/12/05/robo-200-mil-dolares-posadas/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-12-06",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Apóstoles: un hombre terminó hospitalizado con múltiples fracturas tras una agresión",
-   "url": "https://misionesonline.net/2026/12/05/agresion-hombre-fracturas-faciales/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-12-06",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Un agente policial falleció tras chocar contra la baranda del viaducto en Asunción",
-   "url": "http://www.lanacion.com.py/pais/2026/12/05/un-agente-policial-fallecio-tras-chocar-contra-la-baranda-del-viaducto-en-asuncion/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Alliana destaca el despliegue de 200 militares para evacuar a familias del Bañado Norte",
-   "url": "http://www.lanacion.com.py/politica/2026/12/05/alliana-destaca-el-despliegue-de-200-militares-para-evacuar-a-familias-del-banado-norte/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Equipes de força tarefa levam abastecimento para Porto Murtinho",
-   "url": "https://correiodoestado.com.br/cidades/2026/12/05/equipes-de-forca-tarefa-levam-abastecimento-para-porto-murtinho.html",
-   "dominio": "correiodoestado.com.br",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Porto Murtinho"
-   ]
-  },
-  {
-   "titulo": "Detuvieron al tercer sospechoso por el robo de 200 mil dólares en Posadas",
-   "url": "https://www.primeraedicion.com.ar/nota/101166734/detuvieron-al-tercer-sospechoso-por-el-robo-de-200-mil-dolares-en-posadas/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Posadas"
    ]
   }
  ]
