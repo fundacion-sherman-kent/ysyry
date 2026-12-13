@@ -1,20 +1,20 @@
 {
- "obtenido": "2026-12-12T14:42:31Z",
+ "obtenido": "2026-12-13T05:55:47Z",
  "dias": 14,
  "fuentes": [
   {
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
-   "items": 100,
-   "candidatos": 1,
+   "items": 99,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 18,
+   "items": 21,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 4,
+   "candidatos": 3,
    "fallos_seguidos": 0
   },
   {
@@ -47,7 +47,7 @@
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
    "ok": true,
    "items": 100,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -55,14 +55,14 @@
    "url": "https://www.perfil.com/feed",
    "ok": true,
    "items": 50,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 79,
+   "items": 89,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 362,
+   "items": 370,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -225,7 +225,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 2
+   "fallos_seguidos": 3
   },
   {
    "dominio": "primeraedicion.com.ar",
@@ -247,7 +247,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 17,
+   "items": 13,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -264,7 +264,7 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 3,
+   "candidatos": 2,
    "fallos_seguidos": 0
   },
   {
@@ -302,6 +302,64 @@
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "El hundimiento de un acorazado nazi en el Río de la Plata, en la primera batalla naval que se libró en la Segunda Guerra Mundial",
+   "url": "https://www.infobae.com/historias/2026/12/13/el-hundimiento-de-un-acorazado-nazi-en-el-rio-de-la-plata-en-la-primera-batalla-naval-que-se-libro-en-la-segunda-guerra-mundial/",
+   "dominio": "infobae.com",
+   "clase": "prensa",
+   "fecha": "2026-12-13",
+   "tipos": [
+    [
+     "siniestro",
+     "Siniestro náutico"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 4,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "infobae.com",
+     "clase": "prensa",
+     "url": "https://www.infobae.com/historias/2026/12/13/el-hundimiento-de-un-acorazado-nazi-en-el-rio-de-la-plata-en-la-primera-batalla-naval-que-se-libro-en-la-segunda-guerra-mundial/"
+    }
+   ],
+   "id": "04e4162652",
+   "verificado": true
+  },
+  {
+   "titulo": "El nuevo mapa de la droga: el silencioso desembarco de los narcos uruguayos en el país",
+   "url": "https://www.perfil.com/edicion-impresa/el-nuevo-mapa-de-la-droga-el-silencioso-desembarco-de-los-narcos-uruguayos-en-el-pais-a1bt95M7xpSd",
+   "dominio": "perfil.com",
+   "clase": "prensa",
+   "fecha": "2026-12-13",
+   "tipos": [
+    [
+     "detencion",
+     "Detención u operativo contra el crimen organizado"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 4,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "perfil.com",
+     "clase": "prensa",
+     "url": "https://www.perfil.com/edicion-impresa/el-nuevo-mapa-de-la-droga-el-silencioso-desembarco-de-los-narcos-uruguayos-en-el-pais-a1bt95M7xpSd"
+    }
+   ],
+   "id": "5a809c0dc3",
+   "verificado": true
+  },
   {
    "titulo": "Los narcos uruguayos ya pisan fuerte en Argentina: cientos de kilos de cocaína tiradas desde avionetas y venganzas sangrientas",
    "url": "https://www.clarin.com/policiales/narcos-uruguayos-pisan-fuerte-argentina-cientos-kilos-cocaina-tiradas-avionetas-venganzas-sangrientas_0_Pjp47USRpW.html",
@@ -409,6 +467,40 @@
    "verificado": true
   },
   {
+   "titulo": "Crecida del río Paraguay: suman 4.356 familias evacuadas en Asunción",
+   "url": "https://www.abc.com.py/nacionales/2026/12/12/crecida-del-rio-paraguay-suman-4356-familias-evacuadas-en-asuncion/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-12",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/nacionales/2026/12/12/crecida-del-rio-paraguay-suman-4356-familias-evacuadas-en-asuncion/"
+    }
+   ],
+   "id": "3d53ebca4d",
+   "verificado": true
+  },
+  {
    "titulo": "Crecida del río Paraguay: albergarán en Falcón a damnificados del Bajo Chaco",
    "url": "https://www.abc.com.py/nacionales/chaco/2026/12/12/crecida-del-rio-paraguay-albergaran-en-falcon-a-damnificados-del-bajo-chaco/",
    "dominio": "abc.com.py",
@@ -464,6 +556,35 @@
     }
    ],
    "id": "4f616a4513",
+   "verificado": true
+  },
+  {
+   "titulo": "Más de 4.000 familias afectadas por las inundaciones fueron censadas por la SEN, dice Alliana",
+   "url": "http://www.lanacion.com.py/politica/2026/12/12/mas-de-4000-familias-afectadas-por-las-inundaciones-fueron-censadas-por-la-sen-dice-alliana/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-12",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/politica/2026/12/12/mas-de-4000-familias-afectadas-por-las-inundaciones-fueron-censadas-por-la-sen-dice-alliana/"
+    }
+   ],
+   "id": "dd496d4116",
    "verificado": true
   },
   {
@@ -2496,78 +2617,44 @@
    ],
    "id": "c64afe3603",
    "verificado": false
-  },
-  {
-   "titulo": "PM apreende mais de 30 quilos de drogas em veículo de aplicativo em Ponta Porã",
-   "url": "https://www.pontaporainforma.com.br/pm-apreende-mais-de-30-quilos-de-drogas-em-veiculo-de-aplicativo-em-ponta-pora/",
-   "dominio": "pontaporainforma.com.br",
-   "clase": "prensa",
-   "fecha": "2026-11-28",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ]
-   ],
-   "lugares": [
-    "Ponta Porã"
-   ],
-   "ubicacion": [
-    -22.54,
-    -55.73
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "pontaporainforma.com.br",
-     "clase": "prensa",
-     "url": "https://www.pontaporainforma.com.br/pm-apreende-mais-de-30-quilos-de-drogas-em-veiculo-de-aplicativo-em-ponta-pora/"
-    }
-   ],
-   "id": "a456f01522",
-   "verificado": true
-  },
-  {
-   "titulo": "El río Uruguay superó los 10 metros en Santo Tomé y cerraron el paseo costero",
-   "url": "https://www.diarioepoca.com/1396336-el-rio-uruguay-supero-los-10-metros-en-santo-tome-y-cerraron-el-paseo-costero?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "clase": "prensa",
-   "fecha": "2026-11-28",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "diarioepoca.com",
-     "clase": "prensa",
-     "url": "https://www.diarioepoca.com/1396336-el-rio-uruguay-supero-los-10-metros-en-santo-tome-y-cerraron-el-paseo-costero?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed"
-    }
-   ],
-   "id": "b14953e9ba",
-   "verificado": false
   }
  ],
  "sin_tipo": [
   {
-   "titulo": "Puerto Antequera enfrenta momentos críticos: el Río Paraguay avanza y se aguardan respuestas del Gobierno",
-   "url": "https://www.abc.com.py/nacionales/2026/12/12/puerto-antequera-enfrenta-momentos-criticos-el-rio-paraguay-avanza-y-se-aguardan-respuestas-del-gobierno/",
+   "titulo": "36% de todo lo generado en Itaipú",
+   "url": "https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/12/13/36-de-todo-lo-generado-en-itaipu/",
    "dominio": "abc.com.py",
-   "fecha": "2026-12-12",
-   "lugares": []
+   "fecha": "2026-12-13",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Gobierno debe informar qué se negocia en Itaipú",
+   "url": "https://www.abc.com.py/edicion-impresa/editorial/2026/12/13/gobierno-debe-informar-que-se-negocia-en-itaipu/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-13",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Brasil plantearía reducir tarifa de Itaipú en 2027",
+   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/13/brasil-plantearia-reducir-tarifa-de-itaipu-en-2027/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-13",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Brasileiro suspeito de envolvimento com fábrica de emagrecedores falsificados no Paraguai foi identificado por contrato de aluguel",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/13/brasileiro-suspeito-de-envolvimento-com-fabrica-de-emagrecedores-falsificados-no-paraguai.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-13",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
   },
   {
    "titulo": "Itaipú moviliza 7 camiones con 90 toneladas de alimentos para asistir a damnificados en Asunción",
@@ -2577,6 +2664,103 @@
    "lugares": [
     "Asunción",
     "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Chuvas das últimas semanas inundam acessos à Ponte Bioceânica e paralisam obras",
+   "url": "https://www.campograndenews.com.br/cidades/interior/chuvas-das-ultimas-semanas-inundam-acessos-a-ponte-bioceanica-e-paralisam-obras",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-12",
+   "lugares": [
+    "Porto Murtinho"
+   ]
+  },
+  {
+   "titulo": "Anabolizantes e emagrecedores são apreendidos em livro religioso",
+   "url": "https://www.campograndenews.com.br/cidades/interior/anabolizantes-e-emagrecedores-sao-apreendidos-em-livro-religioso",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-12",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Cheia do Rio Paraguai deve atrasar ainda mais obra da rota bioceânica",
+   "url": "https://correiodoestado.com.br/cidades/2026/12/12/cheia-do-rio-paraguai-deve-atrasar-novamente-obra-da-rota-bioceanica.html",
+   "dominio": "correiodoestado.com.br",
+   "fecha": "2026-12-12",
+   "lugares": [
+    "Porto Murtinho"
+   ]
+  },
+  {
+   "titulo": "PM e Equipe de Fiscalização Ambiental de Ponta Porã realizam operação contra som alto",
+   "url": "https://www.pontaporainforma.com.br/pm-e-equipe-de-fiscalizacao-ambiental-de-ponta-pora-realizam-operacao-contra-som-alto/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-12-12",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Homem morto após marido descobrir traição da esposa: o que se sabe sobre assassinato com barra de ferro em academia do Paraná",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/12/homem-morto-apos-marido-descobrir-traicao-o-que-se-sabe.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-12",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Estafa millonaria a familias de futbolistas: allanaron una vivienda en Posadas",
+   "url": "https://www.primeraedicion.com.ar/nota/101168669/estafa-millonaria-a-familias-de-futbolistas-allanaron-una-vivienda-en-posadas/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-12",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Concejos Deliberantes del interior eligieron a sus autoridades para el período 2027",
+   "url": "https://www.primeraedicion.com.ar/nota/101168627/concejos-deliberantes-del-interior-eligieron-a-sus-autoridades-para-el-periodo-2027/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-12",
+   "lugares": [
+    "Puerto Iguazú"
+   ]
+  },
+  {
+   "titulo": "Surgen inesperadas conexiones entre ejecuciones narco en Recoleta y Pilar y los bombardeos de cocaína en el sur de Santa Fe",
+   "url": "https://www.lanacion.com.ar/seguridad/surgen-inesperadas-conexiones-entre-ejecuciones-narco-en-recoleta-y-pilar-y-los-bombardeos-de-nid12122026/",
+   "dominio": "lanacion.com.ar",
+   "fecha": "2026-12-12",
+   "lugares": [
+    "Santa Fe"
+   ]
+  },
+  {
+   "titulo": "Río Paraguay subió 30 centímetros en solo un día en Asunción: ¿dónde más aumentó el nivel?",
+   "url": "https://www.abc.com.py/clima/2026/12/12/rio-paraguay-subio-30-centimetros-en-solo-un-dia-en-asuncion-donde-mas-aumento-el-nivel/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-12",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Puerto Antequera enfrenta momentos críticos: el Río Paraguay avanza y se aguardan respuestas del Gobierno",
+   "url": "https://www.abc.com.py/nacionales/2026/12/12/puerto-antequera-enfrenta-momentos-criticos-el-rio-paraguay-avanza-y-se-aguardan-respuestas-del-gobierno/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-12",
+   "lugares": []
+  },
+  {
+   "titulo": "Operação fiscaliza estabelecimentos noturnos para combater som alto",
+   "url": "https://www.douradosnews.com.br/regiao/2026/12/12/operacao-fiscaliza-estabelecimentos-noturnos-para-combater-som-alto.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-12",
+   "lugares": [
+    "Ponta Porã"
    ]
   },
   {
@@ -2595,15 +2779,6 @@
    "fecha": "2026-12-12",
    "lugares": [
     "Corumbá"
-   ]
-  },
-  {
-   "titulo": "Homem morto após marido descobrir traição da esposa: o que se sabe sobre assassinato com barra de ferro em academia do Paraná",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/12/homem-morto-apos-marido-descobrir-traicao-o-que-se-sabe.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-12",
-   "lugares": [
-    "Foz do Iguaçu"
    ]
   },
   {
@@ -3508,124 +3683,6 @@
    "fecha": "2026-12-05",
    "lugares": [
     "Posadas"
-   ]
-  },
-  {
-   "titulo": "Apuñalaron a un adolescente de 14 años en Posadas: demoraron a dos menores",
-   "url": "https://www.primeraedicion.com.ar/nota/101166695/apunalaron-a-un-adolescente-de-14-anos-en-posadas-demoraron-a-dos-menores/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "PM encontra motocicletas com ‘miolos da chave’ violados escondidas em uma casa",
-   "url": "https://www.douradosnews.com.br/policia/2026/12/05/pm-encontra-motocicletas-com-miolos-da-chave-violados-escondidas-em-uma-casa.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Homem é preso suspeito de ameaçar companheira e tentar incendiar residência",
-   "url": "https://www.douradosnews.com.br/policia/2026/12/05/homem-e-preso-suspeito-de-ameacar-companheira-e-tentar-incendiar-residencia.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Itaipú lleva agua, asistencia y conciencia ambiental al camino de los peregrinos",
-   "url": "http://www.lanacion.com.py/pais/2026/12/05/itaipu-lleva-agua-asistencia-y-conciencia-ambiental-al-camino-de-los-peregrinos/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Alliana anuncia un plan para recuperar las rutas: “Vamos a hacer una reparación masiva”",
-   "url": "http://www.lanacion.com.py/politica/2026/12/05/alliana-anuncia-un-plan-para-recuperar-las-rutas-vamos-a-hacer-una-reparacion-masiva/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Alliana y Lula acuerdan una reunión por tarifa y Anexo C",
-   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/05/alliana-y-lula-acuerdan-una-reunion-por-tarifa-y-anexo-c/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "PM de Ponta Porã prende homem suspeito de ameaçar companheira e tentar atear fogo em residência",
-   "url": "https://www.pontaporainforma.com.br/pm-de-ponta-pora-prende-homem-suspeito-de-ameacar-companheira-e-tentar-atear-fogo-em-residencia/",
-   "dominio": "pontaporainforma.com.br",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Posadas | Detuvieron a un hombre que cruzó en rojo, chocó con otra moto y le encontraron cocaína",
-   "url": "https://misionesonline.net/2026/12/05/choque-posadas-motociclista-detenido/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "PM de Antônio João conduz homem à delegacia por desacato, ameaça e resistência",
-   "url": "https://www.pontaporainforma.com.br/pm-de-antonio-joao-conduz-homem-a-delegacia-por-desacato-ameaca-e-resistencia/",
-   "dominio": "pontaporainforma.com.br",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Antônio João"
-   ]
-  },
-  {
-   "titulo": "Policías asistieron el nacimiento de una beba durante una emergencia en Posadas",
-   "url": "https://misionesonline.net/2026/12/05/policias-asistieron-el-nacimiento-de-una-beba-durante-una-emergencia-en-posadas/",
-   "dominio": "misionesonline.net",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "El río Uruguay comenzó a descender en Corrientes",
-   "url": "https://www.diarioepoca.com/1396955-el-rio-uruguay-comenzo-a-descender-en-corrientes?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Corrientes",
-    "Paso de los Libres"
-   ]
-  },
-  {
-   "titulo": "PM prende motorista com carga de cigarros e vapes na BR-463 em Ponta Porã",
-   "url": "https://acritica.net/policia/apreensao-cigarros-ponta-pora/",
-   "dominio": "acritica.net",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Força-tarefa leva alimentos e insumos essenciais para Porto Murtinho",
-   "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/05/forca-tarefa-leva-alimentos-e-insumos-essenciais-para-porto-murtinho.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-05",
-   "lugares": [
-    "Porto Murtinho"
    ]
   }
  ]
