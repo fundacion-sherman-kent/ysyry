@@ -1,5 +1,5 @@
 {
- "estado": "publicada",
+ "estado": "resuelta",
  "creada": "2026-11-16",
  "banda": "probable",
  "confianza": "baja",
@@ -27,5 +27,8 @@
  },
  "datos_de_partida": "Meteorología de Paraguay, Asunción: pico de 2,83 m el 22/10; 2,39 m el 6/11 (−44 cm en 15 días, unos 3 cm por día) y 1,81 m el 15/11 (−58 cm en 9 días, unos 6 cm por día). Pilar 5,91 m (−8 cm por día) y Concepción 1,64 m (−2 cm por día, desacelerando). Mínimo histórico de la estación: −1,61 m (2/11/2024). Hasta el umbral de 1,00 m faltan 81 cm: a 3 cm por día se llega hacia el 12/12, a 6 cm por día hacia el 29/11. Diciembre abre la estación de lluvias en la cuenca alta, que puede cortar la bajada.",
  "publicada_el": "2026-11-16",
- "resolucion": "Automática el 16/12/2026 contra las lecturas diarias de Asunción de Meteorología de Paraguay (historial público del repositorio). Si hay menos lecturas que la mitad de los días del período, queda «sin datos suficientes» y no cuenta."
+ "resolucion": "Automática el 16/12/2026 contra las lecturas diarias de Asunción de Meteorología de Paraguay (historial público del repositorio). Si hay menos lecturas que la mitad de los días del período, queda «sin datos suficientes» y no cuenta.",
+ "resultado": false,
+ "valor_observado": "1.73 m",
+ "resuelta_el": "2026-12-16"
 }
