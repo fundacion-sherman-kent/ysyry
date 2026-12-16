@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-15T11:56:54Z",
+ "obtenido": "2026-12-16T05:50:48Z",
  "fuente": {
   "nombre": "Servicio Meteorológico Nacional (Argentina), estado del tiempo presente",
   "url": "https://www.smn.gob.ar/",
@@ -8,42 +8,42 @@
  "estaciones": [
   {
    "nombre": "La Plata",
-   "fecha": "15-diciembre-2026",
-   "hora": "07:00",
-   "direccion": "Sudoeste",
-   "kmh": 7,
+   "fecha": "16-diciembre-2026",
+   "hora": "02:00",
+   "direccion": "Calma",
+   "kmh": 0,
    "estado": "Despejado"
   },
   {
    "nombre": "Punta Indio B.A.",
-   "fecha": "14-diciembre-2026",
+   "fecha": "15-diciembre-2026",
    "hora": "21:00",
-   "direccion": "Sudeste",
-   "kmh": 16,
-   "estado": "Parcialmente nublado"
+   "direccion": "Norte",
+   "kmh": 7,
+   "estado": "Despejado"
   },
   {
    "nombre": "San Fernando",
-   "fecha": "15-diciembre-2026",
-   "hora": "08:00",
+   "fecha": "16-diciembre-2026",
+   "hora": "02:00",
    "direccion": "Sudoeste",
-   "kmh": 11,
-   "estado": "Algo nublado"
+   "kmh": 5,
+   "estado": "Despejado"
   },
   {
    "nombre": "Aeroparque Buenos Aires",
-   "fecha": "15-diciembre-2026",
-   "hora": "08:00",
-   "direccion": "Sudoeste",
-   "kmh": 7,
-   "estado": "Algo nublado"
+   "fecha": "16-diciembre-2026",
+   "hora": "02:00",
+   "direccion": "Sur",
+   "kmh": 5,
+   "estado": "Despejado"
   },
   {
    "nombre": "Buenos Aires",
-   "fecha": "15-diciembre-2026",
-   "hora": "08:00",
+   "fecha": "16-diciembre-2026",
+   "hora": "02:00",
    "direccion": "Sudoeste",
-   "kmh": 7,
+   "kmh": 3,
    "estado": "Despejado"
   }
  ]
