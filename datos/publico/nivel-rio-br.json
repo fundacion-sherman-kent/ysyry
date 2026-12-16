@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-15T23:52:01Z",
+ "obtenido": "2026-12-16T11:56:15Z",
  "fuente": {
   "nombre": "ANA (Brasil), telemetría; escalas del Serviço Geológico do Brasil (SGB-CPRM)",
   "url": "https://telemetriaws1.ana.gov.br/",
@@ -7,22 +7,32 @@
  },
  "estaciones": [
   {
+   "codigo": "66070004",
+   "nombre": "Cáceres (ANA)",
+   "lat": -16.0761,
+   "lon": -57.7022,
+   "hora_local": "2026-12-16 08:00",
+   "nivel_m": 2.12,
+   "caudal_m3s": 401.72,
+   "var_cm": -1
+  },
+  {
    "codigo": "66825000",
    "nombre": "Ladário (ANA)",
    "lat": -19.0017,
    "lon": -57.5942,
-   "hora_local": "2026-12-15 20:00",
-   "nivel_m": 1.08,
+   "hora_local": "2026-12-16 01:15",
+   "nivel_m": 1.53,
    "caudal_m3s": null,
-   "var_cm": -44
+   "var_cm": 1
   },
   {
    "codigo": "66960008",
    "nombre": "Porto Esperança (ANA)",
    "lat": -19.6006,
    "lon": -57.4372,
-   "hora_local": "2026-12-15 20:00",
-   "nivel_m": 1.64,
+   "hora_local": "2026-12-16 08:00",
+   "nivel_m": 1.66,
    "caudal_m3s": null,
    "var_cm": 5
   }
