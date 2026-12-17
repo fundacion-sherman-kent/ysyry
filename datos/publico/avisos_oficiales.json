@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-17T17:58:15Z",
+ "obtenido": "2026-12-17T22:16:41Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
@@ -14,7 +14,7 @@
   {
    "nombre": "SMN (Argentina)",
    "ok": true,
-   "avisos_en_el_corredor": 0
+   "avisos_en_el_corredor": 1
   },
   {
    "nombre": "GDACS",
@@ -77,6 +77,20 @@
    ],
    "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
    "id": "inmet-28915"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-17 19:13",
+   "fin": "",
+   "lugares": [
+    "SANTA FE: Caseros - Constitucion - Gral Lopez - Iriondo - San Lorenzo.; ; CORDOBA: Marcos Juarez."
+   ],
+   "riesgos": "",
+   "id": "smn-5007"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
