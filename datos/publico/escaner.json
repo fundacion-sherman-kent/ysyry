@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-16T23:58:20Z",
+ "obtenido": "2026-12-17T05:41:07Z",
  "dias": 14,
  "fuentes": [
   {
@@ -7,14 +7,14 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 24,
+   "items": 25,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -55,14 +55,14 @@
    "url": "https://www.perfil.com/feed",
    "ok": true,
    "items": 50,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 88,
+   "items": 83,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 356,
+   "items": 382,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -225,14 +225,14 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 9
+   "fallos_seguidos": 10
   },
   {
    "dominio": "primeraedicion.com.ar",
    "url": "https://www.primeraedicion.com.ar/feed/",
    "ok": true,
    "items": 20,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -247,7 +247,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 27,
+   "items": 26,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -288,7 +288,7 @@
    "url": "https://www.douradosnews.com.br/rss",
    "ok": true,
    "items": 30,
-   "candidatos": 2,
+   "candidatos": 3,
    "fallos_seguidos": 0
   },
   {
@@ -302,6 +302,69 @@
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "Polícia incinera carga de maconha e cocaína apreendida em residência",
+   "url": "https://www.douradosnews.com.br/regiao/2026/12/17/policia-incinera-carga-de-maconha-e-cocaina-apreendida-em-residencia.html",
+   "dominio": "douradosnews.com.br",
+   "clase": "prensa",
+   "fecha": "2026-12-17",
+   "tipos": [
+    [
+     "decomiso",
+     "Decomiso o incautación"
+    ]
+   ],
+   "lugares": [
+    "Corumbá"
+   ],
+   "ubicacion": [
+    -19.01,
+    -57.65
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": false,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "douradosnews.com.br",
+     "clase": "prensa",
+     "url": "https://www.douradosnews.com.br/regiao/2026/12/17/policia-incinera-carga-de-maconha-e-cocaina-apreendida-em-residencia.html"
+    }
+   ],
+   "id": "a119eea0cc",
+   "verificado": true
+  },
+  {
+   "titulo": "Crecida del río Paraná: el mapa de las inundaciones y las localidades bajo alerta hoy, 17 de diciembre de 2026",
+   "url": "https://www.perfil.com/clima/crecida-del-rio-parana-el-mapa-de-las-inundaciones-y-las-localidades-bajo-alerta-hoy-16-de-diciembre-de-2026-a50-bgd-al5r13M6SE3l",
+   "dominio": "perfil.com",
+   "clase": "prensa",
+   "fecha": "2026-12-17",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "perfil.com",
+     "clase": "prensa",
+     "url": "https://www.perfil.com/clima/crecida-del-rio-parana-el-mapa-de-las-inundaciones-y-las-localidades-bajo-alerta-hoy-16-de-diciembre-de-2026-a50-bgd-al5r13M6SE3l"
+    }
+   ],
+   "id": "11dd4aa872",
+   "verificado": true
+  },
   {
    "titulo": "Hidrovía: Corrientes vigila el plan de dragado frente al Niño",
    "url": "https://www.diarioepoca.com/1397787-hidrovia-corrientes-vigila-el-plan-de-dragado-frente-al-nino?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
@@ -538,6 +601,41 @@
     }
    ],
    "id": "b4ef9c2955",
+   "verificado": true
+  },
+  {
+   "titulo": "Fenómeno de El Niño: “Nos quedamos sin nada, no pude ni sacar los documentos de la casa”",
+   "url": "https://www.primeraedicion.com.ar/nota/101169920/fenomeno-de-el-nino-nos-quedamos-sin-nada-no-pude-ni-sacar-los-documentos-de-la-casa/",
+   "dominio": "primeraedicion.com.ar",
+   "clase": "prensa",
+   "fecha": "2026-12-16",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Corrientes",
+    "Yacyretá"
+   ],
+   "ubicacion": [
+    -27.47,
+    -58.83
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "primeraedicion.com.ar",
+     "clase": "prensa",
+     "url": "https://www.primeraedicion.com.ar/nota/101169920/fenomeno-de-el-nino-nos-quedamos-sin-nada-no-pude-ni-sacar-los-documentos-de-la-casa/"
+    }
+   ],
+   "id": "eded8e700c",
    "verificado": true
   },
   {
@@ -3727,170 +3825,72 @@
    ],
    "id": "6b5c79d360",
    "verificado": true
-  },
-  {
-   "titulo": "SENAD CAPTURA A MUJER CON MÁS DE 10 KILOS DE MARIHUANA PREMIUM DESTINADA AL BRASIL",
-   "url": "https://senad.gov.py/senad-captura-a-mujer-con-mas-de-10-kilos-de-marihuana-premium-destinada-al-brasil/",
-   "dominio": "senad.gov.py",
-   "clase": "oficial",
-   "fecha": "2026-12-02",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ]
-   ],
-   "lugares": [
-    "Minga Guazú"
-   ],
-   "ubicacion": [
-    -25.5,
-    -54.8
-   ],
-   "zona": "z4",
-   "cantidad": {
-    "valor": 10.0,
-    "unidad": "kilos"
-   },
-   "puntaje": 7,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "senad.gov.py",
-     "clase": "oficial",
-     "url": "https://senad.gov.py/senad-captura-a-mujer-con-mas-de-10-kilos-de-marihuana-premium-destinada-al-brasil/"
-    }
-   ],
-   "id": "b881992092",
-   "verificado": true
-  },
-  {
-   "titulo": "Informe hidrológico prevé crecidas en varios tramos del río Paraguay en la primera quincena",
-   "url": "http://www.lanacion.com.py/negocios/2026/12/02/informe-hidrologico-preve-crecidas-en-varios-tramos-del-rio-paraguay-en-la-primera-quincena/",
-   "dominio": "lanacion.com.py",
-   "clase": "prensa",
-   "fecha": "2026-12-02",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [
-    "Rosario",
-    "Villeta",
-    "Asunción",
-    "Concepción"
-   ],
-   "ubicacion": [
-    -32.95,
-    -60.65
-   ],
-   "zona": "z2",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "lanacion.com.py",
-     "clase": "prensa",
-     "url": "http://www.lanacion.com.py/negocios/2026/12/02/informe-hidrologico-preve-crecidas-en-varios-tramos-del-rio-paraguay-en-la-primera-quincena/"
-    }
-   ],
-   "id": "3a9bc3d5a3",
-   "verificado": true
-  },
-  {
-   "titulo": "Avanza un “subibaja térmico” que provocará ráfagas de hasta 70 km/h, brusco descenso de temperaturas, crecida de ríos y menor humedad: las zonas afectadas",
-   "url": "https://www.lanacion.com.ar/sociedad/avanza-un-subibaja-termico-en-amba-que-provocara-rafagas-de-hasta-70-kmh-brusco-descenso-de-nid02122026/",
-   "dominio": "lanacion.com.ar",
-   "clase": "prensa",
-   "fecha": "2026-12-02",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "lanacion.com.ar",
-     "clase": "prensa",
-     "url": "https://www.lanacion.com.ar/sociedad/avanza-un-subibaja-termico-en-amba-que-provocara-rafagas-de-hasta-70-kmh-brusco-descenso-de-nid02122026/"
-    }
-   ],
-   "id": "118b0fa717",
-   "verificado": true
-  },
-  {
-   "titulo": "A qué hora se espera el pico de la crecida excepcional del Río de la Plata por sudestada y hasta qué altura podría llegar",
-   "url": "https://www.lanacion.com.ar/sociedad/a-que-hora-se-espera-el-pico-de-la-crecida-excepcional-del-rio-de-la-plata-por-sudestada-y-hasta-que-nid02122026/",
-   "dominio": "lanacion.com.ar",
-   "clase": "prensa",
-   "fecha": "2026-12-02",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "lanacion.com.ar",
-     "clase": "prensa",
-     "url": "https://www.lanacion.com.ar/sociedad/a-que-hora-se-espera-el-pico-de-la-crecida-excepcional-del-rio-de-la-plata-por-sudestada-y-hasta-que-nid02122026/"
-    }
-   ],
-   "id": "19368d2b41",
-   "verificado": true
-  },
-  {
-   "titulo": "Alerta por sudestada y crecida en el Río de la Plata por fuertes vientos del sur",
-   "url": "https://www.pagina12.com.ar/2026/12/02/alerta-por-sudestada-y-crecida-en-el-rio-de-la-plata-por-fuertes-vientos-del-sur/",
-   "dominio": "pagina12.com.ar",
-   "clase": "prensa",
-   "fecha": "2026-12-02",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "pagina12.com.ar",
-     "clase": "prensa",
-     "url": "https://www.pagina12.com.ar/2026/12/02/alerta-por-sudestada-y-crecida-en-el-rio-de-la-plata-por-fuertes-vientos-del-sur/"
-    }
-   ],
-   "id": "f3a5e2aa0a",
-   "verificado": true
   }
  ],
  "sin_tipo": [
+  {
+   "titulo": "Camión tumba cae al río Paraguay en Remansito y su conductor está desaparecido",
+   "url": "https://www.abc.com.py/policiales/2026/12/17/camion-tumba-cae-al-rio-paraguay-en-remansito-y-su-conductor-esta-desaparecido/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-17",
+   "lugares": []
+  },
+  {
+   "titulo": "Paraguay y Brasil avanzan en las conversaciones sobre Itaipú",
+   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/17/paraguay-y-brasil-avanzan-en-las-conversaciones-sobre-itaipu/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Brasil y Paraguay acordaron extender las negociaciones por la tarifa de la energía de la represa de Itaipú",
+   "url": "https://www.infobae.com/america/america-latina/2026/12/17/brasil-y-paraguay-acordaron-extender-las-negociaciones-por-la-tarifa-de-la-energia-de-la-represa-de-itaipu/",
+   "dominio": "infobae.com",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "IHP agradece apoio e tenta preservar confiança de parceiros após operação da PF",
+   "url": "https://www.campograndenews.com.br/meio-ambiente/ihp-agradece-apoio-e-tenta-preservar-confianca-de-parceiros-apos-operacao-da-pf",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Corumbá"
+   ]
+  },
+  {
+   "titulo": "Após cheia do Rio Dourados, ponte na MS-164 é liberada para o tráfego",
+   "url": "https://www.campograndenews.com.br/cidades/interior/apos-cheia-do-rio-dourados-ponte-na-ms-164-e-liberada-para-o-trafego",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Ponta Porã",
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "Nova Itamarati: Após cheia do Rio Dourados, ponte na MS-164 é liberada para o tráfego",
+   "url": "https://www.pontaporainforma.com.br/apos-cheia-do-rio-dourados-ponte-na-m/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol o dia todo sem nuvens no céu; noite de tempo aberto ainda sem nuvens",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-o-dia-todo-sem-nuvens-no-ceu-noite-de-tempo-aberto-ainda-sem-nuvens.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Itaipú",
+    "Santa Terezinha de Itaipu"
+   ]
+  },
   {
    "titulo": "Paraguay y Brasil avanzan en negociación por la tarifa de la energía de Itaipú",
    "url": "https://www.abc.com.py/internacionales/2026/12/16/paraguay-y-brasil-avanzan-en-negociacion-por-la-tarifa-de-la-energia-de-itaipu/",
@@ -3907,24 +3907,6 @@
    "fecha": "2026-12-16",
    "lugares": [
     "Itaipú"
-   ]
-  },
-  {
-   "titulo": "ANDE: quedan 10.000 clientes sin luz, pero Yacyretá no se suma al operativo de reposición",
-   "url": "https://www.abc.com.py/economia/2026/12/16/ande-quedan-10000-clientes-sin-luz-pero-yacyreta-no-se-suma-al-operativo-de-reposicion/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Yacyretá"
-   ]
-  },
-  {
-   "titulo": "Ayolas: el río Paraná se acerca a los 6,70 metros",
-   "url": "https://www.abc.com.py/clima/2026/12/16/ayolas-el-rio-parana-se-acerca-a-los-670-metros/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Ayolas"
    ]
   },
   {
@@ -3998,6 +3980,47 @@
    ]
   },
   {
+   "titulo": "De Tarija al Atlántico: una oportunidad estratégica para Uruguay",
+   "url": "https://www.elobservador.com.uy/opinion/de-tarija-al-atlantico-una-oportunidad-estrategica-uruguay-n6067432",
+   "dominio": "elobservador.com.uy",
+   "fecha": "2026-12-16",
+   "lugares": []
+  },
+  {
+   "titulo": "ANDE: quedan 10.000 clientes sin luz, pero Yacyretá no se suma al operativo de reposición",
+   "url": "https://www.abc.com.py/economia/2026/12/16/ande-quedan-10000-clientes-sin-luz-pero-yacyreta-no-se-suma-al-operativo-de-reposicion/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-16",
+   "lugares": [
+    "Yacyretá"
+   ]
+  },
+  {
+   "titulo": "Ayolas: el río Paraná se acerca a los 6,70 metros",
+   "url": "https://www.abc.com.py/clima/2026/12/16/ayolas-el-rio-parana-se-acerca-a-los-670-metros/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-16",
+   "lugares": [
+    "Ayolas"
+   ]
+  },
+  {
+   "titulo": "Prevén que río Paraguay alcance 8,9 metros en Asunción antes de fin de año",
+   "url": "https://www.abc.com.py/nacionales/2026/12/16/preven-que-rio-paraguay-alcance-89-metros-en-asuncion-antes-de-fin-de-ano/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-16",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "¿Cuándo volvería a la normalidad el río Paraguay? Esto estima la ANNP",
+   "url": "https://www.abc.com.py/clima/2026/12/16/cuando-volveria-a-la-normalidad-el-rio-paraguay-esto-estima-la-annp/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-16",
+   "lugares": []
+  },
+  {
    "titulo": "De dirigir el tránsito a prevenir bloqueos: la labor policial en medio de la emergencia",
    "url": "http://www.lanacion.com.py/pais/2026/12/16/de-dirigir-el-transito-a-prevenir-bloqueos-la-labor-policial-en-medio-de-la-emergencia/",
    "dominio": "lanacion.com.py",
@@ -4023,13 +4046,6 @@
    "lugares": [
     "Itaipú"
    ]
-  },
-  {
-   "titulo": "De Tarija al Atlántico: una oportunidad estratégica para Uruguay",
-   "url": "https://www.elobservador.com.uy/opinion/de-tarija-al-atlantico-una-oportunidad-estrategica-uruguay-n6067432",
-   "dominio": "elobservador.com.uy",
-   "fecha": "2026-12-16",
-   "lugares": []
   },
   {
    "titulo": "Cheia do Rio Dourados invade BR-163 e atinge estação de captação de água",
@@ -4077,22 +4093,6 @@
    "lugares": [
     "Corrientes"
    ]
-  },
-  {
-   "titulo": "Prevén que río Paraguay alcance 8,9 metros en Asunción antes de fin de año",
-   "url": "https://www.abc.com.py/nacionales/2026/12/16/preven-que-rio-paraguay-alcance-89-metros-en-asuncion-antes-de-fin-de-ano/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "¿Cuándo volvería a la normalidad el río Paraguay? Esto estima la ANNP",
-   "url": "https://www.abc.com.py/clima/2026/12/16/cuando-volveria-a-la-normalidad-el-rio-paraguay-esto-estima-la-annp/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-16",
-   "lugares": []
   },
   {
    "titulo": "Río Paraguay llegaría a 8,5 metros de altura en Asunción este mes, advierte ANNP",
@@ -4899,65 +4899,6 @@
    "titulo": "PF prende 8 pessoas em ações contra tráfico de drogas e fraude migratória",
    "url": "https://www.campograndenews.com.br/cidades/interior/pf-prende-8-pessoas-em-acoes-contra-trafico-de-drogas-e-fraude-migratoria",
    "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-11",
-   "lugares": [
-    "Corumbá"
-   ]
-  },
-  {
-   "titulo": "Nove policiais civis são denunciados por esquema de venda ilegal de veículos apreendidos em delegacias do Paraná",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/11/nove-policiais-civis-sao-denunciados-por-esquema-venda-ilegal-de-veiculos.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-11",
-   "lugares": [
-    "Foz do Iguaçu"
-   ]
-  },
-  {
-   "titulo": "Buscado por varios robos, fue reconocido por una patrulla y detenido en Barrio Manantial",
-   "url": "https://www.primeraedicion.com.ar/nota/101168436/buscado-por-varios-robos-fue-reconocido-por-una-patrulla-y-detenido-en-barrio-manantial/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-11",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Río Paraná supera el nivel de inundabilidad en Ayolas",
-   "url": "https://www.abc.com.py/clima/2026/12/11/rio-parana-supera-el-nivel-de-inundabilidad-en-ayolas/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-11",
-   "lugares": [
-    "Ayolas"
-   ]
-  },
-  {
-   "titulo": "Río Paraguay supera el nivel de alerta y podría alcanzar alturas históricas en enero",
-   "url": "https://www.abc.com.py/clima/2026/12/11/rio-paraguay-supera-el-nivel-de-alerta-y-podria-alcanzar-niveles-historicos-en-enero/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-11",
-   "lugares": []
-  },
-  {
-   "titulo": "Polícia prende na Capital suspeito de furtos que causaram prejuízo de mais de R$ 200 mil em MS",
-   "url": "https://acritica.net/noticias/policia-prende-na-capital-suspeito-de-furtos-que-causaram-prejuizo-de-mais-de-r-200-mil-em-ms/",
-   "dominio": "acritica.net",
-   "fecha": "2026-12-11",
-   "lugares": [
-    "Dourados"
-   ]
-  },
-  {
-   "titulo": "Corpo de desaparecido no rio Paraguai é encontrado por ribeirinhos",
-   "url": "https://www.douradosnews.com.br/policia/2026/12/11/corpo-de-desaparecido-no-rio-paraguai-e-encontrado-por-ribeirinhos.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-11",
-   "lugares": []
-  },
-  {
-   "titulo": "Duas pessoas são presas por suspeita de fraude em documentação migratória",
-   "url": "https://www.douradosnews.com.br/regiao/2026/12/11/duas-pessoas-sao-presas-por-suspeita-de-fraude-em-documentacao-migratoria.html",
-   "dominio": "douradosnews.com.br",
    "fecha": "2026-12-11",
    "lugares": [
     "Corumbá"
