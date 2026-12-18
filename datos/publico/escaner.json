@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-18T23:55:55Z",
+ "obtenido": "2026-12-18T23:58:07Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 31,
+   "items": 32,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 82,
+   "items": 83,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -91,22 +91,28 @@
    "fallos_seguidos": 0
   },
   {
-   "dominio": "megacadena.com.py",
-   "url": "https://www.megacadena.com.py/feed",
-   "ok": false,
-   "items": 0,
-   "candidatos": 0,
-   "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 1
+   "dominio": "elnacional.com.py",
+   "url": "https://www.elnacional.com.py/feed/",
+   "ok": true,
+   "items": 65,
+   "candidatos": 2,
+   "fallos_seguidos": 0
+  },
+  {
+   "dominio": "lanacion.com.py",
+   "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/category/pais/?outputType=xml",
+   "ok": true,
+   "items": 68,
+   "candidatos": 7,
+   "fallos_seguidos": 0
   },
   {
    "dominio": "ip.gov.py",
    "url": "https://www.ip.gov.py/ip/feed/",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 10,
    "candidatos": 0,
-   "error": "<urlopen error timed out>",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 0
   },
   {
    "dominio": "agenciabrasil.ebc.com.br",
@@ -135,20 +141,18 @@
   {
    "dominio": "annp.gov.py",
    "url": "https://annp.gov.py/?feed=rss2",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 10,
    "candidatos": 0,
-   "error": "<urlopen error timed out>",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 0
   },
   {
    "dominio": "armadaparaguaya.mil.py",
    "url": "https://armadaparaguaya.mil.py/feed",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 10,
    "candidatos": 0,
-   "error": "<urlopen error timed out>",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 0
   },
   {
    "dominio": "pagina12.com.ar",
@@ -177,20 +181,18 @@
   {
    "dominio": "senad.gov.py",
    "url": "https://senad.gov.py/feed",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 10,
    "candidatos": 0,
-   "error": "<urlopen error timed out>",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 0
   },
   {
    "dominio": "policianacional.gov.py",
    "url": "https://www.policianacional.gov.py/feed/",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 5,
    "candidatos": 0,
-   "error": "<urlopen error timed out>",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 0
   },
   {
    "dominio": "campograndenews.com.br",
@@ -299,11 +301,10 @@
   {
    "dominio": "pantanalnews.com.br",
    "url": "https://pantanalnews.com.br/feed/",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 10,
    "candidatos": 0,
-   "error": "HTTP Error 415: Unsupported Media Type",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 0
   }
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
@@ -647,6 +648,74 @@
     }
    ],
    "id": "6eed5a8257",
+   "verificado": true
+  },
+  {
+   "titulo": "A 45 días de gestión, Soledad Núñez busca recuperar una Asunción golpeada",
+   "url": "https://elnacional.com.py/politica/a-45-dias-gestion-soledad-nunez-busca-recuperar-una-asuncion-golpeada-n116983",
+   "dominio": "elnacional.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-18",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "elnacional.com.py",
+     "clase": "prensa",
+     "url": "https://elnacional.com.py/politica/a-45-dias-gestion-soledad-nunez-busca-recuperar-una-asuncion-golpeada-n116983"
+    }
+   ],
+   "id": "54a382767b",
+   "verificado": true
+  },
+  {
+   "titulo": "Videos de enfrentamientos generaron rechazo y frenaron donaciones para damnificados",
+   "url": "https://elnacional.com.py/nacionales/videos-enfrentamientos-generaron-rechazo-frenaron-donaciones-damnificados-n116944",
+   "dominio": "elnacional.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-18",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "elnacional.com.py",
+     "clase": "prensa",
+     "url": "https://elnacional.com.py/nacionales/videos-enfrentamientos-generaron-rechazo-frenaron-donaciones-damnificados-n116944"
+    }
+   ],
+   "id": "fbf5da6175",
    "verificado": true
   },
   {
@@ -4869,6 +4938,29 @@
    ]
   },
   {
+   "titulo": "Paraguay tendrá USD 500 millones en gastos sociales si se mantiene la tarifa de Itaipú",
+   "url": "https://elnacional.com.py/politica/paraguay-tendra-usd-500-millones-gastos-sociales-mantiene-tarifa-itaipu-n116961",
+   "dominio": "elnacional.com.py",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Bomba tóxica amenaza al Río Paraguay",
+   "url": "https://elnacional.com.py/nacionales/bomba-toxica-amenaza-rio-paraguay-n116936",
+   "dominio": "elnacional.com.py",
+   "fecha": "2026-12-18",
+   "lugares": []
+  },
+  {
+   "titulo": "Río Paraná superó la marca crítica por 2,02 metros y refuerzan asistencia a familias damnificadas",
+   "url": "http://www.lanacion.com.py/pais/2026/12/17/rio-parana-supero-la-marca-critica-por-202-metros-y-refuerzan-asistencia-a-familias-damnificadas/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-18",
+   "lugares": []
+  },
+  {
    "titulo": "MP denuncia dupla por ataque a 3 homens e roubo de lancha de R$ 115 mil",
    "url": "https://www.campograndenews.com.br/cidades/interior/mp-denuncia-dupla-por-ataque-a-3-homens-e-roubo-de-lancha-de-r-115-mil",
    "dominio": "campograndenews.com.br",
@@ -5072,13 +5164,6 @@
    "lugares": []
   },
   {
-   "titulo": "Río Paraná superó la marca crítica por 2,02 metros y refuerzan asistencia a familias damnificadas",
-   "url": "http://www.lanacion.com.py/pais/2026/12/17/rio-parana-supero-la-marca-critica-por-202-metros-y-refuerzan-asistencia-a-familias-damnificadas/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-18",
-   "lugares": []
-  },
-  {
    "titulo": "Juzgan a seis policías por la muerte de un hombre",
    "url": "https://www.pagina12.com.ar/2026/12/18/juzgan-a-seis-policias-por-la-muerte-de-un-hombre/",
    "dominio": "pagina12.com.ar",
@@ -5140,6 +5225,33 @@
    "lugares": []
   },
   {
+   "titulo": "Meteorología anunció que el río Paraguay llegaría a 8,75 metros en Asunción para Navidad",
+   "url": "http://www.lanacion.com.py/pais/2026/12/17/meteorologia-anuncio-que-el-rio-paraguay-llegaria-a-875-metros-en-asuncion-para-navidad/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Delincuentes robaron celulares por más de G. 100 millones, pero en su huida chocaron y abandonaron el botín",
+   "url": "http://www.lanacion.com.py/pais/2026/12/17/delincuentes-robaron-celulares-por-mas-de-g-100-millones-pero-en-su-huida-chocaron-y-abandonaron-el-botin/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Confirman el reemplazo del 90 % del techo durante la restauración de la Catedral San Blas",
+   "url": "http://www.lanacion.com.py/pais/2026/12/17/confirman-el-reemplazo-del-90-del-techo-durante-la-restauracion-de-la-catedral-san-blas/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
    "titulo": "Forças estaduais fazem resgate e entregam alimentos a famílias isoladas em Porto Murtinho",
    "url": "https://www.pantanalnews.com.br/forcas-estaduais-fazem-resgate-e-entregam-alimentos-a-familias-isoladas-em-porto-murtinho/",
    "dominio": "pantanalnews.com.br",
@@ -5164,24 +5276,6 @@
    "fecha": "2026-12-17",
    "lugares": [
     "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Meteorología anunció que el río Paraguay llegaría a 8,75 metros en Asunción para Navidad",
-   "url": "http://www.lanacion.com.py/pais/2026/12/17/meteorologia-anuncio-que-el-rio-paraguay-llegaria-a-875-metros-en-asuncion-para-navidad/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Delincuentes robaron celulares por más de G. 100 millones, pero en su huida chocaron y abandonaron el botín",
-   "url": "http://www.lanacion.com.py/pais/2026/12/17/delincuentes-robaron-celulares-por-mas-de-g-100-millones-pero-en-su-huida-chocaron-y-abandonaron-el-botin/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Asunción"
    ]
   },
   {
@@ -5338,15 +5432,6 @@
    ]
   },
   {
-   "titulo": "Confirman el reemplazo del 90 % del techo durante la restauración de la Catedral San Blas",
-   "url": "http://www.lanacion.com.py/pais/2026/12/17/confirman-el-reemplazo-del-90-del-techo-durante-la-restauracion-de-la-catedral-san-blas/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
    "titulo": "En imágenes | Así fue la caravana de Santa Fe en Bogotá, tras quedar campeón de la Liga BetPlay en una épica remontada ante Bucaramanga",
    "url": "https://www.infobae.com/colombia/2026/12/17/santa-fe-ya-llego-a-bogota-asi-empezo-la-caravana-del-campeon-de-la-liga-betplay-tras-la-epica-remontada-ante-bucaramanga/",
    "dominio": "infobae.com",
@@ -5467,6 +5552,26 @@
    "lugares": [
     "Ponta Porã",
     "Dourados"
+   ]
+  },
+  {
+   "titulo": "\"Piedra Negra\": el Espacio Cultural Itaú celebra su primer aniversario con una muestra colectiva",
+   "url": "https://elnacional.com.py/agenda-cultural/piedra-negra-espacio-cultural-itau-celebra-su-primer-aniversario-una-muestra-colectiva-n116854",
+   "dominio": "elnacional.com.py",
+   "fecha": "2026-12-16",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "El río Paraguay sube 20 centímetros en Asunción y alcanza los 7,30 metros",
+   "url": "https://elnacional.com.py/nacionales/el-rio-paraguay-sube-20-centimetros-asuncion-alcanza-730-metros-n116848",
+   "dominio": "elnacional.com.py",
+   "fecha": "2026-12-16",
+   "lugares": [
+    "Rosario",
+    "Asunción",
+    "Concepción"
    ]
   },
   {
@@ -5842,38 +5947,6 @@
    "lugares": [
     "Corumbá"
    ]
-  },
-  {
-   "titulo": "Grupo suspeito de traficar cobras píton, macacos e iguanas pelo WhatsApp é alvo de operação no Paraná e em SP",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/15/grupo-suspeito-de-traficar-animais-exoticos.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-15",
-   "lugares": [
-    "Foz do Iguaçu"
-   ]
-  },
-  {
-   "titulo": "Río Paraguay subió casi 30 centímetros hoy en Asunción, cerca de nivel de desastre",
-   "url": "https://www.abc.com.py/clima/2026/12/15/rio-paraguay-subio-casi-30-centimetros-hoy-en-asuncion-cerca-de-nivel-de-desastre/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-15",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Vídeo: el Río Paraguay sube 28 centímetros en un día y supera los 7 metros",
-   "url": "https://www.abc.com.py/nacionales/2026/12/15/video-el-rio-paraguay-sube-25-centimetros-en-un-dia-y-supera-los-7-metros/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-15",
-   "lugares": []
-  },
-  {
-   "titulo": "AUDIO: Río Paraguay sube 25 centímetros en un día y supera los 7 metros",
-   "url": "https://www.abc.com.py/730am/la-primera-manana/2026/12/15/audio-rio-paraguay-sube-25-centimetros-en-un-dia-y-supera-los-7-metros/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-15",
-   "lugares": []
   }
  ]
 }
