@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-18T21:52:54Z",
+ "obtenido": "2026-12-18T23:49:52Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 30,
+   "items": 31,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 4,
+   "candidatos": 5,
    "fallos_seguidos": 0
   },
   {
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 78,
+   "items": 82,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -97,7 +97,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "junk after document element: line 489, column 0",
-   "fallos_seguidos": 2
+   "fallos_seguidos": 3
   },
   {
    "dominio": "ip.gov.py",
@@ -152,7 +152,7 @@
    "url": "https://www.pagina12.com.ar/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 25,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -167,7 +167,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 354,
+   "items": 357,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -226,7 +226,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 16
+   "fallos_seguidos": 17
   },
   {
    "dominio": "primeraedicion.com.ar",
@@ -241,14 +241,14 @@
    "url": "https://www.diarioepoca.com/rss",
    "ok": true,
    "items": 20,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 71,
+   "items": 100,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -611,6 +611,40 @@
    "verificado": true
   },
   {
+   "titulo": "Asunción declara emergencia ambiental en Cateura por riesgo de contaminación del río Paraguay",
+   "url": "http://www.lanacion.com.py/pais/2026/12/18/asuncion-declara-emergencia-ambiental-en-cateura-por-riesgo-de-contaminacion-del-rio-paraguay/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-18",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais/2026/12/18/asuncion-declara-emergencia-ambiental-en-cateura-por-riesgo-de-contaminacion-del-rio-paraguay/"
+    }
+   ],
+   "id": "6eed5a8257",
+   "verificado": true
+  },
+  {
    "titulo": "Cuatro migrantes mueren al encallar una barcaza frente a las costas de Lampedusa (Italia)",
    "url": "https://www.abc.com.py/internacionales/2026/12/18/cuatro-migrantes-mueren-al-encallar-una-barcaza-frente-a-las-costas-de-lampedusa-italia/",
    "dominio": "abc.com.py",
@@ -816,6 +850,35 @@
     }
    ],
    "id": "17a3bb9aa5",
+   "verificado": true
+  },
+  {
+   "titulo": "Inundaciones en Chaco: el río Paraná superó los siete metros y miles se autoevacuan",
+   "url": "https://www.pagina12.com.ar/2026/12/18/inundaciones-en-chaco-el-rio-parana-supero-los-siete-metros-y-miles-se-autoevacuan/",
+   "dominio": "pagina12.com.ar",
+   "clase": "prensa",
+   "fecha": "2026-12-18",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "pagina12.com.ar",
+     "clase": "prensa",
+     "url": "https://www.pagina12.com.ar/2026/12/18/inundaciones-en-chaco-el-rio-parana-supero-los-siete-metros-y-miles-se-autoevacuan/"
+    }
+   ],
+   "id": "97368a0f63",
    "verificado": true
   },
   {
@@ -4747,6 +4810,15 @@
  ],
  "sin_tipo": [
   {
+   "titulo": "Esto es lo que ganaría la ANDE si Itaipú baja la tarifa al mínimo, según Fabián Cáceres",
+   "url": "https://www.abc.com.py/economia/2026/12/18/esto-es-lo-que-ganaria-la-ande-si-itaipu-baja-la-tarifa-al-minimo-segun-fabian-caceres/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
    "titulo": "Itaipú: Alliana no busca progreso y se entregará al Brasil por gastos sociales, afirma senadora Martínez",
    "url": "https://www.abc.com.py/politica/2026/12/18/itaipu-alliana-no-busca-progreso-y-se-entregara-al-brasil-por-gastos-sociales-afirma-senadora-martinez/",
    "dominio": "abc.com.py",
@@ -4789,15 +4861,6 @@
    "fecha": "2026-12-18",
    "lugares": [
     "Canindeyú"
-   ]
-  },
-  {
-   "titulo": "Ministro confía en que Lula aceptará extender por un año la tarifa de Itaipú de USD 19,28",
-   "url": "http://www.lanacion.com.py/politica/2026/12/18/ministro-confia-en-que-lula-aceptara-extender-por-un-ano-la-tarifa-de-itaipu-de-usd-1928/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Itaipú"
    ]
   },
   {
@@ -4877,6 +4940,15 @@
    ]
   },
   {
+   "titulo": "Caminhão derrama óleo vegetal, contamina rio e compromete abastecimento de água em cidade do Paraná com quase 60 mil habitantes",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/18/caminhao-derrama-oleo-vegetal-contamina-rio.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Marechal Cândido Rondon"
+   ]
+  },
+  {
    "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
    "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
    "dominio": "g1.globo.com",
@@ -4884,6 +4956,44 @@
    "lugares": [
     "Itaipú",
     "Santa Terezinha de Itaipu"
+   ]
+  },
+  {
+   "titulo": "Prisión perpetua para los policías que fueron a detener a un hombre y terminaron matándolo",
+   "url": "https://www.clarin.com/policiales/juicio-policias-atropellar-hombre-detener-termino-muerto-conoce-fallo_0_dSbk6HuYkt.html",
+   "dominio": "clarin.com",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Corrientes",
+    "Goya"
+   ]
+  },
+  {
+   "titulo": "Río Paraná sigue subiendo y podría superar la cota 120 en Ciudad del Este",
+   "url": "https://www.abc.com.py/este/2026/12/18/rio-parana-sigue-subiendo-y-podria-superar-la-cota-120-en-ciudad-del-este/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Ciudad del Este"
+   ]
+  },
+  {
+   "titulo": "Após 20h de bloqueio, BR-463 é liberada entre Dourados e Ponta Porã",
+   "url": "https://www.douradosnews.com.br/dourados/2026/12/18/apos-20h-de-bloqueio-br-463-e-liberada-entre-dourados-e-ponta-pora.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Ponta Porã",
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "Ministro confía en que Lula aceptará extender por un año la tarifa de Itaipú de USD 19,28",
+   "url": "http://www.lanacion.com.py/politica/2026/12/18/ministro-confia-en-que-lula-aceptara-extender-por-un-ano-la-tarifa-de-itaipu-de-usd-1928/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Itaipú"
    ]
   },
   {
@@ -4914,41 +5024,12 @@
    ]
   },
   {
-   "titulo": "Prisión perpetua para los policías que fueron a detener a un hombre y terminaron matándolo",
-   "url": "https://www.clarin.com/policiales/juicio-policias-atropellar-hombre-detener-termino-muerto-conoce-fallo_0_dSbk6HuYkt.html",
-   "dominio": "clarin.com",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Corrientes",
-    "Goya"
-   ]
-  },
-  {
-   "titulo": "Río Paraná sigue subiendo y podría superar la cota 120 en Ciudad del Este",
-   "url": "https://www.abc.com.py/este/2026/12/18/rio-parana-sigue-subiendo-y-podria-superar-la-cota-120-en-ciudad-del-este/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Ciudad del Este"
-   ]
-  },
-  {
    "titulo": "Concepción: el río Paraguay y la solidaridad de la gente siguen aumentanto",
    "url": "https://www.abc.com.py/clima/2026/12/17/concepcion-el-rio-paraguay-y-la-solidaridad-de-la-gente-siguen-aumentanto/",
    "dominio": "abc.com.py",
    "fecha": "2026-12-18",
    "lugares": [
     "Concepción"
-   ]
-  },
-  {
-   "titulo": "Após 20h de bloqueio, BR-463 é liberada entre Dourados e Ponta Porã",
-   "url": "https://www.douradosnews.com.br/dourados/2026/12/18/apos-20h-de-bloqueio-br-463-e-liberada-entre-dourados-e-ponta-pora.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Ponta Porã",
-    "Dourados"
    ]
   },
   {
@@ -5788,24 +5869,6 @@
    "dominio": "abc.com.py",
    "fecha": "2026-12-15",
    "lugares": []
-  },
-  {
-   "titulo": "Itaipú: Brasil plantea US$ 12,76 y que ANDE contrate 90% más potencia; Paraguay, seguir en US$ 19,28",
-   "url": "https://www.abc.com.py/economia/2026/12/15/itaipu-brasil-plantea-us-1276-y-que-ande-contrate-90-mas-potencia-paraguay-seguir-en-us-1928/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-15",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Instituto Homem Pantaneiro é alvo de operação da PF que investiga grilagem",
-   "url": "https://www.campograndenews.com.br/brasil/cidades/instituto-homem-pantaneiro-e-alvo-de-operacao-da-pf-que-investiga-grilagem",
-   "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-15",
-   "lugares": [
-    "Corumbá"
-   ]
   }
  ]
 }
