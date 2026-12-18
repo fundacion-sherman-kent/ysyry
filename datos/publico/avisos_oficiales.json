@@ -1,20 +1,20 @@
 {
- "obtenido": "2026-12-18T13:01:41Z",
+ "obtenido": "2026-12-18T19:52:16Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
    "ok": true,
-   "avisos_en_el_corredor": 3
+   "avisos_en_el_corredor": 4
   },
   {
    "nombre": "Meteorología de Paraguay",
    "ok": true,
-   "avisos_en_el_corredor": 0
+   "avisos_en_el_corredor": 1
   },
   {
    "nombre": "SMN (Argentina)",
    "ok": true,
-   "avisos_en_el_corredor": 1
+   "avisos_en_el_corredor": 5
   },
   {
    "nombre": "GDACS",
@@ -71,18 +71,103 @@
    "id": "inmet-28924"
   },
   {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo Potencial",
+   "color": "#FFFE00",
+   "inicio": "2026-12-20 00:00",
+   "fin": "2026-12-20 23:59",
+   "lugares": [
+    "Foz do Iguaçu",
+    "Guaíra"
+   ],
+   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+   "id": "inmet-28925"
+  },
+  {
+   "fuente": "Dirección de Meteorología e Hidrología (Paraguay)",
+   "pais": "PRY",
+   "fenomeno": "Fenómeno esperado: Lluvias con tormentas eléctricas moderadas a fuertes, ráfagas de vientos fuertes a muy fuertes y la ocasional caída de granizos.",
+   "severidad": "",
+   "color": "",
+   "inicio": "",
+   "fin": "",
+   "lugares": [
+    "Paraguay"
+   ],
+   "riesgos": "",
+   "id": "dmh-vigente"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-18 16:16",
+   "fin": "",
+   "lugares": [
+    "BUENOS AIRES: Berisso - Brandsen - Florencio Varela - La Plata - Magdalena - San Vicente.; ; RIO DE LA PLATA: Rio de la Plata Interior."
+   ],
+   "riesgos": "",
+   "id": "smn-5056"
+  },
+  {
    "fuente": "Servicio Meteorológico Nacional (Argentina)",
    "pais": "ARG",
    "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-18 08:51",
+   "inicio": "2026-12-18 15:51",
    "fin": "",
    "lugares": [
-    "SANTA FE: Garay - San Cristobal - San Javier - San Justo - Vera.; ; CORRIENTES: Esquina - Goya - Sauce.; ; ENTRE RIOS: Federal - La Paz - S. J. de Feliciano."
+    "CHACO: Gral Donovan - 1 de Mayo - Libertad - San Fernando - Tapenaga."
    ],
    "riesgos": "",
-   "id": "smn-5025"
+   "id": "smn-5053"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-18 15:40",
+   "fin": "",
+   "lugares": [
+    "CHACO: San Fernando.; ; CORRIENTES: Beron de Astrada - Concepcion - Corrientes - Empedrado - Gral Alvear - Gral Paz - Itati - Ituzaingo - Mburucuya - Mercedes - Saladas - San Cosme - San Luis del Palmar - San Martin - San Miguel - Santo Tome."
+   ],
+   "riesgos": "",
+   "id": "smn-5052"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-18 15:26",
+   "fin": "",
+   "lugares": [
+    "MISIONES: 25 de Mayo - Cainguas - Candelaria - Guarani - Ldor Gral San Martin - Leandro N. Alem - Montecarlo - Obera - San Ignacio - San Javier."
+   ],
+   "riesgos": "",
+   "id": "smn-5051"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-18 15:57",
+   "fin": "",
+   "lugares": [
+    "BUENOS AIRES: Magdalena - Punta Indio."
+   ],
+   "riesgos": "",
+   "id": "smn-5054"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
