@@ -45,8 +45,9 @@ FUENTES = [
     ("g1.globo.com", "https://g1.globo.com/rss/g1/mato-grosso-do-sul/", "prensa", "pt"),
     ("insightcrime.org", "https://insightcrime.org/feed/", "prensa", "en"),
     ("es.mongabay.com", "https://es.mongabay.com/feed/", "prensa", "es"),
-    # hoy.com.py se reemplaza el 18/12/2026: su canal pasó a pedir un desafío anti-robot (Cloudflare); no se fuerza.
-    ("megacadena.com.py", "https://www.megacadena.com.py/feed", "prensa", "es"),
+    # hoy.com.py se reemplaza el 18/12/2026: su canal pasó a pedir un desafío anti-robot (Cloudflare); no se fuerza. megacadena.com.py se probó y también bloquea a GitHub (403).
+    ("elnacional.com.py", "https://www.elnacional.com.py/feed/", "prensa", "es"),
+    ("lanacion.com.py", "https://www.lanacion.com.py/arc/outboundfeeds/rss/category/pais/?outputType=xml", "prensa", "es"),
     ("ip.gov.py", "https://www.ip.gov.py/ip/feed/", "oficial", "es"),
     ("agenciabrasil.ebc.com.br", "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml", "prensa", "pt"),
     ("g1.globo.com", "https://g1.globo.com/rss/g1/mato-grosso/", "prensa", "pt"),
