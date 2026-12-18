@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-18T23:49:52Z",
+ "obtenido": "2026-12-18T23:55:55Z",
  "dias": 14,
  "fuentes": [
   {
@@ -91,21 +91,22 @@
    "fallos_seguidos": 0
   },
   {
-   "dominio": "hoy.com.py",
-   "url": "https://www.hoy.com.py/feed",
+   "dominio": "megacadena.com.py",
+   "url": "https://www.megacadena.com.py/feed",
    "ok": false,
    "items": 0,
    "candidatos": 0,
-   "error": "junk after document element: line 489, column 0",
-   "fallos_seguidos": 3
+   "error": "HTTP Error 403: Forbidden",
+   "fallos_seguidos": 1
   },
   {
    "dominio": "ip.gov.py",
    "url": "https://www.ip.gov.py/ip/feed/",
-   "ok": true,
-   "items": 10,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "<urlopen error timed out>",
+   "fallos_seguidos": 1
   },
   {
    "dominio": "agenciabrasil.ebc.com.br",
@@ -134,25 +135,27 @@
   {
    "dominio": "annp.gov.py",
    "url": "https://annp.gov.py/?feed=rss2",
-   "ok": true,
-   "items": 10,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "<urlopen error timed out>",
+   "fallos_seguidos": 1
   },
   {
    "dominio": "armadaparaguaya.mil.py",
    "url": "https://armadaparaguaya.mil.py/feed",
-   "ok": true,
-   "items": 10,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "<urlopen error timed out>",
+   "fallos_seguidos": 1
   },
   {
    "dominio": "pagina12.com.ar",
    "url": "https://www.pagina12.com.ar/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 25,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -167,25 +170,27 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 357,
+   "items": 358,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "senad.gov.py",
    "url": "https://senad.gov.py/feed",
-   "ok": true,
-   "items": 10,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "<urlopen error timed out>",
+   "fallos_seguidos": 1
   },
   {
    "dominio": "policianacional.gov.py",
    "url": "https://www.policianacional.gov.py/feed/",
-   "ok": true,
-   "items": 5,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "<urlopen error timed out>",
+   "fallos_seguidos": 1
   },
   {
    "dominio": "campograndenews.com.br",
@@ -220,13 +225,12 @@
    "fallos_seguidos": 0
   },
   {
-   "dominio": "misionesonline.net",
-   "url": "https://www.misionesonline.net/feed/",
-   "ok": false,
-   "items": 0,
+   "dominio": "misionesopina.com.ar",
+   "url": "https://misionesopina.com.ar/feed/",
+   "ok": true,
+   "items": 10,
    "candidatos": 0,
-   "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 17
+   "fallos_seguidos": 0
   },
   {
    "dominio": "primeraedicion.com.ar",
@@ -295,10 +299,11 @@
   {
    "dominio": "pantanalnews.com.br",
    "url": "https://pantanalnews.com.br/feed/",
-   "ok": true,
-   "items": 10,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "HTTP Error 415: Unsupported Media Type",
+   "fallos_seguidos": 1
   }
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
