@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-18T17:40:26Z",
+ "obtenido": "2026-12-18T21:52:54Z",
  "dias": 14,
  "fuentes": [
   {
@@ -7,14 +7,14 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 32,
+   "items": 30,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 5,
+   "candidatos": 4,
    "fallos_seguidos": 0
   },
   {
@@ -55,14 +55,14 @@
    "url": "https://www.perfil.com/feed",
    "ok": true,
    "items": 50,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 80,
+   "items": 78,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -97,7 +97,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "junk after document element: line 489, column 0",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 2
   },
   {
    "dominio": "ip.gov.py",
@@ -167,7 +167,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 345,
+   "items": 354,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -216,7 +216,7 @@
    "url": "https://g1.globo.com/rss/g1/pr/oeste-sudoeste/",
    "ok": true,
    "items": 100,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -226,7 +226,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 15
+   "fallos_seguidos": 16
   },
   {
    "dominio": "primeraedicion.com.ar",
@@ -248,7 +248,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 30,
+   "items": 71,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -506,6 +506,108 @@
     }
    ],
    "id": "76d279295c",
+   "verificado": true
+  },
+  {
+   "titulo": "Tentativa de roubo a caminhão de encomendas no PR leva polícia a descobrir contrabando de emagrecedores e anabolizantes do Paraguai",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/18/contrabando-de-emagrecedores-e-anabolizantes-do-paraguai.ghtml",
+   "dominio": "g1.globo.com",
+   "clase": "prensa",
+   "fecha": "2026-12-18",
+   "tipos": [
+    [
+     "decomiso",
+     "Decomiso o incautación"
+    ]
+   ],
+   "lugares": [
+    "Foz do Iguaçu"
+   ],
+   "ubicacion": [
+    -25.53,
+    -54.58
+   ],
+   "zona": "z4",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": false,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "g1.globo.com",
+     "clase": "prensa",
+     "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/18/contrabando-de-emagrecedores-e-anabolizantes-do-paraguai.ghtml"
+    }
+   ],
+   "id": "85997a8574",
+   "verificado": true
+  },
+  {
+   "titulo": "La crecida del Paraná golpea a Isla Apipé: más de la mitad del territorio estaría bajo agua",
+   "url": "https://www.primeraedicion.com.ar/nota/101170484/la-crecida-del-parana-golpea-a-isla-apipe-mas-de-la-mitad-del-territorio-estaria-bajo-agua/",
+   "dominio": "primeraedicion.com.ar",
+   "clase": "prensa",
+   "fecha": "2026-12-18",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Corrientes"
+   ],
+   "ubicacion": [
+    -27.47,
+    -58.83
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "primeraedicion.com.ar",
+     "clase": "prensa",
+     "url": "https://www.primeraedicion.com.ar/nota/101170484/la-crecida-del-parana-golpea-a-isla-apipe-mas-de-la-mitad-del-territorio-estaria-bajo-agua/"
+    }
+   ],
+   "id": "d94ab1c1b8",
+   "verificado": true
+  },
+  {
+   "titulo": "MPMS denuncia nove pessoas em investigação e delegado fica fora",
+   "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/18/mpms-denuncia-nove-pessoas-em-investigacao-e-delegado-fica-fora.html",
+   "dominio": "douradosnews.com.br",
+   "clase": "prensa",
+   "fecha": "2026-12-18",
+   "tipos": [
+    [
+     "decomiso",
+     "Decomiso o incautación"
+    ]
+   ],
+   "lugares": [
+    "Mato Grosso do Sul (ubicación imprecisa)"
+   ],
+   "ubicacion": [
+    -20.8,
+    -54.9
+   ],
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": false,
+   "imprecisa": true,
+   "medios": [
+    {
+     "dominio": "douradosnews.com.br",
+     "clase": "prensa",
+     "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/18/mpms-denuncia-nove-pessoas-em-investigacao-e-delegado-fica-fora.html"
+    }
+   ],
+   "id": "40dd4ffa00",
    "verificado": true
   },
   {
@@ -4645,12 +4747,21 @@
  ],
  "sin_tipo": [
   {
-   "titulo": "Río Paraná sigue subiendo y podría superar la cota 120 en Ciudad del Este",
-   "url": "https://www.abc.com.py/este/2026/12/18/rio-parana-sigue-subiendo-y-podria-superar-la-cota-120-en-ciudad-del-este/",
+   "titulo": "Itaipú: Alliana no busca progreso y se entregará al Brasil por gastos sociales, afirma senadora Martínez",
+   "url": "https://www.abc.com.py/politica/2026/12/18/itaipu-alliana-no-busca-progreso-y-se-entregara-al-brasil-por-gastos-sociales-afirma-senadora-martinez/",
    "dominio": "abc.com.py",
    "fecha": "2026-12-18",
    "lugares": [
-    "Ciudad del Este"
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Caso secuestro: tres imputados, dos detenidos y un prófugo con pedido fiscal de rebeldía",
+   "url": "http://www.lanacion.com.py/pais/2026/12/18/caso-secuestro-tres-imputados-dos-detenidos-y-un-profugo-con-pedido-fiscal-de-rebeldia/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Alto Paraná"
    ]
   },
   {
@@ -4690,6 +4801,38 @@
    ]
   },
   {
+   "titulo": "MP denuncia dupla por ataque a 3 homens e roubo de lancha de R$ 115 mil",
+   "url": "https://www.campograndenews.com.br/cidades/interior/mp-denuncia-dupla-por-ataque-a-3-homens-e-roubo-de-lancha-de-r-115-mil",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-18",
+   "lugares": []
+  },
+  {
+   "titulo": "Ponte da BR-463 é liberada após recuo da cheia do Rio Dourados",
+   "url": "https://www.campograndenews.com.br/cidades/interior/ponte-da-br-463-e-liberada-apos-recuo-da-cheia-do-rio-dourados",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Rio Paraná sobe e alaga ponto turístico da 3ª maior cidade de MS",
+   "url": "https://correiodoestado.com.br/cidades/2026/12/18/rio-parana-sobe-e-alaga-ponto-turistico-da-3a-maior-cidade-de-ms.html",
+   "dominio": "correiodoestado.com.br",
+   "fecha": "2026-12-18",
+   "lugares": []
+  },
+  {
+   "titulo": "Rio Dourados transborda, fecha BR-163 e amplia bloqueios em MS",
+   "url": "https://correiodoestado.com.br/cidades/2026/12/18/rio-dourados-transborda-fecha-br-163-e-amplia-bloqueios-em-ms.html",
+   "dominio": "correiodoestado.com.br",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Dourados"
+   ]
+  },
+  {
    "titulo": "Rio Paraguai caminha para a maior cheia em 28 anos em Porto Murtinho",
    "url": "https://correiodoestado.com.br/cidades/2026/12/18/rio-paraguai-caminha-para-a-maior-cheia-em-28-anos-em-porto-murtinho.html",
    "dominio": "correiodoestado.com.br",
@@ -4713,6 +4856,24 @@
    "lugares": [
     "Ponta Porã",
     "Dourados"
+   ]
+  },
+  {
+   "titulo": "Rio Dourados transborda, interdita BR-163 e amplia bloqueios em rodovias de MS",
+   "url": "https://www.pontaporainforma.com.br/rio-dourados-transborda/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "Após 20h de bloqueio, BR-463 é liberada entre Dourados e Ponta Porã",
+   "url": "https://www.pontaporainforma.com.br/apos-20h-de-bloqueio-br-463-e-liberada-entre-dourados-e-ponta-pora/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Ponta Porã"
    ]
   },
   {
@@ -4753,15 +4914,6 @@
    ]
   },
   {
-   "titulo": "El Paraná superó los 7,20 metros en Barranqueras y sigue sobre evacuación",
-   "url": "https://www.diarioepoca.com/1397982-el-parana-supero-los-720-metros-en-barranqueras-y-sigue-sobre-evacuacion?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Barranqueras"
-   ]
-  },
-  {
    "titulo": "Prisión perpetua para los policías que fueron a detener a un hombre y terminaron matándolo",
    "url": "https://www.clarin.com/policiales/juicio-policias-atropellar-hombre-detener-termino-muerto-conoce-fallo_0_dSbk6HuYkt.html",
    "dominio": "clarin.com",
@@ -4772,12 +4924,40 @@
    ]
   },
   {
+   "titulo": "Río Paraná sigue subiendo y podría superar la cota 120 en Ciudad del Este",
+   "url": "https://www.abc.com.py/este/2026/12/18/rio-parana-sigue-subiendo-y-podria-superar-la-cota-120-en-ciudad-del-este/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Ciudad del Este"
+   ]
+  },
+  {
    "titulo": "Concepción: el río Paraguay y la solidaridad de la gente siguen aumentanto",
    "url": "https://www.abc.com.py/clima/2026/12/17/concepcion-el-rio-paraguay-y-la-solidaridad-de-la-gente-siguen-aumentanto/",
    "dominio": "abc.com.py",
    "fecha": "2026-12-18",
    "lugares": [
     "Concepción"
+   ]
+  },
+  {
+   "titulo": "Após 20h de bloqueio, BR-463 é liberada entre Dourados e Ponta Porã",
+   "url": "https://www.douradosnews.com.br/dourados/2026/12/18/apos-20h-de-bloqueio-br-463-e-liberada-entre-dourados-e-ponta-pora.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Ponta Porã",
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "El Paraná superó los 7,20 metros en Barranqueras y sigue sobre evacuación",
+   "url": "https://www.diarioepoca.com/1397982-el-parana-supero-los-720-metros-en-barranqueras-y-sigue-sobre-evacuacion?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Barranqueras"
    ]
   },
   {
@@ -4874,21 +5054,21 @@
    "lugares": []
   },
   {
-   "titulo": "Quiso entrar desde Brasil con una camioneta \"floja de papeles\": escondía una carga millonaria del medicamento de moda para adelgazar",
-   "url": "https://www.clarin.com/policiales/quiso-entrar-brasil-camioneta-floja-papeles-escondia-carga-millonaria-medicamento-moda-adelgazar_0_iStRbzSctc.html",
-   "dominio": "clarin.com",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Puerto Iguazú"
-   ]
-  },
-  {
    "titulo": "Forças estaduais fazem resgate e entregam alimentos a famílias isoladas em Porto Murtinho",
    "url": "https://www.pantanalnews.com.br/forcas-estaduais-fazem-resgate-e-entregam-alimentos-a-familias-isoladas-em-porto-murtinho/",
    "dominio": "pantanalnews.com.br",
    "fecha": "2026-12-17",
    "lugares": [
     "Porto Murtinho"
+   ]
+  },
+  {
+   "titulo": "Quiso entrar desde Brasil con una camioneta \"floja de papeles\": escondía una carga millonaria del medicamento de moda para adelgazar",
+   "url": "https://www.clarin.com/policiales/quiso-entrar-brasil-camioneta-floja-papeles-escondia-carga-millonaria-medicamento-moda-adelgazar_0_iStRbzSctc.html",
+   "dominio": "clarin.com",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Puerto Iguazú"
    ]
   },
   {
@@ -5625,90 +5805,6 @@
    "fecha": "2026-12-15",
    "lugares": [
     "Corumbá"
-   ]
-  },
-  {
-   "titulo": "PF investiga grilagem de 26 mil hectares avaliados em R$ 86 milhões no Pantanal",
-   "url": "https://www.campograndenews.com.br/cidades/interior/pf-investiga-grilagem-de-26-mil-hectares-avaliados-em-r-86-milhoes-no-pantanal",
-   "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-15",
-   "lugares": [
-    "Corumbá"
-   ]
-  },
-  {
-   "titulo": "Motorista que atropelou e matou mulher se apresenta à polícia e é liberado",
-   "url": "https://www.campograndenews.com.br/cidades/interior/motorista-que-atropelou-e-matou-mulher-se-apresenta-a-policia-e-e-liberado",
-   "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-15",
-   "lugares": [
-    "Corumbá",
-    "Cáceres"
-   ]
-  },
-  {
-   "titulo": "Ponte sobre o rio Paraguai terá última interdição do ano nesta terça-feira",
-   "url": "https://www.douradosnews.com.br/regiao/2026/12/15/ponte-sobre-o-rio-paraguai-tera-ultima-interdicao-do-ano-nesta-terca-feira.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-15",
-   "lugares": [
-    "Corumbá"
-   ]
-  },
-  {
-   "titulo": "SENAD CORTA CADENA DE DISTRIBUCIÓN DE COCAÍNA ANTES DE QUE LLEGUE A CALLES DE MINGA GUAZÚ",
-   "url": "https://senad.gov.py/senad-corta-cadena-de-distribucion-de-cocaina-antes-de-que-llegue-a-calles-de-minga-guazu/",
-   "dominio": "senad.gov.py",
-   "fecha": "2026-12-14",
-   "lugares": [
-    "Ciudad del Este",
-    "Minga Guazú"
-   ]
-  },
-  {
-   "titulo": "SENAD FORTALECE LA ARTICULACIÓN MUNICIPAL Y EDUCATIVA PARA LA PREVENCIÓN DE LAS ADICCIONES EN ITAPÚA",
-   "url": "https://senad.gov.py/senad-fortalece-la-articulacion-municipal-y-educativa-para-la-prevencion-de-las-adicciones-en-itapua/",
-   "dominio": "senad.gov.py",
-   "fecha": "2026-12-14",
-   "lugares": [
-    "Encarnación"
-   ]
-  },
-  {
-   "titulo": "Energia produzida por Itaipu poderia abastecer Foz do Iguaçu por mais de 4 mil anos",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/14/energia-produzida-por-itaipu-poderia-abastecer-foz-do-iguacu-por-mais-de-4-mil-anos.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-14",
-   "lugares": [
-    "Foz do Iguaçu",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Yacyretá prevé que el río Paraná seguirá alto hasta febrero de 2027",
-   "url": "https://www.abc.com.py/clima/2026/12/14/yacyreta-preve-que-el-rio-parana-seguira-alto-hasta-febrero-de-2027/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-14",
-   "lugares": [
-    "Yacyretá"
-   ]
-  },
-  {
-   "titulo": "Familias desplazadas por el río viven dentro de tubos del desagüe General Santos en Asunción",
-   "url": "https://www.abc.com.py/nacionales/2026/12/14/familias-desplazadas-por-el-rio-viven-dentro-de-tubos-del-desague-general-santos-en-asuncion/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-14",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Río Paraguay sigue subiendo y se acerca a 7 metros en Asunción",
-   "url": "https://www.abc.com.py/clima/2026/12/14/rio-paraguay-sigue-subiendo-y-se-acerca-a-7-metros-en-asuncion/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-14",
-   "lugares": [
-    "Asunción"
    ]
   }
  ]
