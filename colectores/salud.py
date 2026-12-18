@@ -4,6 +4,7 @@
 Lo corre un flujo privado una vez por día. Escribe un resumen en JSON y sale con 1 si algo se degradó, para que el flujo abra un
 Issue con lo que hay que mirar. Cada chequeo dice qué midió, con qué umbral y qué encontró."""
 import json
+import os
 import re
 import sys
 import urllib.request
@@ -77,6 +78,33 @@ def chequeos():
         edad = horas(d[campo])
         return edad < horas_max, "%s: hace %.0f h (máximo %d h)" % (etiqueta, edad, horas_max)
 
+    def robots():
+        # Un robot que falla una vez es ruido (GitHub se cae un rato); que falle las últimas 3 veces seguidas es un problema.
+        cab = dict(UA)
+        if os.environ.get("GH_TOKEN"):
+            cab["Authorization"] = "Bearer " + os.environ["GH_TOKEN"]
+        api = "https://api.github.com/repos/fundacion-sherman-kent/ysyry/actions/"
+
+        def pedir(u):
+            with urllib.request.urlopen(urllib.request.Request(u, headers=cab), timeout=40) as r:
+                return json.loads(r.read().decode("utf-8"))
+
+        caidos, total = [], 0
+        for w in pedir(api + "workflows?per_page=100")["workflows"]:
+            if w["state"] != "active" or w["path"].split("/")[-1].startswith("probar-"):
+                continue
+            total += 1
+            corr = [x for x in pedir(api + "workflows/%d/runs?per_page=6&status=completed" % w["id"])["workflow_runs"] if x["conclusion"] != "cancelled"][:3]
+            if len(corr) == 3 and all(x["conclusion"] == "failure" for x in corr):
+                caidos.append(w["name"])
+        return not caidos, ("%d robots activos; sin fallas repetidas" % total) if not caidos else "fallaron las últimas 3 veces: " + "; ".join(caidos)
+
+    def canales():
+        # El escáner corre cada 3 h: 8 fallos seguidos son ~1 día sin leer ese canal (bloqueo de robots, cambio de dirección o caída).
+        d = json.loads(bajar(RAW + "main/datos/publico/escaner.json"))
+        mal = ["%s (%d fallos seguidos: %s)" % (f["dominio"], f["fallos_seguidos"], str(f.get("error", ""))[:40]) for f in d["fuentes"] if f.get("fallos_seguidos", 0) >= 8]
+        return not mal, ("%d canales leídos; ninguno caído hace más de un día" % len(d["fuentes"])) if not mal else "sin leer hace más de un día: " + "; ".join(mal)
+
     uno("Nivel del río en Argentina (Prefectura vía INA)", "leído hace menos de 36 horas", lambda: frescura("nivel-rio-ar.json", "obtenido", 36, "leído"))
     uno("Nivel del río en Brasil (ANA)", "leído hace menos de 12 horas", lambda: frescura("nivel-rio-br.json", "obtenido", 12, "leído"))
     uno("Reporte diario de la Cuenca del Plata (Yacyretá)", "leído hace menos de 5 días", lambda: frescura("reporte-sala-ar.json", "obtenido", 120, "leído"))
@@ -92,6 +120,8 @@ def chequeos():
     uno("Historial del nivel del río", "al menos una lectura", historial)
     uno("SIWA, conjuntos subnacionales", "los 3 responden con registros", siwa)
     uno("FEMÓNOE, índice de alertas", "se puede leer y lista al menos una alerta", femonoe)
+    uno("Robots de GitHub Actions", "ninguno falló las últimas 3 veces seguidas", robots)
+    uno("Canales de noticias del escáner", "ninguno sin leerse más de un día", canales)
     uno("Historial del pulso", "al menos un día guardado", pulso)
     return out
 

@@ -45,7 +45,8 @@ FUENTES = [
     ("g1.globo.com", "https://g1.globo.com/rss/g1/mato-grosso-do-sul/", "prensa", "pt"),
     ("insightcrime.org", "https://insightcrime.org/feed/", "prensa", "en"),
     ("es.mongabay.com", "https://es.mongabay.com/feed/", "prensa", "es"),
-    ("hoy.com.py", "https://www.hoy.com.py/feed", "prensa", "es"),
+    # hoy.com.py se reemplaza el 18/12/2026: su canal pasó a pedir un desafío anti-robot (Cloudflare); no se fuerza.
+    ("megacadena.com.py", "https://www.megacadena.com.py/feed", "prensa", "es"),
     ("ip.gov.py", "https://www.ip.gov.py/ip/feed/", "oficial", "es"),
     ("agenciabrasil.ebc.com.br", "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml", "prensa", "pt"),
     ("g1.globo.com", "https://g1.globo.com/rss/g1/mato-grosso/", "prensa", "pt"),
@@ -62,7 +63,8 @@ FUENTES = [
     ("correiodoestado.com.br", "https://www.correiodoestado.com.br/rss", "prensa", "pt"),
     ("pontaporainforma.com.br", "https://www.pontaporainforma.com.br/feed", "prensa", "pt"),
     ("g1.globo.com", "https://g1.globo.com/rss/g1/pr/oeste-sudoeste/", "prensa", "pt"),
-    ("misionesonline.net", "https://www.misionesonline.net/feed/", "prensa", "es"),
+    # misionesonline.net se reemplaza el 18/12/2026: devolvía 403 (bloqueo de robots) desde hacía 16 corridas; no se fuerza.
+    ("misionesopina.com.ar", "https://misionesopina.com.ar/feed/", "prensa", "es"),
     ("primeraedicion.com.ar", "https://www.primeraedicion.com.ar/feed/", "prensa", "es"),
     ("diarioepoca.com", "https://www.diarioepoca.com/rss", "prensa", "es"),
     ("lanacion.com.ar", "https://www.lanacion.com.ar/arcio/rss/category/seguridad/", "prensa", "es"),
