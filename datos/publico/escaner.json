@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-18T00:27:34Z",
+ "obtenido": "2026-12-18T09:26:33Z",
  "dias": 14,
  "fuentes": [
   {
@@ -7,14 +7,14 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 30,
+   "items": 35,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 87,
+   "items": 80,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 351,
+   "items": 336,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -191,7 +191,7 @@
    "url": "https://www.campograndenews.com.br/rss",
    "ok": true,
    "items": 20,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -225,7 +225,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 13
+   "fallos_seguidos": 14
   },
   {
    "dominio": "primeraedicion.com.ar",
@@ -247,7 +247,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 26,
+   "items": 25,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -264,7 +264,7 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 5,
+   "candidatos": 3,
    "fallos_seguidos": 0
   },
   {
@@ -302,6 +302,104 @@
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "Crecida de los ríos pone en alerta a 1,8 millones de cabezas de ganado",
+   "url": "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/18/crecida-de-los-rios-pone-en-alerta-a-18-millones-de-cabezas-de-ganado/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-18",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Villeta",
+    "Fuerte Olimpo"
+   ],
+   "ubicacion": [
+    -25.51,
+    -57.56
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/18/crecida-de-los-rios-pone-en-alerta-a-18-millones-de-cabezas-de-ganado/"
+    }
+   ],
+   "id": "6a45eba0e5",
+   "verificado": true
+  },
+  {
+   "titulo": "Justiça manda soltar mais 3 policiais acusados de desviar drogas",
+   "url": "https://www.campograndenews.com.br/cidades/capital/justica-manda-soltar-mais-3-policiais-acusados-de-desviar-drogas",
+   "dominio": "campograndenews.com.br",
+   "clase": "prensa",
+   "fecha": "2026-12-18",
+   "tipos": [
+    [
+     "decomiso",
+     "Decomiso o incautación"
+    ]
+   ],
+   "lugares": [
+    "Mato Grosso do Sul (ubicación imprecisa)"
+   ],
+   "ubicacion": [
+    -20.8,
+    -54.9
+   ],
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": false,
+   "imprecisa": true,
+   "medios": [
+    {
+     "dominio": "campograndenews.com.br",
+     "clase": "prensa",
+     "url": "https://www.campograndenews.com.br/cidades/capital/justica-manda-soltar-mais-3-policiais-acusados-de-desviar-drogas"
+    }
+   ],
+   "id": "5197d1da3f",
+   "verificado": true
+  },
+  {
+   "titulo": "Cuatro migrantes mueren al encallar una barcaza frente a las costas de Lampedusa (Italia)",
+   "url": "https://www.abc.com.py/internacionales/2026/12/18/cuatro-migrantes-mueren-al-encallar-una-barcaza-frente-a-las-costas-de-lampedusa-italia/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-18",
+   "tipos": [
+    [
+     "siniestro",
+     "Siniestro náutico"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 4,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/internacionales/2026/12/18/cuatro-migrantes-mueren-al-encallar-una-barcaza-frente-a-las-costas-de-lampedusa-italia/"
+    }
+   ],
+   "id": "6b9b5aec6f",
+   "verificado": true
+  },
   {
    "titulo": "Polícia incinera carga de maconha e cocaína apreendida em residência",
    "url": "https://www.douradosnews.com.br/regiao/2026/12/17/policia-incinera-carga-de-maconha-e-cocaina-apreendida-em-residencia.html",
@@ -4231,6 +4329,38 @@
  ],
  "sin_tipo": [
   {
+   "titulo": "Concepción: el río Paraguay y la solidaridad de la gente siguen aumentanto",
+   "url": "https://www.abc.com.py/clima/2026/12/17/concepcion-el-rio-paraguay-y-la-solidaridad-de-la-gente-siguen-aumentanto/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Concepción"
+   ]
+  },
+  {
+   "titulo": "Río Paraguay llegaría a 8,75 metros en Navidad",
+   "url": "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/18/rio-paraguay-llegaria-a-875-metros-en-navidad/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-18",
+   "lugares": []
+  },
+  {
+   "titulo": "Río Paraná superó la marca crítica por 2,02 metros y refuerzan asistencia a familias damnificadas",
+   "url": "http://www.lanacion.com.py/pais/2026/12/17/rio-parana-supero-la-marca-critica-por-202-metros-y-refuerzan-asistencia-a-familias-damnificadas/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-18",
+   "lugares": []
+  },
+  {
+   "titulo": "Juzgan a seis policías por la muerte de un hombre",
+   "url": "https://www.pagina12.com.ar/2026/12/18/juzgan-a-seis-policias-por-la-muerte-de-un-hombre/",
+   "dominio": "pagina12.com.ar",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Zárate"
+   ]
+  },
+  {
    "titulo": "Veja rotas alternativas após chuvas bloquearem estradas em MS",
    "url": "https://www.campograndenews.com.br/cidades/interior/veja-rotas-alternativas-apos-chuvas-bloquearem-estradas-em-ms",
    "dominio": "campograndenews.com.br",
@@ -4239,6 +4369,32 @@
     "Ponta Porã",
     "Dourados"
    ]
+  },
+  {
+   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Itaipú",
+    "Santa Terezinha de Itaipu"
+   ]
+  },
+  {
+   "titulo": "Candelaria: Hallaron el auto que atropelló a un motociclista y ahora buscan a su conductor",
+   "url": "https://www.primeraedicion.com.ar/nota/101170275/candelaria-hallaron-el-auto-que-atropello-a-un-motociclista-y-ahora-buscan-a-su-conductor/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "El río Paraná continúa creciendo y se acerca al pico máximo del año",
+   "url": "https://www.diarioepoca.com/1397974-el-rio-parana-continua-creciendo-y-se-acerca-al-pico-maximo-del-ano?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-18",
+   "lugares": []
   },
   {
    "titulo": "El río Paraguay llegó a 7,80 metros en Formosa y hay alerta naranja",
@@ -4304,33 +4460,6 @@
    ]
   },
   {
-   "titulo": "Michel Flores asume la presidencia del Consejo de Administración de Yacyretá",
-   "url": "http://www.lanacion.com.py/politica/2026/12/17/michel-flores-asume-la-presidencia-del-consejo-de-administracion-de-yacyreta/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Yacyretá"
-   ]
-  },
-  {
-   "titulo": "Paraguay y Brasil avanzan en las conversaciones sobre Itaipú",
-   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/17/paraguay-y-brasil-avanzan-en-las-conversaciones-sobre-itaipu/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Experto considera viable bajar la tarifa de Itaipú, pero pide mantener beneficios para Paraguay",
-   "url": "http://www.lanacion.com.py/politica/2026/12/17/experto-considera-viable-bajar-la-tarifa-de-itaipu-pero-pide-mantener-beneficios-para-paraguay/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
    "titulo": "Raúl Benítez advierte sobre un estallido social y político si intentan \"blanquear\" el caso Ueno Bank",
    "url": "https://www.npy.com.py/noticias/nacionales/politica/raul-benitez-advierte-sobre-un-estallido-social-y-politico-si-intentan-blanquear-el-caso-ueno-bank",
    "dominio": "npy.com.py",
@@ -4349,31 +4478,6 @@
    ]
   },
   {
-   "titulo": "Jefe de Policía de Colonia destacó la reducción de homicidios y abigeato en 2026, y reconoció aumentos en hurtos y rapiñas",
-   "url": "https://ladiaria.com.uy/colonia/articulo/2026/12/jefe-de-policia-de-colonia-destaco-la-reduccion-de-homicidios-y-abigeato-en-2026-y-reconocio-aumentos-en-hurtos-y-rapinas/",
-   "dominio": "ladiaria.com.uy",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Colonia"
-   ]
-  },
-  {
-   "titulo": "Chuvas fazem usina de Porto Primavera ampliar em 72% a vazão prevista",
-   "url": "https://www.campograndenews.com.br/cidades/interior/chuvas-fazem-usina-de-porto-primavera-ampliar-em-72-a-vazao-prevista",
-   "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-17",
-   "lugares": []
-  },
-  {
-   "titulo": "Rio Dourados atinge estrutura de ponte e força bloqueio na BR-463",
-   "url": "https://www.campograndenews.com.br/cidades/interior/rio-dourados-atinge-estrutura-de-ponte-e-forca-bloqueio-na-br-463",
-   "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
    "titulo": "Operação resulta na prisão de três suspeitos de roubo de caminhão em Ponta Porã",
    "url": "https://www.pontaporainforma.com.br/operacao-resulta-na-prisao-de-tres-suspeitos-de-roubo-de-caminhao-em-ponta-pora/",
    "dominio": "pontaporainforma.com.br",
@@ -4389,16 +4493,6 @@
    "fecha": "2026-12-17",
    "lugares": [
     "Presidente Franco"
-   ]
-  },
-  {
-   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol o dia todo sem nuvens no céu; noite de tempo aberto ainda sem nuvens",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-o-dia-todo-sem-nuvens-no-ceu-noite-de-tempo-aberto-ainda-sem-nuvens.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Itaipú",
-    "Santa Terezinha de Itaipu"
    ]
   },
   {
@@ -4462,6 +4556,68 @@
    "fecha": "2026-12-17",
    "lugares": [
     "Porto Murtinho"
+   ]
+  },
+  {
+   "titulo": "Michel Flores asume la presidencia del Consejo de Administración de Yacyretá",
+   "url": "http://www.lanacion.com.py/politica/2026/12/17/michel-flores-asume-la-presidencia-del-consejo-de-administracion-de-yacyreta/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Yacyretá"
+   ]
+  },
+  {
+   "titulo": "Paraguay y Brasil avanzan en las conversaciones sobre Itaipú",
+   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/17/paraguay-y-brasil-avanzan-en-las-conversaciones-sobre-itaipu/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Experto considera viable bajar la tarifa de Itaipú, pero pide mantener beneficios para Paraguay",
+   "url": "http://www.lanacion.com.py/politica/2026/12/17/experto-considera-viable-bajar-la-tarifa-de-itaipu-pero-pide-mantener-beneficios-para-paraguay/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Jefe de Policía de Colonia destacó la reducción de homicidios y abigeato en 2026, y reconoció aumentos en hurtos y rapiñas",
+   "url": "https://ladiaria.com.uy/colonia/articulo/2026/12/jefe-de-policia-de-colonia-destaco-la-reduccion-de-homicidios-y-abigeato-en-2026-y-reconocio-aumentos-en-hurtos-y-rapinas/",
+   "dominio": "ladiaria.com.uy",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Colonia"
+   ]
+  },
+  {
+   "titulo": "Chuvas fazem usina de Porto Primavera ampliar em 72% a vazão prevista",
+   "url": "https://www.campograndenews.com.br/cidades/interior/chuvas-fazem-usina-de-porto-primavera-ampliar-em-72-a-vazao-prevista",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-17",
+   "lugares": []
+  },
+  {
+   "titulo": "Rio Dourados atinge estrutura de ponte e força bloqueio na BR-463",
+   "url": "https://www.campograndenews.com.br/cidades/interior/rio-dourados-atinge-estrutura-de-ponte-e-forca-bloqueio-na-br-463",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol o dia todo sem nuvens no céu; noite de tempo aberto ainda sem nuvens",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-o-dia-todo-sem-nuvens-no-ceu-noite-de-tempo-aberto-ainda-sem-nuvens.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Itaipú",
+    "Santa Terezinha de Itaipu"
    ]
   },
   {
@@ -5238,69 +5394,6 @@
    "fecha": "2026-12-13",
    "lugares": [
     "Ciudad del Este"
-   ]
-  },
-  {
-   "titulo": "Policía Nacional suma solidaridad a sus tareas de asistencia tras el temporal en Asunción",
-   "url": "http://www.lanacion.com.py/politica/2026/12/13/policia-nacional-suma-solidaridad-a-sus-tareas-de-asistencia-tras-el-temporal-en-asuncion/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-13",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Policía que disparó contra una pareja que salía de una fiesta fue imputado",
-   "url": "http://www.lanacion.com.py/pais/2026/12/13/policia-que-disparo-contra-una-pareja-que-salia-de-una-fiesta-fue-imputado/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-13",
-   "lugares": [
-    "Alto Paraná"
-   ]
-  },
-  {
-   "titulo": "Brasil plantearía reducir tarifa de Itaipú en 2027",
-   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/13/brasil-plantearia-reducir-tarifa-de-itaipu-en-2027/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-13",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Ponte do Rio Paraguai terá última interdição do ano a partir de terça",
-   "url": "https://www.campograndenews.com.br/cidades/interior/ponte-do-rio-paraguai-tera-ultima-interdicao-do-ano-a-partir-de-terca",
-   "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-13",
-   "lugares": [
-    "Corumbá"
-   ]
-  },
-  {
-   "titulo": "Porto Murtinho, Jateí e Campo Grande são campeões da Copa Assomasul",
-   "url": "https://www.campograndenews.com.br/esportes/porto-murtinho-jatei-e-campo-grande-sao-campeoes-da-copa-assomasul",
-   "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-13",
-   "lugares": [
-    "Porto Murtinho"
-   ]
-  },
-  {
-   "titulo": "Chuva quase dobra média histórica e Rio Paraguai chega a 6,31 metros em Porto Murtinho",
-   "url": "https://correiodoestado.com.br/cidades/2026/12/13/chuva-quase-dobra-media-historica-e-rio-paraguai-chega-a-631-metros-em-porto-murtinho.html",
-   "dominio": "correiodoestado.com.br",
-   "fecha": "2026-12-13",
-   "lugares": [
-    "Porto Murtinho"
-   ]
-  },
-  {
-   "titulo": "Porto Murtinho bate Maracaju e volta a ganhar a Copa Assomasul depois de 15 anos",
-   "url": "https://acritica.net/esportes/porto-murtinho-maracaju-copa-assomasul-2026-final-jatei-campo-grande/",
-   "dominio": "acritica.net",
-   "fecha": "2026-12-13",
-   "lugares": [
-    "Porto Murtinho"
    ]
   }
  ]
