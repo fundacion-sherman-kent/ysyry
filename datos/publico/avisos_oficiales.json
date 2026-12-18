@@ -1,10 +1,10 @@
 {
- "obtenido": "2026-12-18T05:40:06Z",
+ "obtenido": "2026-12-18T13:01:41Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
-   "ok": false,
-   "error": "<urlopen error timed out>"
+   "ok": true,
+   "avisos_en_el_corredor": 3
   },
   {
    "nombre": "Meteorología de Paraguay",
@@ -19,23 +19,70 @@
   {
    "nombre": "GDACS",
    "ok": true,
-   "avisos_en_el_corredor": 2
+   "avisos_en_el_corredor": 4
   }
  ],
  "avisos": [
   {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo Potencial",
+   "color": "#FFFE00",
+   "inicio": "2026-12-18 15:00",
+   "fin": "2026-12-18 23:59",
+   "lugares": [
+    "Foz do Iguaçu",
+    "Ponta Porã",
+    "Guaíra"
+   ],
+   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+   "id": "inmet-28916"
+  },
+  {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo Potencial",
+   "color": "#FFFE00",
+   "inicio": "2026-12-19 00:00",
+   "fin": "2026-12-19 23:59",
+   "lugares": [
+    "Foz do Iguaçu",
+    "Ponta Porã",
+    "Guaíra"
+   ],
+   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+   "id": "inmet-28923"
+  },
+  {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo",
+   "color": "#F96602",
+   "inicio": "2026-12-19 00:00",
+   "fin": "2026-12-19 23:59",
+   "lugares": [
+    "Foz do Iguaçu",
+    "Guaíra"
+   ],
+   "riesgos": "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações,  queda de árvores e de alagamentos.",
+   "id": "inmet-28924"
+  },
+  {
    "fuente": "Servicio Meteorológico Nacional (Argentina)",
    "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-18 01:02",
+   "inicio": "2026-12-18 08:51",
    "fin": "",
    "lugares": [
-    "SANTA FE: Belgrano - Caseros - Iriondo."
+    "SANTA FE: Garay - San Cristobal - San Javier - San Justo - Vera.; ; CORRIENTES: Esquina - Goya - Sauce.; ; ENTRE RIOS: Federal - La Paz - S. J. de Feliciano."
    ],
    "riesgos": "",
-   "id": "smn-5019"
+   "id": "smn-5025"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
@@ -56,6 +103,22 @@
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
    "pais": "",
+   "fenomeno": "Green flood alert in Paraguay",
+   "severidad": "",
+   "color": "",
+   "inicio": "",
+   "fin": "",
+   "lugares": [
+    "-26.47, -57.11"
+   ],
+   "riesgos": "",
+   "id": "gdacs-&amp;eventid=1104311",
+   "lat": -26.4740118,
+   "lon": -57.1097489
+  },
+  {
+   "fuente": "GDACS (ONU y Comisión Europea)",
+   "pais": "",
    "fenomeno": "Green flood alert in Argentina",
    "severidad": "",
    "color": "",
@@ -68,6 +131,22 @@
    "id": "gdacs-&amp;eventid=1104305",
    "lat": -26.737224,
    "lon": -54.4315257
+  },
+  {
+   "fuente": "GDACS (ONU y Comisión Europea)",
+   "pais": "",
+   "fenomeno": "Green flood alert in Brazil",
+   "severidad": "",
+   "color": "",
+   "inicio": "",
+   "fin": "",
+   "lugares": [
+    "-15.56, -56.29"
+   ],
+   "riesgos": "",
+   "id": "gdacs-&amp;eventid=1104216",
+   "lat": -15.5587854,
+   "lon": -56.2921698
   }
  ],
  "no_consultadas": [
