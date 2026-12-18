@@ -1,10 +1,10 @@
 {
- "obtenido": "2026-12-17T22:16:41Z",
+ "obtenido": "2026-12-18T05:40:06Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
-   "ok": true,
-   "avisos_en_el_corredor": 3
+   "ok": false,
+   "error": "<urlopen error timed out>"
   },
   {
    "nombre": "Meteorología de Paraguay",
@@ -24,73 +24,18 @@
  ],
  "avisos": [
   {
-   "fuente": "INMET (Brasil)",
-   "pais": "BRA",
-   "fenomeno": "Tempestade",
-   "severidad": "Perigo Potencial",
-   "color": "#FFFE00",
-   "inicio": "2026-12-17 00:01",
-   "fin": "2026-12-17 23:59",
-   "lugares": [
-    "Corumbá",
-    "Ladário",
-    "Porto Murtinho",
-    "Cáceres",
-    "Ponta Porã"
-   ],
-   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "id": "inmet-28904"
-  },
-  {
-   "fuente": "INMET (Brasil)",
-   "pais": "BRA",
-   "fenomeno": "Tempestade",
-   "severidad": "Perigo Potencial",
-   "color": "#FFFE00",
-   "inicio": "2026-12-19 00:00",
-   "fin": "2026-12-19 23:59",
-   "lugares": [
-    "Corumbá",
-    "Ladário",
-    "Porto Murtinho",
-    "Cáceres",
-    "Foz do Iguaçu",
-    "Ponta Porã",
-    "Guaíra"
-   ],
-   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "id": "inmet-28912"
-  },
-  {
-   "fuente": "INMET (Brasil)",
-   "pais": "BRA",
-   "fenomeno": "Tempestade",
-   "severidad": "Perigo Potencial",
-   "color": "#FFFE00",
-   "inicio": "2026-12-18 12:00",
-   "fin": "2026-12-18 23:59",
-   "lugares": [
-    "Porto Murtinho",
-    "Foz do Iguaçu",
-    "Ponta Porã",
-    "Guaíra"
-   ],
-   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "id": "inmet-28915"
-  },
-  {
    "fuente": "Servicio Meteorológico Nacional (Argentina)",
    "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-17 19:13",
+   "inicio": "2026-12-18 01:02",
    "fin": "",
    "lugares": [
-    "SANTA FE: Caseros - Constitucion - Gral Lopez - Iriondo - San Lorenzo.; ; CORDOBA: Marcos Juarez."
+    "SANTA FE: Belgrano - Caseros - Iriondo."
    ],
    "riesgos": "",
-   "id": "smn-5007"
+   "id": "smn-5019"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
