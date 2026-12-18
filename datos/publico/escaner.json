@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-17T19:41:29Z",
+ "obtenido": "2026-12-18T00:27:34Z",
  "dias": 14,
  "fuentes": [
   {
@@ -7,14 +7,14 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 2,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 29,
+   "items": 30,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 85,
+   "items": 87,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -166,7 +166,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 332,
+   "items": 351,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -225,7 +225,7 @@
    "items": 0,
    "candidatos": 0,
    "error": "HTTP Error 403: Forbidden",
-   "fallos_seguidos": 12
+   "fallos_seguidos": 13
   },
   {
    "dominio": "primeraedicion.com.ar",
@@ -247,7 +247,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 24,
+   "items": 26,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -264,7 +264,7 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 6,
+   "candidatos": 5,
    "fallos_seguidos": 0
   },
   {
@@ -288,7 +288,7 @@
    "url": "https://www.douradosnews.com.br/rss",
    "ok": true,
    "items": 30,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -4227,155 +4227,27 @@
    ],
    "id": "41ad61b941",
    "verificado": true
-  },
-  {
-   "titulo": "Prefectura secuestró más de dos toneladas de marihuana en Misiones",
-   "url": "https://www.primeraedicion.com.ar/nota/101166192/prefectura-secuestro-mas-de-dos-toneladas-de-marihuana-en-misiones/",
-   "dominio": "primeraedicion.com.ar",
-   "clase": "prensa",
-   "fecha": "2026-12-03",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ],
-    [
-     "detencion",
-     "Detención u operativo contra el crimen organizado"
-    ],
-    [
-     "estado",
-     "Operativo de una fuerza del Estado"
-    ]
-   ],
-   "lugares": [
-    "Misiones (ubicación imprecisa)"
-   ],
-   "ubicacion": [
-    -26.9,
-    -54.7
-   ],
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 8,
-   "rio": false,
-   "imprecisa": true,
-   "medios": [
-    {
-     "dominio": "primeraedicion.com.ar",
-     "clase": "prensa",
-     "url": "https://www.primeraedicion.com.ar/nota/101166192/prefectura-secuestro-mas-de-dos-toneladas-de-marihuana-en-misiones/"
-    },
-    {
-     "dominio": "diarioepoca.com",
-     "clase": "prensa",
-     "url": "https://www.diarioepoca.com/1396959-incautaron-mas-de-dos-toneladas-de-marihuana-en-misiones?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed"
-    }
-   ],
-   "id": "a87373f6ab",
-   "verificado": true
-  },
-  {
-   "titulo": "El Brete y Costa Sur: horarios, medidas de seguridad y actividades para disfrutar de las playas",
-   "url": "https://www.primeraedicion.com.ar/nota/101166044/playas-posadas-el-brete-costa-sur-horarios-seguridad-verano-2027/",
-   "dominio": "primeraedicion.com.ar",
-   "clase": "prensa",
-   "fecha": "2026-12-03",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [
-    "Posadas"
-   ],
-   "ubicacion": [
-    -27.37,
-    -55.9
-   ],
-   "zona": "z4",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "primeraedicion.com.ar",
-     "clase": "prensa",
-     "url": "https://www.primeraedicion.com.ar/nota/101166044/playas-posadas-el-brete-costa-sur-horarios-seguridad-verano-2027/"
-    }
-   ],
-   "id": "6850f34996",
-   "verificado": true
-  },
-  {
-   "titulo": "Qué se sabe de la alerta por crecida del Río de la Plata en la Ciudad hoy: las recomendaciones oficiales para moverse con precaución",
-   "url": "https://www.lanacion.com.ar/sociedad/que-se-sabe-de-la-alerta-por-crecida-del-rio-de-la-plata-en-la-ciudad-hoy-las-recomendaciones-nid03122026/",
-   "dominio": "lanacion.com.ar",
-   "clase": "prensa",
-   "fecha": "2026-12-03",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "lanacion.com.ar",
-     "clase": "prensa",
-     "url": "https://www.lanacion.com.ar/sociedad/que-se-sabe-de-la-alerta-por-crecida-del-rio-de-la-plata-en-la-ciudad-hoy-las-recomendaciones-nid03122026/"
-    }
-   ],
-   "id": "404e687c67",
-   "verificado": true
-  },
-  {
-   "titulo": "El regreso de la Hidrovía Amazónica: Perú relanza el proyecto con otro nombre, pero manteniendo el cuestionado dragado de los ríos",
-   "url": "https://es.mongabay.com/2026/12/regreso-hidrovia-amazonica-peru-relanza-proyecto-otro-nombre-cuestionado-dragado-rios/",
-   "dominio": "es.mongabay.com",
-   "clase": "prensa",
-   "fecha": "2026-12-03",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "es.mongabay.com",
-     "clase": "prensa",
-     "url": "https://es.mongabay.com/2026/12/regreso-hidrovia-amazonica-peru-relanza-proyecto-otro-nombre-cuestionado-dragado-rios/"
-    }
-   ],
-   "id": "6b5c79d360",
-   "verificado": true
   }
  ],
  "sin_tipo": [
   {
-   "titulo": "Itaipú: el Gobierno quiere mantener la tarifa de US$ 19,28 para sostener US$ 500 millones en gasto social",
-   "url": "https://www.abc.com.py/economia/2026/12/17/itaipu-el-gobierno-quiere-mantener-la-tarifa-de-us-1928-para-sostener-us-500-millones-en-gasto-social/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-17",
+   "titulo": "Veja rotas alternativas após chuvas bloquearem estradas em MS",
+   "url": "https://www.campograndenews.com.br/cidades/interior/veja-rotas-alternativas-apos-chuvas-bloquearem-estradas-em-ms",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-18",
    "lugares": [
-    "Itaipú"
+    "Ponta Porã",
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "El río Paraguay llegó a 7,80 metros en Formosa y hay alerta naranja",
+   "url": "https://www.diarioepoca.com/1397955-el-rio-paraguay-llego-a-780-metros-en-formosa-y-hay-alerta-naranja?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Clorinda",
+    "Formosa"
    ]
   },
   {
@@ -4395,21 +4267,21 @@
    "lugares": []
   },
   {
-   "titulo": "Meteorología anunció que el río Paraguay llegaría a 8,75 metros en Asunción para Navidad",
-   "url": "http://www.lanacion.com.py/pais/2026/12/17/meteorologia-anuncio-que-el-rio-paraguay-llegaria-a-875-metros-en-asuncion-para-navidad/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
    "titulo": "Paraguay pide mantener por un año más la tarifa vigente de Itaipú",
    "url": "http://www.lanacion.com.py/politica/2026/12/17/paraguay-pide-mantener-por-un-ano-mas-la-tarifa-vigente-de-itaipu/",
    "dominio": "lanacion.com.py",
    "fecha": "2026-12-17",
    "lugares": [
     "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Meteorología anunció que el río Paraguay llegaría a 8,75 metros en Asunción para Navidad",
+   "url": "http://www.lanacion.com.py/pais/2026/12/17/meteorologia-anuncio-que-el-rio-paraguay-llegaria-a-875-metros-en-asuncion-para-navidad/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Asunción"
    ]
   },
   {
@@ -4459,24 +4331,6 @@
    ]
   },
   {
-   "titulo": "Confirman el reemplazo del 90 % del techo durante la restauración de la Catedral San Blas",
-   "url": "http://www.lanacion.com.py/pais/2026/12/17/confirman-el-reemplazo-del-90-del-techo-durante-la-restauracion-de-la-catedral-san-blas/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "En imágenes | Así fue la caravana de Santa Fe en Bogotá, tras quedar campeón de la Liga BetPlay en una épica remontada ante Bucaramanga",
-   "url": "https://www.infobae.com/colombia/2026/12/17/santa-fe-ya-llego-a-bogota-asi-empezo-la-caravana-del-campeon-de-la-liga-betplay-tras-la-epica-remontada-ante-bucaramanga/",
-   "dominio": "infobae.com",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Santa Fe"
-   ]
-  },
-  {
    "titulo": "Raúl Benítez advierte sobre un estallido social y político si intentan \"blanquear\" el caso Ueno Bank",
    "url": "https://www.npy.com.py/noticias/nacionales/politica/raul-benitez-advierte-sobre-un-estallido-social-y-politico-si-intentan-blanquear-el-caso-ueno-bank",
    "dominio": "npy.com.py",
@@ -4504,12 +4358,28 @@
    ]
   },
   {
-   "titulo": "Cheia do Rio Iguatemi leva R$ 34,4 milhões em peixes e 45 mil sacas de arroz",
-   "url": "https://www.campograndenews.com.br/cidades/interior/cheia-do-rio-iguatemi-leva-r-34-4-milhoes-em-peixes-e-45-mil-sacas-de-arroz",
+   "titulo": "Chuvas fazem usina de Porto Primavera ampliar em 72% a vazão prevista",
+   "url": "https://www.campograndenews.com.br/cidades/interior/chuvas-fazem-usina-de-porto-primavera-ampliar-em-72-a-vazao-prevista",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-17",
+   "lugares": []
+  },
+  {
+   "titulo": "Rio Dourados atinge estrutura de ponte e força bloqueio na BR-463",
+   "url": "https://www.campograndenews.com.br/cidades/interior/rio-dourados-atinge-estrutura-de-ponte-e-forca-bloqueio-na-br-463",
    "dominio": "campograndenews.com.br",
    "fecha": "2026-12-17",
    "lugares": [
-    "Mundo Novo"
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Operação resulta na prisão de três suspeitos de roubo de caminhão em Ponta Porã",
+   "url": "https://www.pontaporainforma.com.br/operacao-resulta-na-prisao-de-tres-suspeitos-de-roubo-de-caminhao-em-ponta-pora/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Ponta Porã"
    ]
   },
   {
@@ -4529,6 +4399,96 @@
    "lugares": [
     "Itaipú",
     "Santa Terezinha de Itaipu"
+   ]
+  },
+  {
+   "titulo": "Quiso entrar desde Brasil con una camioneta \"floja de papeles\": escondía una carga millonaria del medicamento de moda para adelgazar",
+   "url": "https://www.clarin.com/policiales/quiso-entrar-brasil-camioneta-floja-papeles-escondia-carga-millonaria-medicamento-moda-adelgazar_0_iStRbzSctc.html",
+   "dominio": "clarin.com",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Puerto Iguazú"
+   ]
+  },
+  {
+   "titulo": "Itaipú: el Gobierno quiere mantener la tarifa de US$ 19,28 para sostener US$ 500 millones en gasto social",
+   "url": "https://www.abc.com.py/economia/2026/12/17/itaipu-el-gobierno-quiere-mantener-la-tarifa-de-us-1928-para-sostener-us-500-millones-en-gasto-social/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Soledad Núñez: Si el río Paraguay llega a los 9 metros, alcanzará a barrios catastrados de Asunción",
+   "url": "https://www.abc.com.py/nacionales/2026/12/17/soledad-nunez-si-el-rio-paraguay-llega-a-los-9-metros-alcanzara-a-barrios-catastrados-de-asuncion/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "El río Paraguay alcanza los 7,50 metros en Asunción",
+   "url": "https://www.abc.com.py/clima/2026/12/17/el-rio-paraguay-alcanza-los-750-metros-en-asuncion/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Homem sai para prestar ajuda e é encontrado morto em área rural",
+   "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/17/homem-sai-para-prestar-ajuda-e-e-encontrado-morto-em-area-rural.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Corumbá"
+   ]
+  },
+  {
+   "titulo": "PRF vai interditar ponte na BR-463 após água do Rio Dourados alcançar a marquise",
+   "url": "https://www.douradosnews.com.br/dourados/2026/12/17/prf-vai-interditar-ponte-na-br-463-apos-agua-do-rio-dourados-alcancar-a-marquise.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Forças estaduais fazem resgate e entregam alimentos a famílias isoladas em Porto Murtinho",
+   "url": "https://www.pantanalnews.com.br/forcas-estaduais-fazem-resgate-e-entregam-alimentos-a-familias-isoladas-em-porto-murtinho/",
+   "dominio": "pantanalnews.com.br",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Porto Murtinho"
+   ]
+  },
+  {
+   "titulo": "Confirman el reemplazo del 90 % del techo durante la restauración de la Catedral San Blas",
+   "url": "http://www.lanacion.com.py/pais/2026/12/17/confirman-el-reemplazo-del-90-del-techo-durante-la-restauracion-de-la-catedral-san-blas/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "En imágenes | Así fue la caravana de Santa Fe en Bogotá, tras quedar campeón de la Liga BetPlay en una épica remontada ante Bucaramanga",
+   "url": "https://www.infobae.com/colombia/2026/12/17/santa-fe-ya-llego-a-bogota-asi-empezo-la-caravana-del-campeon-de-la-liga-betplay-tras-la-epica-remontada-ante-bucaramanga/",
+   "dominio": "infobae.com",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Santa Fe"
+   ]
+  },
+  {
+   "titulo": "Cheia do Rio Iguatemi leva R$ 34,4 milhões em peixes e 45 mil sacas de arroz",
+   "url": "https://www.campograndenews.com.br/cidades/interior/cheia-do-rio-iguatemi-leva-r-34-4-milhoes-em-peixes-e-45-mil-sacas-de-arroz",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Mundo Novo"
    ]
   },
   {
@@ -4559,48 +4519,12 @@
    ]
   },
   {
-   "titulo": "Quiso entrar desde Brasil con una camioneta \"floja de papeles\": escondía una carga millonaria del medicamento de moda para adelgazar",
-   "url": "https://www.clarin.com/policiales/quiso-entrar-brasil-camioneta-floja-papeles-escondia-carga-millonaria-medicamento-moda-adelgazar_0_iStRbzSctc.html",
-   "dominio": "clarin.com",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Puerto Iguazú"
-   ]
-  },
-  {
-   "titulo": "Soledad Núñez: Si el río Paraguay llega a los 9 metros, alcanzará a barrios catastrados de Asunción",
-   "url": "https://www.abc.com.py/nacionales/2026/12/17/soledad-nunez-si-el-rio-paraguay-llega-a-los-9-metros-alcanzara-a-barrios-catastrados-de-asuncion/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "El río Paraguay alcanza los 7,50 metros en Asunción",
-   "url": "https://www.abc.com.py/clima/2026/12/17/el-rio-paraguay-alcanza-los-750-metros-en-asuncion/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
    "titulo": "As muitas razões para admirar Dourados",
    "url": "https://www.douradosnews.com.br/coluna/vida-em-pauta/2026/12/17/as-muitas-razoes-para-admirar-dourados.html",
    "dominio": "douradosnews.com.br",
    "fecha": "2026-12-17",
    "lugares": [
     "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Forças estaduais fazem resgate e entregam alimentos a famílias isoladas em Porto Murtinho",
-   "url": "https://www.pantanalnews.com.br/forcas-estaduais-fazem-resgate-e-entregam-alimentos-a-familias-isoladas-em-porto-murtinho/",
-   "dominio": "pantanalnews.com.br",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Porto Murtinho"
    ]
   },
   {
@@ -5377,70 +5301,6 @@
    "fecha": "2026-12-13",
    "lugares": [
     "Porto Murtinho"
-   ]
-  },
-  {
-   "titulo": "Hidrelétrica de Itaipu bate recorde mundial na geração de energia",
-   "url": "https://www.douradosnews.com.br/noticias/economia/2026/12/13/hidreletrica-de-itaipu-bate-recorde-mundial-na-geracao-de-energia.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-13",
-   "lugares": [
-    "Foz do Iguaçu",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Porto Murtinho, Jateí e Campo Grande são campeões da Copa Assomasul",
-   "url": "https://www.douradosnews.com.br/noticias/esportes/2026/12/13/porto-murtinho-jatei-e-campo-grande-sao-campeoes-da-copa-assomasul.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-13",
-   "lugares": [
-    "Porto Murtinho"
-   ]
-  },
-  {
-   "titulo": "36% de todo lo generado en Itaipú",
-   "url": "https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/12/13/36-de-todo-lo-generado-en-itaipu/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-13",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Gobierno debe informar qué se negocia en Itaipú",
-   "url": "https://www.abc.com.py/edicion-impresa/editorial/2026/12/13/gobierno-debe-informar-que-se-negocia-en-itaipu/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-13",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Homem morto após marido descobrir traição da esposa: o que se sabe sobre assassinato com barra de ferro em academia do Paraná",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/12/homem-morto-apos-marido-descobrir-traicao-o-que-se-sabe.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-12",
-   "lugares": [
-    "Foz do Iguaçu"
-   ]
-  },
-  {
-   "titulo": "Surgen inesperadas conexiones entre ejecuciones narco en Recoleta y Pilar y los bombardeos de cocaína en el sur de Santa Fe",
-   "url": "https://www.lanacion.com.ar/seguridad/surgen-inesperadas-conexiones-entre-ejecuciones-narco-en-recoleta-y-pilar-y-los-bombardeos-de-nid12122026/",
-   "dominio": "lanacion.com.ar",
-   "fecha": "2026-12-12",
-   "lugares": [
-    "Santa Fe"
-   ]
-  },
-  {
-   "titulo": "Río Paraguay subió 30 centímetros en solo un día en Asunción: ¿dónde más aumentó el nivel?",
-   "url": "https://www.abc.com.py/clima/2026/12/12/rio-paraguay-subio-30-centimetros-en-solo-un-dia-en-asuncion-donde-mas-aumento-el-nivel/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-12",
-   "lugares": [
-    "Asunción"
    ]
   }
  ]
