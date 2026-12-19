@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-19T16:56:38Z",
+ "obtenido": "2026-12-19T21:11:18Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 26,
+   "items": 23,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -55,14 +55,14 @@
    "url": "https://www.perfil.com/feed",
    "ok": true,
    "items": 50,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 73,
+   "items": 84,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -95,14 +95,14 @@
    "url": "https://www.elnacional.com.py/feed/",
    "ok": true,
    "items": 65,
-   "candidatos": 4,
+   "candidatos": 3,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.py",
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/category/pais/?outputType=xml",
    "ok": true,
-   "items": 60,
+   "items": 59,
    "candidatos": 7,
    "fallos_seguidos": 0
   },
@@ -174,7 +174,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 343,
+   "items": 347,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -215,7 +215,7 @@
    "url": "https://www.pontaporainforma.com.br/feed",
    "ok": true,
    "items": 10,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -247,7 +247,7 @@
    "url": "https://www.diarioepoca.com/rss",
    "ok": true,
    "items": 20,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -869,6 +869,35 @@
    ],
    "id": "c9d73a02cb",
    "verificado": true
+  },
+  {
+   "titulo": "El río Uruguay bajó 1,30 metros en 24 horas en Santo Tomé",
+   "url": "https://www.diarioepoca.com/1398051-el-rio-uruguay-bajo-130-metros-en-24-horas-en-santo-tome?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "clase": "prensa",
+   "fecha": "2026-12-19",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "diarioepoca.com",
+     "clase": "prensa",
+     "url": "https://www.diarioepoca.com/1398051-el-rio-uruguay-bajo-130-metros-en-24-horas-en-santo-tome?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed"
+    }
+   ],
+   "id": "f0f4900af1",
+   "verificado": false
   },
   {
    "titulo": "Crecida de los ríos pone en alerta a 1,8 millones de cabezas de ganado",
@@ -5136,6 +5165,24 @@
  ],
  "sin_tipo": [
   {
+   "titulo": "Récord histórico en Concepción: el río Paraguay supera los 8,79 metros tras intensas lluvias",
+   "url": "https://www.abc.com.py/nacionales/2026/12/19/record-historico-en-concepcion-el-rio-paraguay-supera-los-879-metros-tras-intensas-lluvias/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Concepción"
+   ]
+  },
+  {
+   "titulo": "Tarifa de Itaipú: la ANDE perdería US$ 389 millones al año si se mantienen los US$ 19,28, advierten",
+   "url": "https://www.abc.com.py/economia/2026/12/19/tarifa-de-itaipu-la-ande-perderia-us-389-millones-al-ano-si-se-mantienen-los-us-1928-advierten/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
    "titulo": "Concepción: río Paraguay supera marca histórica y lluvia inunda la ciudad",
    "url": "https://www.abc.com.py/clima/2026/12/19/concepcion-rio-paraguay-supera-marca-historica-y-lluvia-inunda-la-ciudad/",
    "dominio": "abc.com.py",
@@ -5159,17 +5206,6 @@
    "dominio": "abc.com.py",
    "fecha": "2026-12-19",
    "lugares": []
-  },
-  {
-   "titulo": "Asistencia de Itaipú llega a Ciudad del Este, pero no alcanza a los evacuados de Presidente Franco",
-   "url": "https://www.abc.com.py/este/2026/12/19/asistencia-de-itaipu-llega-a-ciudad-del-este-pero-no-alcanza-a-los-evacuados-de-presidente-franco/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Ciudad del Este",
-    "Itaipú",
-    "Presidente Franco"
-   ]
   },
   {
    "titulo": "Tras el temporal, el río Paraguay llega a 8,07 metros y mantiene en alerta a zonas ribereñas",
@@ -5197,13 +5233,12 @@
    ]
   },
   {
-   "titulo": "Formosa: el río Paraguay sigue creciendo y más de 2.000 familias están evacuadas en Clorinda, pero ya no hay alerta por tormentas",
-   "url": "https://www.infobae.com/sociedad/2026/12/19/inundaciones-en-formosa-el-rio-paraguay-supero-los-ocho-metros-y-rige-una-alerta-roja-por-tormentas/",
-   "dominio": "infobae.com",
+   "titulo": "Prófugo desde 2024, cayó en Almagro el narco rosarino más buscado: ofrecían 70 millones de pesos de recompensa",
+   "url": "https://www.clarin.com/policiales/profugo-2024-cayo-almagro-narco-rosarino-buscado-ofrecian-10-millones-pesos-recompensa_0_B9YMbrVZUn.html",
+   "dominio": "clarin.com",
    "fecha": "2026-12-19",
    "lugares": [
-    "Clorinda",
-    "Formosa"
+    "Santa Fe"
    ]
   },
   {
@@ -5225,6 +5260,13 @@
    ]
   },
   {
+   "titulo": "Fiscalía inspecciona Cateura ante avance del río Paraguay",
+   "url": "https://elnacional.com.py/nacionales/fiscalia-inspecciona-cateura-avance-rio-paraguay-n117018",
+   "dominio": "elnacional.com.py",
+   "fecha": "2026-12-19",
+   "lugares": []
+  },
+  {
    "titulo": "El río Paraguay llegó a los 8,07 metros en Asunción y subió 37 centímetros en 24 horas",
    "url": "https://elnacional.com.py/nacionales/el-rio-paraguay-llego-807-metros-asuncion-subio-37-centimetros-24-horas-n117005",
    "dominio": "elnacional.com.py",
@@ -5236,20 +5278,20 @@
    ]
   },
   {
-   "titulo": "Advierten que Alliana prioriza fondos electorales antes que la soberanía energética",
-   "url": "https://elnacional.com.py/politica/advierten-alliana-prioriza-fondos-electorales-antes-soberania-energetica-n117001",
-   "dominio": "elnacional.com.py",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
    "titulo": "El pueblo argentino fundado por un uruguayo que compitió por ser el más lindo del mundo",
    "url": "https://www.elobservador.com.uy/mundo/el-pueblo-argentino-fundado-un-uruguayo-que-compitio-ser-el-mas-lindo-del-mundo-n6067551",
    "dominio": "elobservador.com.uy",
    "fecha": "2026-12-19",
    "lugares": []
+  },
+  {
+   "titulo": "Un grito: “Presentes, ahora y siempre”",
+   "url": "https://www.pagina12.com.ar/2026/12/19/un-grito-presentes-ahora-y-siempre/",
+   "dominio": "pagina12.com.ar",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Santa Fe"
+   ]
   },
   {
    "titulo": "PRESIDENTE HAYES | ACTO DE RECONOCIMIENTO A SUBOFICIALES SUPERIORES QUE SE ACOGEN AL PASE A RETIRO",
@@ -5261,12 +5303,21 @@
    ]
   },
   {
-   "titulo": "Mato Grosso do Sul tem 32 bloqueios em rodovias",
-   "url": "https://www.campograndenews.com.br/brasil/cidades/mato-grosso-do-sul-tem-32-bloqueios-em-rodovias",
+   "titulo": "Cheia interdita BR-376 entre Fátima do Sul e Dourados; MS mantém 32 bloqueios",
+   "url": "https://www.campograndenews.com.br/cidades/interior/cheia-interdita-br-376-entre-fatima-do-sul-e-dourados-ms-mantem-32-bloqueios",
    "dominio": "campograndenews.com.br",
    "fecha": "2026-12-19",
    "lugares": [
     "Dourados"
+   ]
+  },
+  {
+   "titulo": "Ponte da BR-463 é liberada, mas avanço da cheia do Rio Dourados deixa Fátima do Sul em alerta",
+   "url": "https://correiodoestado.com.br/cidades/2026/12/19/ponte-da-br-463-e-liberada-mas-avanco-da-cheia-do-rio-dourados-deixa-fatima-do-sul-em-alerta.html",
+   "dominio": "correiodoestado.com.br",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Ponta Porã"
    ]
   },
   {
@@ -5286,6 +5337,25 @@
    "lugares": []
   },
   {
+   "titulo": "Tornozeleira eletrônica de brasileiro é encontrada rompida no centro de cidade do Paraguai",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/19/tornozeleira-eletronica-encontrada-rompida.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Professor preso por usar autorizações falsas para levar crianças do Paraguai para jogo de futebol no Brasil é solto",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/19/professor-que-usou-autorizacoes-falsas-e-solto.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Foz do Iguaçu",
+    "Presidente Franco"
+   ]
+  },
+  {
    "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Tempo severo,com chuva forte e trovoada de manhã, à tarde e à noite",
    "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-tempo-severo-com-chuva-forte-e-trovoada-de-manha-a-tarde-e-a-noite.ghtml",
    "dominio": "g1.globo.com",
@@ -5296,13 +5366,21 @@
    ]
   },
   {
-   "titulo": "Despistó sobre la ruta nacional 12 y salió ileso en Santa Ana",
-   "url": "https://www.primeraedicion.com.ar/nota/101170647/despisto-sobre-la-ruta-nacional-12-y-salio-ileso-en-santa-ana/",
+   "titulo": "Posadas: el Municipio y nueve concejales apelaron la suspensión del nuevo régimen electoral",
+   "url": "https://www.misionesopina.com.ar/posadas-el-municipio-y-nueve-concejales-apelaron-la-suspension-del-nuevo-regimen-electoral/",
+   "dominio": "misionesopina.com.ar",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Intentó ingresar tres ananás a Posadas y protagonizó un tenso momento en la frontera",
+   "url": "https://www.primeraedicion.com.ar/nota/101170752/intento-ingresar-tres-ananas-a-posadas-y-protagonizo-un-tenso-momento-en-la-frontera/",
    "dominio": "primeraedicion.com.ar",
    "fecha": "2026-12-19",
    "lugares": [
-    "Posadas",
-    "Puerto Iguazú"
+    "Posadas"
    ]
   },
   {
@@ -5315,12 +5393,32 @@
    ]
   },
   {
+   "titulo": "Asistencia de Itaipú llega a Ciudad del Este, pero no alcanza a los evacuados de Presidente Franco",
+   "url": "https://www.abc.com.py/este/2026/12/19/asistencia-de-itaipu-llega-a-ciudad-del-este-pero-no-alcanza-a-los-evacuados-de-presidente-franco/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Ciudad del Este",
+    "Itaipú",
+    "Presidente Franco"
+   ]
+  },
+  {
    "titulo": "Río Paraguay sigue creciendo y hoy llegó al nivel de desastre en Asunción",
    "url": "https://www.abc.com.py/clima/2026/12/19/rio-paraguay-supero-hoy-los-8-metros-de-altura-en-asuncion-y-llega-al-nivel-de-desastre/",
    "dominio": "abc.com.py",
    "fecha": "2026-12-19",
    "lugares": [
     "Asunción"
+   ]
+  },
+  {
+   "titulo": "Suspeitos fogem a pé após e deixam carro com 92 quilos de skunk",
+   "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/19/suspeitos-fogem-a-pe-apos-e-deixam-carro-com-92-quilos-de-skunk.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Corumbá"
    ]
   },
   {
@@ -5337,6 +5435,44 @@
    "fecha": "2026-12-19",
    "lugares": [
     "Dourados"
+   ]
+  },
+  {
+   "titulo": "Formosa: el río Paraguay sigue creciendo y más de 2.000 familias están evacuadas en Clorinda, pero ya no hay alerta por tormentas",
+   "url": "https://www.infobae.com/sociedad/2026/12/19/inundaciones-en-formosa-el-rio-paraguay-supero-los-ocho-metros-y-rige-una-alerta-roja-por-tormentas/",
+   "dominio": "infobae.com",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Clorinda",
+    "Formosa"
+   ]
+  },
+  {
+   "titulo": "Advierten que Alliana prioriza fondos electorales antes que la soberanía energética",
+   "url": "https://elnacional.com.py/politica/advierten-alliana-prioriza-fondos-electorales-antes-soberania-energetica-n117001",
+   "dominio": "elnacional.com.py",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Mato Grosso do Sul tem 32 bloqueios em rodovias",
+   "url": "https://www.campograndenews.com.br/brasil/cidades/mato-grosso-do-sul-tem-32-bloqueios-em-rodovias",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "Despistó sobre la ruta nacional 12 y salió ileso en Santa Ana",
+   "url": "https://www.primeraedicion.com.ar/nota/101170647/despisto-sobre-la-ruta-nacional-12-y-salio-ileso-en-santa-ana/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Posadas",
+    "Puerto Iguazú"
    ]
   },
   {
@@ -5763,21 +5899,21 @@
    ]
   },
   {
-   "titulo": "Meteorología anunció que el río Paraguay llegaría a 8,75 metros en Asunción para Navidad",
-   "url": "http://www.lanacion.com.py/pais/2026/12/17/meteorologia-anuncio-que-el-rio-paraguay-llegaria-a-875-metros-en-asuncion-para-navidad/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
    "titulo": "Forças estaduais fazem resgate e entregam alimentos a famílias isoladas em Porto Murtinho",
    "url": "https://www.pantanalnews.com.br/forcas-estaduais-fazem-resgate-e-entregam-alimentos-a-familias-isoladas-em-porto-murtinho/",
    "dominio": "pantanalnews.com.br",
    "fecha": "2026-12-17",
    "lugares": [
     "Porto Murtinho"
+   ]
+  },
+  {
+   "titulo": "Meteorología anunció que el río Paraguay llegaría a 8,75 metros en Asunción para Navidad",
+   "url": "http://www.lanacion.com.py/pais/2026/12/17/meteorologia-anuncio-que-el-rio-paraguay-llegaria-a-875-metros-en-asuncion-para-navidad/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Asunción"
    ]
   },
   {
@@ -6087,117 +6223,6 @@
    "fecha": "2026-12-17",
    "lugares": [
     "Itaipú"
-   ]
-  },
-  {
-   "titulo": "IHP agradece apoio e tenta preservar confiança de parceiros após operação da PF",
-   "url": "https://www.campograndenews.com.br/meio-ambiente/ihp-agradece-apoio-e-tenta-preservar-confianca-de-parceiros-apos-operacao-da-pf",
-   "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Corumbá"
-   ]
-  },
-  {
-   "titulo": "Após cheia do Rio Dourados, ponte na MS-164 é liberada para o tráfego",
-   "url": "https://www.campograndenews.com.br/cidades/interior/apos-cheia-do-rio-dourados-ponte-na-ms-164-e-liberada-para-o-trafego",
-   "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Ponta Porã",
-    "Dourados"
-   ]
-  },
-  {
-   "titulo": "\"Piedra Negra\": el Espacio Cultural Itaú celebra su primer aniversario con una muestra colectiva",
-   "url": "https://elnacional.com.py/agenda-cultural/piedra-negra-espacio-cultural-itau-celebra-su-primer-aniversario-una-muestra-colectiva-n116854",
-   "dominio": "elnacional.com.py",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "El río Paraguay sube 20 centímetros en Asunción y alcanza los 7,30 metros",
-   "url": "https://elnacional.com.py/nacionales/el-rio-paraguay-sube-20-centimetros-asuncion-alcanza-730-metros-n116848",
-   "dominio": "elnacional.com.py",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Rosario",
-    "Asunción",
-    "Concepción"
-   ]
-  },
-  {
-   "titulo": "Caen en Ciudad del Este dos miembros del PCC buscados por sicariato y narcotráfico",
-   "url": "https://www.abc.com.py/este/2026/12/16/caen-en-ciudad-del-este-dos-miembros-del-pcc-buscados-por-sicariato-y-narcotrafico/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Ciudad del Este"
-   ]
-  },
-  {
-   "titulo": "Policía investiga bloqueos y reporta más de 11.000 familias damnificadas en Asunción",
-   "url": "https://www.abc.com.py/policiales/2026/12/16/policia-investiga-bloqueos-y-reporta-mas-de-11000-familias-damnificadas-en-asuncion/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Paraguay y Brasil retoman diálogo sobre tarifa y Anexo C de Itaipú",
-   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/16/paraguay-y-brasil-retoman-dialogo-sobre-tarifa-y-anexo-c-de-itaipu/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Sin tarifa de Itaipú a semanas del 2027: Riquelme dice que “quizás no haga falta” otra reunión",
-   "url": "https://www.abc.com.py/economia/2026/12/16/sin-tarifa-de-itaipu-a-semanas-del-2027-riquelme-dice-que-quizas-no-haga-falta-otra-reunion/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "ANDE: quedan 10.000 clientes sin luz, pero Yacyretá no se suma al operativo de reposición",
-   "url": "https://www.abc.com.py/economia/2026/12/16/ande-quedan-10000-clientes-sin-luz-pero-yacyreta-no-se-suma-al-operativo-de-reposicion/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Yacyretá"
-   ]
-  },
-  {
-   "titulo": "Ayolas: el río Paraná se acerca a los 6,70 metros",
-   "url": "https://www.abc.com.py/clima/2026/12/16/ayolas-el-rio-parana-se-acerca-a-los-670-metros/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Ayolas"
-   ]
-  },
-  {
-   "titulo": "Paraguay y Brasil avanzan en negociación por la tarifa de la energía de Itaipú",
-   "url": "https://www.abc.com.py/internacionales/2026/12/16/paraguay-y-brasil-avanzan-en-negociacion-por-la-tarifa-de-la-energia-de-itaipu/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Diputados pide informe sobre planes para instalar un centro ferroviario en Itapúa",
-   "url": "http://www.lanacion.com.py/politica/2026/12/16/diputados-pide-informe-sobre-planes-para-instalar-un-centro-ferroviario-en-itapua/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Yacyretá"
    ]
   }
  ]
