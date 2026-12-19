@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-19T04:58:28Z",
+ "obtenido": "2026-12-19T11:54:17Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 31,
+   "items": 32,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 2,
+   "candidatos": 10,
    "fallos_seguidos": 0
   },
   {
@@ -55,14 +55,14 @@
    "url": "https://www.perfil.com/feed",
    "ok": true,
    "items": 50,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 82,
+   "items": 83,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -95,14 +95,14 @@
    "url": "https://www.elnacional.com.py/feed/",
    "ok": true,
    "items": 65,
-   "candidatos": 2,
+   "candidatos": 3,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.py",
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/category/pais/?outputType=xml",
    "ok": true,
-   "items": 69,
+   "items": 61,
    "candidatos": 8,
    "fallos_seguidos": 0
   },
@@ -174,7 +174,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 378,
+   "items": 342,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -223,7 +223,7 @@
    "url": "https://g1.globo.com/rss/g1/pr/oeste-sudoeste/",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -239,7 +239,7 @@
    "url": "https://www.primeraedicion.com.ar/feed/",
    "ok": true,
    "items": 20,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -295,17 +295,16 @@
    "url": "https://www.douradosnews.com.br/rss",
    "ok": true,
    "items": 30,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "pantanalnews.com.br",
    "url": "https://pantanalnews.com.br/feed/",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 10,
    "candidatos": 0,
-   "error": "HTTP Error 415: Unsupported Media Type",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 0
   }
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
@@ -346,6 +345,321 @@
     }
    ],
    "id": "770bb500da",
+   "verificado": true
+  },
+  {
+   "titulo": "El Bañado Sur entre aguas",
+   "url": "http://www.lanacion.com.py/ojo/2026/12/19/el-banado-sur-entre-aguas/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-19",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/ojo/2026/12/19/el-banado-sur-entre-aguas/"
+    }
+   ],
+   "id": "28da6af150",
+   "verificado": true
+  },
+  {
+   "titulo": "Bañado Norte amenazado por el río",
+   "url": "http://www.lanacion.com.py/ojo/2026/12/19/banado-norte-amenazado-por-el-rio/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-19",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/ojo/2026/12/19/banado-norte-amenazado-por-el-rio/"
+    }
+   ],
+   "id": "bc0aa57db4",
+   "verificado": true
+  },
+  {
+   "titulo": "El agua llega a las Oficinas de Gobierno",
+   "url": "http://www.lanacion.com.py/ojo/2026/12/19/el-agua-llega-a-las-oficinas-de-gobierno/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-19",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/ojo/2026/12/19/el-agua-llega-a-las-oficinas-de-gobierno/"
+    }
+   ],
+   "id": "0d0ae4b5d2",
+   "verificado": true
+  },
+  {
+   "titulo": "El Bañado Sur bajo agua",
+   "url": "http://www.lanacion.com.py/ojo/2026/12/19/el-banado-sur-bajo-agua/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-19",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/ojo/2026/12/19/el-banado-sur-bajo-agua/"
+    }
+   ],
+   "id": "e2e6f2fc3e",
+   "verificado": true
+  },
+  {
+   "titulo": "Asunción necesita tres grandes obras para dejar de vivir bajo amenaza de inundaciones",
+   "url": "https://elnacional.com.py/nacionales/asuncion-necesita-tres-grandes-obras-dejar-vivir-amenaza-inundaciones-n116976",
+   "dominio": "elnacional.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-19",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "elnacional.com.py",
+     "clase": "prensa",
+     "url": "https://elnacional.com.py/nacionales/asuncion-necesita-tres-grandes-obras-dejar-vivir-amenaza-inundaciones-n116976"
+    }
+   ],
+   "id": "3bb0c7ad1d",
+   "verificado": true
+  },
+  {
+   "titulo": "El río avanza sobre Remanso",
+   "url": "http://www.lanacion.com.py/ojo/2026/12/19/el-rio-avanza-sobre-remanso/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-19",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/ojo/2026/12/19/el-rio-avanza-sobre-remanso/"
+    }
+   ],
+   "id": "4776d3579b",
+   "verificado": true
+  },
+  {
+   "titulo": "Asistencia en refugio militar",
+   "url": "http://www.lanacion.com.py/ojo/2026/12/19/asistencia-en-refugio-militar/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-19",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/ojo/2026/12/19/asistencia-en-refugio-militar/"
+    }
+   ],
+   "id": "dbda4f7aa8",
+   "verificado": true
+  },
+  {
+   "titulo": "La crecida golpea a Chaco’i",
+   "url": "http://www.lanacion.com.py/ojo/2026/12/19/la-crecida-golpea-a-chacoi/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-19",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/ojo/2026/12/19/la-crecida-golpea-a-chacoi/"
+    }
+   ],
+   "id": "c3548878e3",
+   "verificado": true
+  },
+  {
+   "titulo": "Refugios ante la crecida",
+   "url": "http://www.lanacion.com.py/ojo/2026/12/19/refugios-ante-la-crecida/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-19",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/ojo/2026/12/19/refugios-ante-la-crecida/"
+    }
+   ],
+   "id": "3cf8f4f55c",
+   "verificado": true
+  },
+  {
+   "titulo": "Chaco bajo alerta roja: el río Paraná superó el nivel de evacuación y hay más de 1.700 personas desplazadas",
+   "url": "https://www.perfil.com/sociedad/chaco-bajo-alerta-roja-el-rio-parana-supero-el-nivel-de-evacuacion-y-hay-mas-de-1.700-personas-desplazadas-aRGyX5I1Zqmn",
+   "dominio": "perfil.com",
+   "clase": "prensa",
+   "fecha": "2026-12-19",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "perfil.com",
+     "clase": "prensa",
+     "url": "https://www.perfil.com/sociedad/chaco-bajo-alerta-roja-el-rio-parana-supero-el-nivel-de-evacuacion-y-hay-mas-de-1.700-personas-desplazadas-aRGyX5I1Zqmn"
+    }
+   ],
+   "id": "c9d73a02cb",
    "verificado": true
   },
   {
@@ -4614,15 +4928,6 @@
  ],
  "sin_tipo": [
   {
-   "titulo": "AUDIO: Esto es lo que ganaría la ANDE si Itaipú baja la tarifa al mínimo, según Fabián Cáceres",
-   "url": "https://www.abc.com.py/730am/periodisticamente/2026/12/18/audio-esto-es-lo-que-ganaria-la-ande-si-itaipu-baja-la-tarifa-al-minimo-segun-fabian-caceres/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
    "titulo": "Confían en que Lula aceptará prórroga de la tarifa de Itaipú",
    "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/19/confian-en-que-lula-aceptara-prorroga-de-la-tarifa-de-itaipu/",
    "dominio": "lanacion.com.py",
@@ -4641,12 +4946,30 @@
    ]
   },
   {
+   "titulo": "Deportivo Madryn y Colón de Santa Fe definen el segundo ascenso a la primera división",
+   "url": "https://www.lanacion.com.ar/deportes/futbol/deportivo-madryn-y-colon-de-santa-fe-definen-el-segundo-ascenso-a-la-primera-division-nid19122026/",
+   "dominio": "lanacion.com.ar",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Santa Fe"
+   ]
+  },
+  {
    "titulo": "Formosa: la democracia no admite fronteras interiores",
    "url": "https://www.lanacion.com.ar/editoriales/formosa-la-democracia-no-admite-fronteras-interiores-nid19122026/",
    "dominio": "lanacion.com.ar",
    "fecha": "2026-12-19",
    "lugares": [
     "Formosa"
+   ]
+  },
+  {
+   "titulo": "Advierten que Alliana prioriza fondos electorales antes que la soberanía energética",
+   "url": "https://elnacional.com.py/politica/advierten-alliana-prioriza-fondos-electorales-antes-soberania-energetica-n117001",
+   "dominio": "elnacional.com.py",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Itaipú"
    ]
   },
   {
@@ -4669,12 +4992,65 @@
    ]
   },
   {
+   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Tempo severo,com chuva forte e trovoada de manhã, à tarde e à noite",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-tempo-severo-com-chuva-forte-e-trovoada-de-manha-a-tarde-e-a-noite.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Itaipú",
+    "Santa Terezinha de Itaipu"
+   ]
+  },
+  {
+   "titulo": "Más de la mitad de los juicios penales este año en Posadas fueron por delitos sexuales",
+   "url": "https://www.primeraedicion.com.ar/nota/101170568/mas-de-la-mitad-de-los-juicios-penales-este-ano-en-posadas-fueron-por-delitos-sexuales/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Dos de cada tres comercios de Iguazú cierran el 2026 con balance negativo",
+   "url": "https://www.primeraedicion.com.ar/nota/101170566/dos-de-cada-tres-comercios-de-iguazu-cierran-el-2026-con-balance-negativo/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Puerto Iguazú"
+   ]
+  },
+  {
+   "titulo": "Villa Blosset cumple 122 años",
+   "url": "https://www.primeraedicion.com.ar/nota/100955576/aniversario-villa-blosset/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-19",
+   "lugares": []
+  },
+  {
    "titulo": "JP Valdés confirmó el traspaso del Puerto de Corrientes a la Provincia",
    "url": "https://www.diarioepoca.com/1398020-jp-valdes-confirmo-el-traspaso-del-puerto-de-corrientes-a-la-provincia?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
    "dominio": "diarioepoca.com",
    "fecha": "2026-12-19",
    "lugares": [
     "Corrientes"
+   ]
+  },
+  {
+   "titulo": "Polícia apreende carga milionária de celulares em Dourados",
+   "url": "https://www.douradosnews.com.br/policia/2026/12/19/policia-apreende-carga-milionaria-de-celulares-em-dourados.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "AUDIO: Esto es lo que ganaría la ANDE si Itaipú baja la tarifa al mínimo, según Fabián Cáceres",
+   "url": "https://www.abc.com.py/730am/periodisticamente/2026/12/18/audio-esto-es-lo-que-ganaria-la-ande-si-itaipu-baja-la-tarifa-al-minimo-segun-fabian-caceres/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Itaipú"
    ]
   },
   {
@@ -4687,13 +5063,20 @@
    ]
   },
   {
-   "titulo": "Esto es lo que ganaría la ANDE si Itaipú baja la tarifa al mínimo, según Fabián Cáceres",
-   "url": "https://www.abc.com.py/economia/2026/12/18/esto-es-lo-que-ganaria-la-ande-si-itaipu-baja-la-tarifa-al-minimo-segun-fabian-caceres/",
-   "dominio": "abc.com.py",
+   "titulo": "Paraguay tendrá USD 500 millones en gastos sociales si se mantiene la tarifa de Itaipú",
+   "url": "https://elnacional.com.py/politica/paraguay-tendra-usd-500-millones-gastos-sociales-mantiene-tarifa-itaipu-n116961",
+   "dominio": "elnacional.com.py",
    "fecha": "2026-12-18",
    "lugares": [
     "Itaipú"
    ]
+  },
+  {
+   "titulo": "Bomba tóxica amenaza al Río Paraguay",
+   "url": "https://elnacional.com.py/nacionales/bomba-toxica-amenaza-rio-paraguay-n116936",
+   "dominio": "elnacional.com.py",
+   "fecha": "2026-12-18",
+   "lugares": []
   },
   {
    "titulo": "Caso secuestro: tres imputados, dos detenidos y un prófugo con pedido fiscal de rebeldía",
@@ -4712,22 +5095,6 @@
    "lugares": [
     "Ciudad del Este"
    ]
-  },
-  {
-   "titulo": "Paraguay tendrá USD 500 millones en gastos sociales si se mantiene la tarifa de Itaipú",
-   "url": "https://elnacional.com.py/politica/paraguay-tendra-usd-500-millones-gastos-sociales-mantiene-tarifa-itaipu-n116961",
-   "dominio": "elnacional.com.py",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Bomba tóxica amenaza al Río Paraguay",
-   "url": "https://elnacional.com.py/nacionales/bomba-toxica-amenaza-rio-paraguay-n116936",
-   "dominio": "elnacional.com.py",
-   "fecha": "2026-12-18",
-   "lugares": []
   },
   {
    "titulo": "Fiscal general recoge necesidades de las sedes fiscales de Alto Paraná y anuncia medidas de apoyo",
@@ -4762,15 +5129,6 @@
    "lugares": []
   },
   {
-   "titulo": "Rio Dourados transborda, fecha BR-163 e amplia bloqueios em MS",
-   "url": "https://correiodoestado.com.br/cidades/2026/12/18/rio-dourados-transborda-fecha-br-163-e-amplia-bloqueios-em-ms.html",
-   "dominio": "correiodoestado.com.br",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Dourados"
-   ]
-  },
-  {
    "titulo": "Rio Dourados transborda, interdita BR-163 e amplia bloqueios em rodovias de MS",
    "url": "https://www.pontaporainforma.com.br/rio-dourados-transborda/",
    "dominio": "pontaporainforma.com.br",
@@ -4798,16 +5156,6 @@
    ]
   },
   {
-   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Itaipú",
-    "Santa Terezinha de Itaipu"
-   ]
-  },
-  {
    "titulo": "El Paraná superó el pico máximo del año en Corrientes y se ubica en 7.67 metros",
    "url": "https://www.diarioepoca.com/1397976-el-parana-supero-el-pico-maximo-del-ano-en-corrientes-y-se-ubica-en-767-metros?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
    "dominio": "diarioepoca.com",
@@ -4827,6 +5175,15 @@
    ]
   },
   {
+   "titulo": "Esto es lo que ganaría la ANDE si Itaipú baja la tarifa al mínimo, según Fabián Cáceres",
+   "url": "https://www.abc.com.py/economia/2026/12/18/esto-es-lo-que-ganaria-la-ande-si-itaipu-baja-la-tarifa-al-minimo-segun-fabian-caceres/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
    "titulo": "Itaipú: Alliana no busca progreso y se entregará al Brasil por gastos sociales, afirma senadora Martínez",
    "url": "https://www.abc.com.py/politica/2026/12/18/itaipu-alliana-no-busca-progreso-y-se-entregara-al-brasil-por-gastos-sociales-afirma-senadora-martinez/",
    "dominio": "abc.com.py",
@@ -4842,6 +5199,25 @@
    "fecha": "2026-12-18",
    "lugares": [
     "Ciudad del Este"
+   ]
+  },
+  {
+   "titulo": "Rio Dourados transborda, fecha BR-163 e amplia bloqueios em MS",
+   "url": "https://correiodoestado.com.br/cidades/2026/12/18/rio-dourados-transborda-fecha-br-163-e-amplia-bloqueios-em-ms.html",
+   "dominio": "correiodoestado.com.br",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-18",
+   "lugares": [
+    "Itaipú",
+    "Santa Terezinha de Itaipu"
    ]
   },
   {
@@ -5048,6 +5424,15 @@
    ]
   },
   {
+   "titulo": "Forças estaduais fazem resgate e entregam alimentos a famílias isoladas em Porto Murtinho",
+   "url": "https://www.pantanalnews.com.br/forcas-estaduais-fazem-resgate-e-entregam-alimentos-a-familias-isoladas-em-porto-murtinho/",
+   "dominio": "pantanalnews.com.br",
+   "fecha": "2026-12-17",
+   "lugares": [
+    "Porto Murtinho"
+   ]
+  },
+  {
    "titulo": "Confirman el reemplazo del 90 % del techo durante la restauración de la Catedral San Blas",
    "url": "http://www.lanacion.com.py/pais/2026/12/17/confirman-el-reemplazo-del-90-del-techo-durante-la-restauracion-de-la-catedral-san-blas/",
    "dominio": "lanacion.com.py",
@@ -5062,15 +5447,6 @@
    "dominio": "abc.com.py",
    "fecha": "2026-12-17",
    "lugares": []
-  },
-  {
-   "titulo": "Forças estaduais fazem resgate e entregam alimentos a famílias isoladas em Porto Murtinho",
-   "url": "https://www.pantanalnews.com.br/forcas-estaduais-fazem-resgate-e-entregam-alimentos-a-familias-isoladas-em-porto-murtinho/",
-   "dominio": "pantanalnews.com.br",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Porto Murtinho"
-   ]
   },
   {
    "titulo": "Quiso entrar desde Brasil con una camioneta \"floja de papeles\": escondía una carga millonaria del medicamento de moda para adelgazar",
@@ -5616,69 +5992,6 @@
    "fecha": "2026-12-16",
    "lugares": [
     "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Detuvieron a una mujer acusada de amenazar a vecinos y atacar con un cuchillo a policías",
-   "url": "https://www.primeraedicion.com.ar/nota/101169797/detuvieron-a-una-mujer-acusada-de-amenazar-a-vecinos-y-atacar-con-un-cuchillo-a-policias/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Suspeito de violência sexual em fazenda no Pantanal é preso após fugir para mata",
-   "url": "https://acritica.net/cidades/suspeito-de-violencia-sexual-em-fazenda-no-pantanal-e-preso-apos-fugir-para-mata/",
-   "dominio": "acritica.net",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Corumbá"
-   ]
-  },
-  {
-   "titulo": "Homem com tornozeleira é preso suspeito de furtar celular de idoso de 88 anos em Ladário",
-   "url": "https://acritica.net/noticias/homem-com-tornozeleira-e-preso-suspeito-de-furtar-celular-de-idoso-de-88-anos-em-ladario/",
-   "dominio": "acritica.net",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Ladário"
-   ]
-  },
-  {
-   "titulo": "Homem que pedia celular de idosos emprestado e depois furtava é preso",
-   "url": "https://www.douradosnews.com.br/policia/2026/12/16/homem-que-pedia-celular-de-idosos-emprestado-e-depois-furtava-e-preso.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Ladário"
-   ]
-  },
-  {
-   "titulo": "Ponte fica submersa com cheia do Rio Dourados",
-   "url": "https://www.douradosnews.com.br/2026/12/16/ponte-fica-submersa-com-cheia-do-rio-dourados.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Sáenz consiguió el Presupuesto 2027 y se encamina a blindar su hoja de ruta para el año electoral",
-   "url": "https://www.pagina12.com.ar/2026/12/16/saenz-consiguio-el-presupuesto-2027-y-se-encamina-a-blindar-su-hoja-de-ruta-para-el-ano-electoral/",
-   "dominio": "pagina12.com.ar",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Reconquista"
-   ]
-  },
-  {
-   "titulo": "Posadas: un conflicto entre hermanos terminó con una vivienda y una camioneta prendidas fuego",
-   "url": "https://www.primeraedicion.com.ar/nota/101169624/posadas-un-conflicto-entre-hermanos-termino-con-una-vivienda-y-una-camioneta-prendidas-fuego/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-16",
-   "lugares": [
-    "Posadas"
    ]
   }
  ]
