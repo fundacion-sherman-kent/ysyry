@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-19T17:13:28Z",
+ "obtenido": "2026-12-19T21:30:38Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
@@ -14,7 +14,7 @@
   {
    "nombre": "SMN (Argentina)",
    "ok": true,
-   "avisos_en_el_corredor": 0
+   "avisos_en_el_corredor": 1
   },
   {
    "nombre": "GDACS",
@@ -108,6 +108,20 @@
    ],
    "riesgos": "",
    "id": "dmh-vigente"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-19 17:27",
+   "fin": "",
+   "lugares": [
+    "BUENOS AIRES: 9 de Julio - Adolfo Alsina - Bolivar - Carlos Casares - Carlos Tejedor - Cnel Suarez - Daireaux - Florentino Ameghino - Gral Lamadrid - Gral Pinto - Gral Viamonte - Guamini - Hipolito Yrigoyen - Lincoln - Olavarria - Pehuajo - Trenque Lauquen."
+   ],
+   "riesgos": "",
+   "id": "smn-5123"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
