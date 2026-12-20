@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-20T05:19:35Z",
+ "obtenido": "2026-12-20T12:39:29Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
@@ -9,7 +9,7 @@
   {
    "nombre": "Meteorología de Paraguay",
    "ok": true,
-   "avisos_en_el_corredor": 0
+   "avisos_en_el_corredor": 1
   },
   {
    "nombre": "SMN (Argentina)",
@@ -19,7 +19,7 @@
   {
    "nombre": "GDACS",
    "ok": true,
-   "avisos_en_el_corredor": 3
+   "avisos_en_el_corredor": 4
   }
  ],
  "avisos": [
@@ -29,19 +29,15 @@
    "fenomeno": "Tempestade",
    "severidad": "Perigo Potencial",
    "color": "#FFFE00",
-   "inicio": "2026-12-20 00:00",
+   "inicio": "2026-12-20 08:40",
    "fin": "2026-12-20 23:59",
    "lugares": [
-    "Corumbá",
-    "Ladário",
-    "Porto Murtinho",
-    "Cáceres",
     "Foz do Iguaçu",
     "Ponta Porã",
     "Guaíra"
    ],
    "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "id": "inmet-28930"
+   "id": "inmet-28934"
   },
   {
    "fuente": "INMET (Brasil)",
@@ -61,18 +57,32 @@
    "id": "inmet-28931"
   },
   {
+   "fuente": "Dirección de Meteorología e Hidrología (Paraguay)",
+   "pais": "PRY",
+   "fenomeno": "Fenómeno esperado: Lluvias con tormentas eléctricas moderadas a fuertes y ráfagas de viento moderadas a fuertes.",
+   "severidad": "",
+   "color": "",
+   "inicio": "",
+   "fin": "",
+   "lugares": [
+    "Paraguay"
+   ],
+   "riesgos": "",
+   "id": "dmh-vigente"
+  },
+  {
    "fuente": "Servicio Meteorológico Nacional (Argentina)",
    "pais": "ARG",
    "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-20 01:42",
+   "inicio": "2026-12-20 09:05",
    "fin": "",
    "lugares": [
-    "BUENOS AIRES: Chascomus - Magdalena - Punta Indio."
+    "BUENOS AIRES: Castelli - Chascomus - Lezama - Punta Indio."
    ],
    "riesgos": "",
-   "id": "smn-5142"
+   "id": "smn-5153"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
@@ -99,12 +109,28 @@
    "inicio": "",
    "fin": "",
    "lugares": [
-    "-26.47, -57.11"
+    "-25.27, -57.49"
    ],
    "riesgos": "",
    "id": "gdacs-&amp;eventid=1104311",
-   "lat": -26.4740118,
-   "lon": -57.1097489
+   "lat": -25.2665417,
+   "lon": -57.4926928
+  },
+  {
+   "fuente": "GDACS (ONU y Comisión Europea)",
+   "pais": "",
+   "fenomeno": "Green flood alert in Argentina",
+   "severidad": "",
+   "color": "",
+   "inicio": "",
+   "fin": "",
+   "lugares": [
+    "-34.46, -58.54"
+   ],
+   "riesgos": "",
+   "id": "gdacs-&amp;eventid=1104305",
+   "lat": -34.4599649,
+   "lon": -58.5390452
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
