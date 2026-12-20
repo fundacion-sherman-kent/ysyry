@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-20T04:48:19Z",
+ "obtenido": "2026-12-20T12:00:01Z",
  "dias": 14,
  "fuentes": [
   {
@@ -7,14 +7,14 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 19,
+   "items": 17,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -47,7 +47,7 @@
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -55,14 +55,14 @@
    "url": "https://www.perfil.com/feed",
    "ok": true,
    "items": 50,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 87,
+   "items": 89,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -102,7 +102,7 @@
    "dominio": "lanacion.com.py",
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/category/pais/?outputType=xml",
    "ok": true,
-   "items": 57,
+   "items": 56,
    "candidatos": 7,
    "fallos_seguidos": 0
   },
@@ -377,6 +377,40 @@
     }
    ],
    "id": "b5251d4216",
+   "verificado": true
+  },
+  {
+   "titulo": "Drama en Formosa: río Paraguay con récord de crecida y 2.000 evacuados",
+   "url": "https://www.perfil.com/sociedad/drama-en-formosa-rio-paraguay-con-record-de-crecida-y-2.000-evacuados-aXuYt1A27vkV",
+   "dominio": "perfil.com",
+   "clase": "prensa",
+   "fecha": "2026-12-20",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Formosa"
+   ],
+   "ubicacion": [
+    -26.18,
+    -58.18
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "perfil.com",
+     "clase": "prensa",
+     "url": "https://www.perfil.com/sociedad/drama-en-formosa-rio-paraguay-con-record-de-crecida-y-2.000-evacuados-aXuYt1A27vkV"
+    }
+   ],
+   "id": "f6738e431f",
    "verificado": true
   },
   {
@@ -5135,12 +5169,12 @@
  ],
  "sin_tipo": [
   {
-   "titulo": "Acuerdo que se analiza sobre Itaipú de nuevo prioriza la “plata dulce”",
-   "url": "https://www.abc.com.py/edicion-impresa/editorial/2026/12/20/acuerdo-que-se-analiza-sobre-itaipu-de-nuevo-prioriza-la-plata-dulce/",
+   "titulo": "Video: río Paraguay llega a a 9 metros en Concepción, supera el nivel muro de contención y piden evacuación",
+   "url": "https://www.abc.com.py/nacionales/2026/12/20/video-rio-paraguay-llega-a-a-9-metros-en-concepcion-supera-el-nivel-muro-de-contencion-y-piden-evacuacion/",
    "dominio": "abc.com.py",
    "fecha": "2026-12-20",
    "lugares": [
-    "Itaipú"
+    "Concepción"
    ]
   },
   {
@@ -5153,6 +5187,22 @@
    ]
   },
   {
+   "titulo": "Acuerdo que se analiza sobre Itaipú de nuevo prioriza la “plata dulce”",
+   "url": "https://www.abc.com.py/edicion-impresa/editorial/2026/12/20/acuerdo-que-se-analiza-sobre-itaipu-de-nuevo-prioriza-la-plata-dulce/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-20",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "El río Paraguay llega a los 8,07 metros y mantiene en alerta a los bañados",
+   "url": "http://www.lanacion.com.py/pais/2026/12/20/el-rio-paraguay-llega-a-los-807-metros-y-mantiene-en-alerta-a-los-banados/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-20",
+   "lugares": []
+  },
+  {
    "titulo": "Río Paraguay llega a 8,07 m y mantiene en alerta a bañados",
    "url": "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/20/rio-paraguay-llega-a-807-m-y-mantiene-en-alerta-a-banados/",
    "dominio": "lanacion.com.py",
@@ -5160,20 +5210,22 @@
    "lugares": []
   },
   {
-   "titulo": "Fue expulsado en la final, recibió amenazas y tomó una drástica decisión: no volverá a Santa Fe",
-   "url": "https://www.perfil.com/deportes/fue-expulsado-en-la-final-recibio-amenazas-y-tomo-una-drastica-decision-no-volvera-a-santa-fe-aisyS2r5pOQ9",
-   "dominio": "perfil.com",
+   "titulo": "Itaipú: Canese cuestiona estrategia del Gobierno y reclama precio de mercado para la energía paraguaya",
+   "url": "https://elnacional.com.py/politica/itaipu-canese-cuestiona-estrategia-gobierno-reclama-precio-mercado-energia-paraguaya-n117016",
+   "dominio": "elnacional.com.py",
    "fecha": "2026-12-20",
    "lugares": [
-    "Santa Fe"
+    "Itaipú"
    ]
   },
   {
-   "titulo": "El festival ULTRA Buenos Aires reveló el lineup de Fase 1",
-   "url": "https://www.pagina12.com.ar/2026/12/20/el-festival-ultra-buenos-aires-revelo-el-lineup-de-fase-1/",
-   "dominio": "pagina12.com.ar",
+   "titulo": "A economia verde começa pela origem da terra e depende de fiscalização",
+   "url": "https://www.campograndenews.com.br/editorial/a-economia-verde-comeca-pela-origem-da-terra-e-depende-de-fiscalizacao",
+   "dominio": "campograndenews.com.br",
    "fecha": "2026-12-20",
-   "lugares": []
+   "lugares": [
+    "Corumbá"
+   ]
   },
   {
    "titulo": "Nova chuva interrompe passagem construída por pecuaristas na BR-267",
@@ -5204,6 +5256,16 @@
    ]
   },
   {
+   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-com-muitas-nuvens-a-nublado-com-chuva-de-manha-tarde-com-temporal-e-noite-chuvosa.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-20",
+   "lugares": [
+    "Itaipú",
+    "Santa Terezinha de Itaipu"
+   ]
+  },
+  {
    "titulo": "Duas pessoas são presas suspeitas de sequestrar brasileiro no Paraguai, mantê-lo 12 horas em cativeiro e exigir US$ 100 mil por resgate",
    "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/19/presos-sequestro-brasileiro-paraguai.ghtml",
    "dominio": "g1.globo.com",
@@ -5211,6 +5273,40 @@
    "lugares": [
     "Foz do Iguaçu"
    ]
+  },
+  {
+   "titulo": "Cigarrillos por alrededor de 120 millones de pesos",
+   "url": "https://www.diarioepoca.com/1398092-cigarrillos-por-alrededor-de-120-millones-de-pesos?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-20",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "Tenencia ilegal de una pistola y dos revólveres",
+   "url": "https://www.diarioepoca.com/1398093-tenencia-ilegal-de-una-pistola-y-dos-revolveres?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-20",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "Fue expulsado en la final, recibió amenazas y tomó una drástica decisión: no volverá a Santa Fe",
+   "url": "https://www.perfil.com/deportes/fue-expulsado-en-la-final-recibio-amenazas-y-tomo-una-drastica-decision-no-volvera-a-santa-fe-aisyS2r5pOQ9",
+   "dominio": "perfil.com",
+   "fecha": "2026-12-20",
+   "lugares": [
+    "Santa Fe"
+   ]
+  },
+  {
+   "titulo": "El festival ULTRA Buenos Aires reveló el lineup de Fase 1",
+   "url": "https://www.pagina12.com.ar/2026/12/20/el-festival-ultra-buenos-aires-revelo-el-lineup-de-fase-1/",
+   "dominio": "pagina12.com.ar",
+   "fecha": "2026-12-20",
+   "lugares": []
   },
   {
    "titulo": "El río Paraguay complica a Formosa: más de 2.000 familias evacuadas",
@@ -5273,15 +5369,6 @@
    ]
   },
   {
-   "titulo": "Cheia interdita BR-376 entre Fátima do Sul e Dourados; MS mantém 32 bloqueios",
-   "url": "https://www.campograndenews.com.br/cidades/interior/cheia-interdita-br-376-entre-fatima-do-sul-e-dourados-ms-mantem-32-bloqueios",
-   "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Dourados"
-   ]
-  },
-  {
    "titulo": "Ponte da BR-463 é liberada, mas avanço da cheia do Rio Dourados deixa Fátima do Sul em alerta",
    "url": "https://correiodoestado.com.br/cidades/2026/12/19/ponte-da-br-463-e-liberada-mas-avanco-da-cheia-do-rio-dourados-deixa-fatima-do-sul-em-alerta.html",
    "dominio": "correiodoestado.com.br",
@@ -5326,16 +5413,6 @@
    ]
   },
   {
-   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Tempo severo,com chuva forte e trovoada de manhã, à tarde e à noite",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-tempo-severo-com-chuva-forte-e-trovoada-de-manha-a-tarde-e-a-noite.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Itaipú",
-    "Santa Terezinha de Itaipu"
-   ]
-  },
-  {
    "titulo": "Posadas: el Municipio y nueve concejales apelaron la suspensión del nuevo régimen electoral",
    "url": "https://www.misionesopina.com.ar/posadas-el-municipio-y-nueve-concejales-apelaron-la-suspension-del-nuevo-regimen-electoral/",
    "dominio": "misionesopina.com.ar",
@@ -5363,15 +5440,6 @@
   {
    "titulo": "Rescataron a un caballo que cayó en un profundo pozo en Posadas",
    "url": "https://www.primeraedicion.com.ar/nota/101170744/rescataron-a-un-caballo-que-cayo-en-un-profundo-pozo-en-posadas/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Intentó ingresar tres ananás a Posadas y protagonizó un tenso momento en la frontera",
-   "url": "https://www.primeraedicion.com.ar/nota/101170752/intento-ingresar-tres-ananas-a-posadas-y-protagonizo-un-tenso-momento-en-la-frontera/",
    "dominio": "primeraedicion.com.ar",
    "fecha": "2026-12-19",
    "lugares": [
@@ -5451,13 +5519,6 @@
    ]
   },
   {
-   "titulo": "MP denuncia dupla por ataque a três homens e roubo de lancha de R$ 115 mil em MS",
-   "url": "https://acritica.net/policia/mp-denuncia-dupla-latrocinio-lancha-itaquirai/",
-   "dominio": "acritica.net",
-   "fecha": "2026-12-19",
-   "lugares": []
-  },
-  {
    "titulo": "Suspeitos fogem a pé após e deixam carro com 92 quilos de skunk",
    "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/19/suspeitos-fogem-a-pe-apos-e-deixam-carro-com-92-quilos-de-skunk.html",
    "dominio": "douradosnews.com.br",
@@ -5470,6 +5531,41 @@
    "titulo": "Catetos são resgatados durante cheia em MS",
    "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/19/catetos-sao-resgatados-durante-cheia-em-ms.html",
    "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-19",
+   "lugares": []
+  },
+  {
+   "titulo": "Cheia interdita BR-376 entre Fátima do Sul e Dourados; MS mantém 32 bloqueios",
+   "url": "https://www.campograndenews.com.br/cidades/interior/cheia-interdita-br-376-entre-fatima-do-sul-e-dourados-ms-mantem-32-bloqueios",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Tempo severo,com chuva forte e trovoada de manhã, à tarde e à noite",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-tempo-severo-com-chuva-forte-e-trovoada-de-manha-a-tarde-e-a-noite.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Itaipú",
+    "Santa Terezinha de Itaipu"
+   ]
+  },
+  {
+   "titulo": "Intentó ingresar tres ananás a Posadas y protagonizó un tenso momento en la frontera",
+   "url": "https://www.primeraedicion.com.ar/nota/101170752/intento-ingresar-tres-ananas-a-posadas-y-protagonizo-un-tenso-momento-en-la-frontera/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "MP denuncia dupla por ataque a três homens e roubo de lancha de R$ 115 mil em MS",
+   "url": "https://acritica.net/policia/mp-denuncia-dupla-latrocinio-lancha-itaquirai/",
+   "dominio": "acritica.net",
    "fecha": "2026-12-19",
    "lugares": []
   },
@@ -6129,69 +6225,6 @@
    "fecha": "2026-12-17",
    "lugares": [
     "Asunción"
-   ]
-  },
-  {
-   "titulo": "El río Paraguay alcanza los 7,50 metros en Asunción",
-   "url": "https://www.abc.com.py/clima/2026/12/17/el-rio-paraguay-alcanza-los-750-metros-en-asuncion/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Homem sai para prestar ajuda e é encontrado morto em área rural",
-   "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/17/homem-sai-para-prestar-ajuda-e-e-encontrado-morto-em-area-rural.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Corumbá"
-   ]
-  },
-  {
-   "titulo": "PRF vai interditar ponte na BR-463 após água do Rio Dourados alcançar a marquise",
-   "url": "https://www.douradosnews.com.br/dourados/2026/12/17/prf-vai-interditar-ponte-na-br-463-apos-agua-do-rio-dourados-alcancar-a-marquise.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Michel Flores asume la presidencia del Consejo de Administración de Yacyretá",
-   "url": "http://www.lanacion.com.py/politica/2026/12/17/michel-flores-asume-la-presidencia-del-consejo-de-administracion-de-yacyreta/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Yacyretá"
-   ]
-  },
-  {
-   "titulo": "Paraguay y Brasil avanzan en las conversaciones sobre Itaipú",
-   "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/17/paraguay-y-brasil-avanzan-en-las-conversaciones-sobre-itaipu/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Experto considera viable bajar la tarifa de Itaipú, pero pide mantener beneficios para Paraguay",
-   "url": "http://www.lanacion.com.py/politica/2026/12/17/experto-considera-viable-bajar-la-tarifa-de-itaipu-pero-pide-mantener-beneficios-para-paraguay/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Jefe de Policía de Colonia destacó la reducción de homicidios y abigeato en 2026, y reconoció aumentos en hurtos y rapiñas",
-   "url": "https://ladiaria.com.uy/colonia/articulo/2026/12/jefe-de-policia-de-colonia-destaco-la-reduccion-de-homicidios-y-abigeato-en-2026-y-reconocio-aumentos-en-hurtos-y-rapinas/",
-   "dominio": "ladiaria.com.uy",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Colonia"
    ]
   }
  ]
