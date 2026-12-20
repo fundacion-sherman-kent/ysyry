@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-20T12:39:29Z",
+ "obtenido": "2026-12-20T19:24:35Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
@@ -76,13 +76,13 @@
    "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-20 09:05",
+   "inicio": "2026-12-20 15:47",
    "fin": "",
    "lugares": [
-    "BUENOS AIRES: Castelli - Chascomus - Lezama - Punta Indio."
+    "ENTRE RIOS: Federal - La Paz - S. J. de Feliciano."
    ],
    "riesgos": "",
-   "id": "smn-5153"
+   "id": "smn-5159"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
