@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-20T17:13:41Z",
+ "obtenido": "2026-12-20T21:29:09Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 13,
+   "items": 14,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 4,
+   "candidatos": 6,
    "fallos_seguidos": 0
   },
   {
@@ -95,15 +95,15 @@
    "url": "https://www.elnacional.com.py/feed/",
    "ok": true,
    "items": 65,
-   "candidatos": 3,
+   "candidatos": 4,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.py",
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/category/pais/?outputType=xml",
    "ok": true,
-   "items": 44,
-   "candidatos": 5,
+   "items": 42,
+   "candidatos": 6,
    "fallos_seguidos": 0
   },
   {
@@ -174,7 +174,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 350,
+   "items": 361,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -215,7 +215,7 @@
    "url": "https://www.pontaporainforma.com.br/feed",
    "ok": true,
    "items": 10,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -229,17 +229,18 @@
   {
    "dominio": "misionesopina.com.ar",
    "url": "https://misionesopina.com.ar/feed/",
-   "ok": true,
-   "items": 10,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "fallos_seguidos": 1
   },
   {
    "dominio": "primeraedicion.com.ar",
    "url": "https://www.primeraedicion.com.ar/feed/",
    "ok": true,
    "items": 20,
-   "candidatos": 0,
+   "candidatos": 2,
    "fallos_seguidos": 0
   },
   {
@@ -516,6 +517,148 @@
    "verificado": true
   },
   {
+   "titulo": "Cierre de Puerto Falcón: desvían el tránsito a Encarnación y refuerzan el control fitosanitario",
+   "url": "http://www.lanacion.com.py/foco/2026/12/20/cierre-de-puerto-falcon-desvian-el-transito-a-encarnacion-y-refuerzan-el-control-fitosanitario/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-20",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Encarnación",
+    "Puerto Falcón"
+   ],
+   "ubicacion": [
+    -27.33,
+    -55.87
+   ],
+   "zona": "z4",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/foco/2026/12/20/cierre-de-puerto-falcon-desvian-el-transito-a-encarnacion-y-refuerzan-el-control-fitosanitario/"
+    }
+   ],
+   "id": "1eeb547ced",
+   "verificado": true
+  },
+  {
+   "titulo": "Senave dispone refuerzo en Encarnación ante cierre del paso fronterizo en Falcón",
+   "url": "http://www.lanacion.com.py/negocios/2026/12/20/senave-dispone-refuerzo-en-encarnacion-ante-cierre-del-paso-fronterizo-en-falcon/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-20",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Clorinda",
+    "Encarnación",
+    "Puerto Falcón"
+   ],
+   "ubicacion": [
+    -25.29,
+    -57.72
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/negocios/2026/12/20/senave-dispone-refuerzo-en-encarnacion-ante-cierre-del-paso-fronterizo-en-falcon/"
+    }
+   ],
+   "id": "2365a61399",
+   "verificado": true
+  },
+  {
+   "titulo": "Asunción analiza cierres en General Santos y Costanera Norte ante avance del río Paraguay",
+   "url": "https://elnacional.com.py/nacionales/asuncion-analiza-cierres-general-santos-costanera-norte-avance-rio-paraguay-n117063",
+   "dominio": "elnacional.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-20",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "elnacional.com.py",
+     "clase": "prensa",
+     "url": "https://elnacional.com.py/nacionales/asuncion-analiza-cierres-general-santos-costanera-norte-avance-rio-paraguay-n117063"
+    }
+   ],
+   "id": "3ce1275106",
+   "verificado": true
+  },
+  {
+   "titulo": "Desvían tránsito hacia el puente Posadas-Encarnación por el cierre del paso Puerto Falcón-Clorinda",
+   "url": "https://www.primeraedicion.com.ar/nota/101170897/desvian-transito-hacia-el-puente-posadas-encarnacion-por-el-cierre-del-paso-puerto-falcon-clorinda/",
+   "dominio": "primeraedicion.com.ar",
+   "clase": "prensa",
+   "fecha": "2026-12-20",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Clorinda",
+    "Encarnación",
+    "Posadas",
+    "Puerto Falcón"
+   ],
+   "ubicacion": [
+    -25.29,
+    -57.72
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "primeraedicion.com.ar",
+     "clase": "prensa",
+     "url": "https://www.primeraedicion.com.ar/nota/101170897/desvian-transito-hacia-el-puente-posadas-encarnacion-por-el-cierre-del-paso-puerto-falcon-clorinda/"
+    }
+   ],
+   "id": "6391b499d9",
+   "verificado": true
+  },
+  {
    "titulo": "Tras ser detenido, el líder de la banda narco Los Menores ingresó al régimen de alto riesgo del Servicio Penitenciario Federal",
    "url": "https://www.clarin.com/policiales/detenido-lider-banda-narco-menores-ingreso-regimen-alto-riesgo-servicio-penitenciario-federal_0_IpuzXfYeEY.html",
    "dominio": "clarin.com",
@@ -550,6 +693,40 @@
    "verificado": true
   },
   {
+   "titulo": "Cuatro misioneros detenidos en Corrientes por contrabando y camionetas robadas en Brasil",
+   "url": "https://www.primeraedicion.com.ar/nota/101170892/cuatro-misioneros-detenidos-en-corrientes-por-contrabando-y-camionetas-robadas-en-brasil/",
+   "dominio": "primeraedicion.com.ar",
+   "clase": "prensa",
+   "fecha": "2026-12-20",
+   "tipos": [
+    [
+     "detencion",
+     "Detención u operativo contra el crimen organizado"
+    ]
+   ],
+   "lugares": [
+    "Corrientes"
+   ],
+   "ubicacion": [
+    -27.47,
+    -58.83
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 4,
+   "rio": false,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "primeraedicion.com.ar",
+     "clase": "prensa",
+     "url": "https://www.primeraedicion.com.ar/nota/101170892/cuatro-misioneros-detenidos-en-corrientes-por-contrabando-y-camionetas-robadas-en-brasil/"
+    }
+   ],
+   "id": "2b371679e4",
+   "verificado": true
+  },
+  {
    "titulo": "Crecida sigue imparable: estos son niveles del río Paraguay a lo largo del país",
    "url": "https://www.abc.com.py/nacionales/2026/12/20/crecida-sigue-imparable-estos-son-niveles-del-rio-paraguay-a-lo-largo-del-pais/",
    "dominio": "abc.com.py",
@@ -576,6 +753,35 @@
     }
    ],
    "id": "0c0c3bfa66",
+   "verificado": true
+  },
+  {
+   "titulo": "Realizan desparasitación y atención médica en albergue de damnificados",
+   "url": "http://www.lanacion.com.py/pais/2026/12/20/realizan-desparasitacion-y-atencion-medica-en-albergue-de-damnificados/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-20",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais/2026/12/20/realizan-desparasitacion-y-atencion-medica-en-albergue-de-damnificados/"
+    }
+   ],
+   "id": "29805afbdf",
    "verificado": true
   },
   {
@@ -5373,21 +5579,19 @@
    ]
   },
   {
-   "titulo": "Itaipú: Canese cuestiona estrategia del Gobierno y reclama precio de mercado para la energía paraguaya",
-   "url": "https://elnacional.com.py/politica/itaipu-canese-cuestiona-estrategia-gobierno-reclama-precio-mercado-energia-paraguaya-n117016",
-   "dominio": "elnacional.com.py",
+   "titulo": "Fechas para agendar de la temporada 2027 en el fútbol uruguayo",
+   "url": "https://ladiaria.com.uy/deporte/articulo/2026/12/fechas-para-agendar-de-la-temporada-2027-en-el-futbol-uruguayo/",
+   "dominio": "ladiaria.com.uy",
    "fecha": "2026-12-20",
-   "lugares": [
-    "Itaipú"
-   ]
+   "lugares": []
   },
   {
-   "titulo": "Cheia do Rio Dourados obriga Sanesul a desligar sistema de captação d'água",
-   "url": "https://www.campograndenews.com.br/cidades/interior/cheia-do-rio-dourados-obriga-sanesul-a-desligar-sistema-de-captacao-dagua",
+   "titulo": "Chuva intensa alaga ruas e deixa barragem de usina em alerta em Ponta Porã",
+   "url": "https://www.campograndenews.com.br/cidades/interior/chuva-intensa-alaga-ruas-e-deixa-barragem-de-usina-em-alerta-em-ponta-pora",
    "dominio": "campograndenews.com.br",
    "fecha": "2026-12-20",
    "lugares": [
-    "Dourados"
+    "Ponta Porã"
    ]
   },
   {
@@ -5407,6 +5611,15 @@
    "fecha": "2026-12-20",
    "lugares": [
     "Porto Murtinho"
+   ]
+  },
+  {
+   "titulo": "Desborde del río Aquidabán clausura el tramo entre Pedro Juan Caballero y Fortín Pilcomayo",
+   "url": "https://www.pontaporainforma.com.br/pedro-juan-caballero-y-fortin-pilcomayo/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-12-20",
+   "lugares": [
+    "Pedro Juan Caballero"
    ]
   },
   {
@@ -5487,6 +5700,33 @@
    "fecha": "2026-12-20",
    "lugares": [
     "Concepción"
+   ]
+  },
+  {
+   "titulo": "Cheia do rio Paraná inunda casa e mobiliza resgate de morador e animais em MS",
+   "url": "https://www.douradosnews.com.br/noticias/2026/12/20/cheia-do-rio-parana-inunda-casa-e-mobiliza-resgate-de-morador-e-animais-em-ms.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-20",
+   "lugares": [
+    "Mundo Novo"
+   ]
+  },
+  {
+   "titulo": "Itaipú: Canese cuestiona estrategia del Gobierno y reclama precio de mercado para la energía paraguaya",
+   "url": "https://elnacional.com.py/politica/itaipu-canese-cuestiona-estrategia-gobierno-reclama-precio-mercado-energia-paraguaya-n117016",
+   "dominio": "elnacional.com.py",
+   "fecha": "2026-12-20",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Cheia do Rio Dourados obriga Sanesul a desligar sistema de captação d'água",
+   "url": "https://www.campograndenews.com.br/cidades/interior/cheia-do-rio-dourados-obriga-sanesul-a-desligar-sistema-de-captacao-dagua",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-20",
+   "lugares": [
+    "Dourados"
    ]
   },
   {
@@ -5598,15 +5838,6 @@
    "lugares": []
   },
   {
-   "titulo": "Un grito: “Presentes, ahora y siempre”",
-   "url": "https://www.pagina12.com.ar/2026/12/19/un-grito-presentes-ahora-y-siempre/",
-   "dominio": "pagina12.com.ar",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Santa Fe"
-   ]
-  },
-  {
    "titulo": "PRESIDENTE HAYES | ACTO DE RECONOCIMIENTO A SUBOFICIALES SUPERIORES QUE SE ACOGEN AL PASE A RETIRO",
    "url": "https://policianacional.gov.py/presidente-hayes-acto-de-reconocimiento-a-suboficiales-superiores-que-se-acogen-al-pase-a-retiro/",
    "dominio": "policianacional.gov.py",
@@ -5622,15 +5853,6 @@
    "fecha": "2026-12-19",
    "lugares": [
     "Foz do Iguaçu"
-   ]
-  },
-  {
-   "titulo": "Posadas: el Municipio y nueve concejales apelaron la suspensión del nuevo régimen electoral",
-   "url": "https://www.misionesopina.com.ar/posadas-el-municipio-y-nueve-concejales-apelaron-la-suspension-del-nuevo-regimen-electoral/",
-   "dominio": "misionesopina.com.ar",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Posadas"
    ]
   },
   {
@@ -5703,6 +5925,24 @@
    "fecha": "2026-12-19",
    "lugares": [
     "Asunción"
+   ]
+  },
+  {
+   "titulo": "Un grito: “Presentes, ahora y siempre”",
+   "url": "https://www.pagina12.com.ar/2026/12/19/un-grito-presentes-ahora-y-siempre/",
+   "dominio": "pagina12.com.ar",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Santa Fe"
+   ]
+  },
+  {
+   "titulo": "Posadas: el Municipio y nueve concejales apelaron la suspensión del nuevo régimen electoral",
+   "url": "https://www.misionesopina.com.ar/posadas-el-municipio-y-nueve-concejales-apelaron-la-suspension-del-nuevo-regimen-electoral/",
+   "dominio": "misionesopina.com.ar",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Posadas"
    ]
   },
   {
@@ -6352,42 +6592,6 @@
    "fecha": "2026-12-17",
    "lugares": [
     "Porto Murtinho"
-   ]
-  },
-  {
-   "titulo": "Meteorología anunció que el río Paraguay llegaría a 8,75 metros en Asunción para Navidad",
-   "url": "http://www.lanacion.com.py/pais/2026/12/17/meteorologia-anuncio-que-el-rio-paraguay-llegaria-a-875-metros-en-asuncion-para-navidad/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Segunda imputación por narcotráfico contra un policía de Alto Paraná",
-   "url": "https://www.abc.com.py/policiales/2026/12/17/segunda-imputacion-por-narcotrafico-contra-un-policia-de-alto-parana/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Alto Paraná"
-   ]
-  },
-  {
-   "titulo": "Delincuentes robaron celulares por más de G. 100 millones, pero en su huida chocaron y abandonaron el botín",
-   "url": "http://www.lanacion.com.py/pais/2026/12/17/delincuentes-robaron-celulares-por-mas-de-g-100-millones-pero-en-su-huida-chocaron-y-abandonaron-el-botin/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Confirman el reemplazo del 90 % del techo durante la restauración de la Catedral San Blas",
-   "url": "http://www.lanacion.com.py/pais/2026/12/17/confirman-el-reemplazo-del-90-del-techo-durante-la-restauracion-de-la-catedral-san-blas/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-17",
-   "lugares": [
-    "Itaipú"
    ]
   }
  ]
