@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-20T19:24:35Z",
+ "obtenido": "2026-12-21T00:30:51Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
@@ -14,12 +14,12 @@
   {
    "nombre": "SMN (Argentina)",
    "ok": true,
-   "avisos_en_el_corredor": 1
+   "avisos_en_el_corredor": 0
   },
   {
    "nombre": "GDACS",
    "ok": true,
-   "avisos_en_el_corredor": 4
+   "avisos_en_el_corredor": 3
   }
  ],
  "avisos": [
@@ -69,36 +69,6 @@
    ],
    "riesgos": "",
    "id": "dmh-vigente"
-  },
-  {
-   "fuente": "Servicio Meteorológico Nacional (Argentina)",
-   "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "severidad": "",
-   "color": "",
-   "inicio": "2026-12-20 15:47",
-   "fin": "",
-   "lugares": [
-    "ENTRE RIOS: Federal - La Paz - S. J. de Feliciano."
-   ],
-   "riesgos": "",
-   "id": "smn-5159"
-  },
-  {
-   "fuente": "GDACS (ONU y Comisión Europea)",
-   "pais": "",
-   "fenomeno": "Green flood alert in Paraguay",
-   "severidad": "",
-   "color": "",
-   "inicio": "",
-   "fin": "",
-   "lugares": [
-    "-26.83, -55.83"
-   ],
-   "riesgos": "",
-   "id": "gdacs-&amp;eventid=1104323",
-   "lat": -26.833333,
-   "lon": -55.833333
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
