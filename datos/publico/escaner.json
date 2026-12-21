@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-21T14:57:45Z",
+ "obtenido": "2026-12-21T22:36:11Z",
  "dias": 14,
  "fuentes": [
   {
@@ -7,14 +7,14 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 10,
+   "items": 15,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -55,14 +55,14 @@
    "url": "https://www.perfil.com/feed",
    "ok": true,
    "items": 50,
-   "candidatos": 3,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 90,
+   "items": 85,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -95,24 +95,25 @@
    "url": "https://www.elnacional.com.py/feed/",
    "ok": true,
    "items": 65,
-   "candidatos": 3,
+   "candidatos": 4,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.py",
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/category/pais/?outputType=xml",
    "ok": true,
-   "items": 44,
-   "candidatos": 8,
+   "items": 60,
+   "candidatos": 11,
    "fallos_seguidos": 0
   },
   {
    "dominio": "ip.gov.py",
    "url": "https://www.ip.gov.py/ip/feed/",
-   "ok": true,
-   "items": 10,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "<urlopen error timed out>",
+   "fallos_seguidos": 1
   },
   {
    "dominio": "agenciabrasil.ebc.com.br",
@@ -141,18 +142,20 @@
   {
    "dominio": "annp.gov.py",
    "url": "https://annp.gov.py/?feed=rss2",
-   "ok": true,
-   "items": 10,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "<urlopen error timed out>",
+   "fallos_seguidos": 1
   },
   {
    "dominio": "armadaparaguaya.mil.py",
    "url": "https://armadaparaguaya.mil.py/feed",
-   "ok": true,
-   "items": 10,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "<urlopen error timed out>",
+   "fallos_seguidos": 1
   },
   {
    "dominio": "pagina12.com.ar",
@@ -174,25 +177,27 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 298,
+   "items": 319,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "senad.gov.py",
    "url": "https://senad.gov.py/feed",
-   "ok": true,
-   "items": 10,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "<urlopen error timed out>",
+   "fallos_seguidos": 1
   },
   {
    "dominio": "policianacional.gov.py",
    "url": "https://www.policianacional.gov.py/feed/",
-   "ok": true,
-   "items": 5,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "<urlopen error timed out>",
+   "fallos_seguidos": 1
   },
   {
    "dominio": "campograndenews.com.br",
@@ -263,7 +268,7 @@
    "url": "https://www.clarin.com/rss/policiales/",
    "ok": true,
    "items": 10,
-   "candidatos": 1,
+   "candidatos": 3,
    "fallos_seguidos": 0
   },
   {
@@ -301,14 +306,53 @@
   {
    "dominio": "pantanalnews.com.br",
    "url": "https://pantanalnews.com.br/feed/",
-   "ok": true,
-   "items": 10,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "HTTP Error 415: Unsupported Media Type",
+   "fallos_seguidos": 1
   }
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "LN PM: edición del 21 de diciembre",
+   "url": "http://www.lanacion.com.py/tapa-lnpm/2026/12/21/ln-pm-edicion-del-21-de-diciembre/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-21",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ],
+    [
+     "estado",
+     "Operativo de una fuerza del Estado"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 6,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/tapa-lnpm/2026/12/21/ln-pm-edicion-del-21-de-diciembre/"
+    }
+   ],
+   "id": "1af7093f23",
+   "verificado": true
+  },
   {
    "titulo": "Río Paraguay: seis localidades, en nivel de desastre por la crecida",
    "url": "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/21/rio-paraguay-seis-localidades-en-nivel-de-desastre-por-la-crecida/",
@@ -626,6 +670,279 @@
    "verificado": true
   },
   {
+   "titulo": "Piden asueto judicial y suspensión de plazos procesales en Concepción ante la crecida del río Paraguay",
+   "url": "http://www.lanacion.com.py/judiciales/2026/12/21/piden-asueto-judicial-y-suspension-de-plazos-procesales-en-concepcion-ante-la-crecida-del-rio-paraguay/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-21",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Concepción"
+   ],
+   "ubicacion": [
+    -23.4,
+    -57.43
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/judiciales/2026/12/21/piden-asueto-judicial-y-suspension-de-plazos-procesales-en-concepcion-ante-la-crecida-del-rio-paraguay/"
+    }
+   ],
+   "id": "87a078b95b",
+   "verificado": true
+  },
+  {
+   "titulo": "Crecida río Paraguay: el agua está a un metro de la berma de Cateura y exigen construcción de muro",
+   "url": "http://www.lanacion.com.py/pais/2026/12/21/crecida-rio-paraguay-el-agua-esta-a-un-metro-de-la-berma-de-cateura-y-exigen-construccion-de-muro/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-21",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais/2026/12/21/crecida-rio-paraguay-el-agua-esta-a-un-metro-de-la-berma-de-cateura-y-exigen-construccion-de-muro/"
+    }
+   ],
+   "id": "837e06375f",
+   "verificado": true
+  },
+  {
+   "titulo": "Río Paraguay: cinco siglos de inundaciones y un récord histórico en riesgo",
+   "url": "http://www.lanacion.com.py/pais/2026/12/21/rio-paraguay-cinco-siglos-de-inundaciones-y-un-record-historico-en-riesgo/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-21",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción",
+    "Concepción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais/2026/12/21/rio-paraguay-cinco-siglos-de-inundaciones-y-un-record-historico-en-riesgo/"
+    }
+   ],
+   "id": "b171aeee8a",
+   "verificado": true
+  },
+  {
+   "titulo": "Gobierno da prioridad a Concepción y San Pedro para asistencia",
+   "url": "http://www.lanacion.com.py/politica/2026/12/21/gobierno-da-prioridad-a-concepcion-y-san-pedro-para-asistencia/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-21",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Concepción"
+   ],
+   "ubicacion": [
+    -23.4,
+    -57.43
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/politica/2026/12/21/gobierno-da-prioridad-a-concepcion-y-san-pedro-para-asistencia/"
+    }
+   ],
+   "id": "32b387e149",
+   "verificado": true
+  },
+  {
+   "titulo": "El río Paraná superó los 8 metros en Corrientes y seguirá creciendo",
+   "url": "https://www.diarioepoca.com/1398162-el-rio-parana-supero-los-8-metros-en-corrientes-y-seguira-creciendo?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "clase": "prensa",
+   "fecha": "2026-12-21",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Corrientes"
+   ],
+   "ubicacion": [
+    -27.47,
+    -58.83
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "diarioepoca.com",
+     "clase": "prensa",
+     "url": "https://www.diarioepoca.com/1398162-el-rio-parana-supero-los-8-metros-en-corrientes-y-seguira-creciendo?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed"
+    }
+   ],
+   "id": "cf58f99b29",
+   "verificado": false
+  },
+  {
+   "titulo": "ANNP declara emergencia ante inundación de su oficina y anuncia cifra récord del río Paraguay en Asunción",
+   "url": "https://www.abc.com.py/nacionales/2026/12/21/annp-declara-emergencia-ante-inundacion-de-su-oficina-y-anuncia-cifra-record-del-rio-paraguay-en-asuncion/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-21",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/nacionales/2026/12/21/annp-declara-emergencia-ante-inundacion-de-su-oficina-y-anuncia-cifra-record-del-rio-paraguay-en-asuncion/"
+    }
+   ],
+   "id": "179bfc162a",
+   "verificado": true
+  },
+  {
+   "titulo": "Fatal pelea por un pantalón en Berisso: mataron a un futbolista de 17 años de un golpe en la cabeza",
+   "url": "https://www.clarin.com/policiales/fatal-pelea-pantalon-berisso-mataron-futbolista-17-anos-golpe-cabeza_0_uBvxZ8g7e3.html",
+   "dominio": "clarin.com",
+   "clase": "prensa",
+   "fecha": "2026-12-21",
+   "tipos": [
+    [
+     "detencion",
+     "Detención u operativo contra el crimen organizado"
+    ]
+   ],
+   "lugares": [
+    "Santa Fe"
+   ],
+   "ubicacion": [
+    -31.63,
+    -60.7
+   ],
+   "zona": "z3",
+   "cantidad": null,
+   "puntaje": 4,
+   "rio": false,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "clarin.com",
+     "clase": "prensa",
+     "url": "https://www.clarin.com/policiales/fatal-pelea-pantalon-berisso-mataron-futbolista-17-anos-golpe-cabeza_0_uBvxZ8g7e3.html"
+    }
+   ],
+   "id": "aec8bfa2b6",
+   "verificado": true
+  },
+  {
+   "titulo": "\"La Patrona\", el capo narco de Rosario que se encomendaba a Harry Potter y cayó en un kiosco de Almagro",
+   "url": "https://www.clarin.com/policiales/matias-gazzani-capo-narco-encomendaba-san-muerte-gauchito-gil-san-jorge-harry-potter_0_w3xwBFL3Bp.html",
+   "dominio": "clarin.com",
+   "clase": "prensa",
+   "fecha": "2026-12-21",
+   "tipos": [
+    [
+     "detencion",
+     "Detención u operativo contra el crimen organizado"
+    ]
+   ],
+   "lugares": [
+    "Rosario"
+   ],
+   "ubicacion": [
+    -32.95,
+    -60.65
+   ],
+   "zona": "z2",
+   "cantidad": null,
+   "puntaje": 4,
+   "rio": false,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "clarin.com",
+     "clase": "prensa",
+     "url": "https://www.clarin.com/policiales/matias-gazzani-capo-narco-encomendaba-san-muerte-gauchito-gil-san-jorge-harry-potter_0_w3xwBFL3Bp.html"
+    }
+   ],
+   "id": "a4b466936f",
+   "verificado": true
+  },
+  {
    "titulo": "Conocer el río",
    "url": "http://www.lanacion.com.py/columnistas/2026/12/21/conocer-el-rio/",
    "dominio": "lanacion.com.py",
@@ -769,6 +1086,209 @@
    ],
    "id": "1abf877712",
    "verificado": false
+  },
+  {
+   "titulo": "Inundaciones afectan a 160.000 personas y ponen en alerta a varias ciudades",
+   "url": "http://www.lanacion.com.py/politica/2026/12/21/inundaciones-afectan-a-160000-personas-y-ponen-en-alerta-a-varias-ciudades/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-21",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/politica/2026/12/21/inundaciones-afectan-a-160000-personas-y-ponen-en-alerta-a-varias-ciudades/"
+    }
+   ],
+   "id": "e76d111e54",
+   "verificado": true
+  },
+  {
+   "titulo": "Equipo de emergencia se traslada al norte para reforzar asistencia a damnificados por crecida",
+   "url": "http://www.lanacion.com.py/politica/2026/12/21/equipo-de-emergencia-se-traslada-al-norte-para-reforzar-asistencia-a-damnificados-por-crecida/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-21",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/politica/2026/12/21/equipo-de-emergencia-se-traslada-al-norte-para-reforzar-asistencia-a-damnificados-por-crecida/"
+    }
+   ],
+   "id": "bc36f2cf06",
+   "verificado": true
+  },
+  {
+   "titulo": "Río Paraguay supera umbrales de desastre y proyecta subas críticas hasta el 28 de diciembre",
+   "url": "http://www.lanacion.com.py/pais/2026/12/21/rio-paraguay-supera-umbrales-de-desastre-y-proyecta-subas-criticas-hasta-el-28-de-diciembre/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-21",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais/2026/12/21/rio-paraguay-supera-umbrales-de-desastre-y-proyecta-subas-criticas-hasta-el-28-de-diciembre/"
+    }
+   ],
+   "id": "f38d389899",
+   "verificado": true
+  },
+  {
+   "titulo": "Más de 6.000 personas dependen de ollas populares tras la crecida del río Paraguay",
+   "url": "http://www.lanacion.com.py/pais/2026/12/21/mas-de-6000-personas-dependen-de-ollas-populares-tras-la-crecida-del-rio-paraguay/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-21",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais/2026/12/21/mas-de-6000-personas-dependen-de-ollas-populares-tras-la-crecida-del-rio-paraguay/"
+    }
+   ],
+   "id": "d805a6c3d9",
+   "verificado": true
+  },
+  {
+   "titulo": "El río Paraguay amenaza al Palacio de López e inunda la Biblioteca del Congreso",
+   "url": "https://elnacional.com.py/politica/el-rio-paraguay-amenaza-palacio-lopez-e-inunda-biblioteca-congreso-n117117",
+   "dominio": "elnacional.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-21",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "elnacional.com.py",
+     "clase": "prensa",
+     "url": "https://elnacional.com.py/politica/el-rio-paraguay-amenaza-palacio-lopez-e-inunda-biblioteca-congreso-n117117"
+    }
+   ],
+   "id": "0ad859b9c9",
+   "verificado": true
+  },
+  {
+   "titulo": "Inundaciones golpean Antequera y organización solicita ayuda para asistir a familias afectadas",
+   "url": "https://elnacional.com.py/nacionales/inundaciones-golpean-antequera-organizacion-solicita-ayuda-asistir-familias-afectadas-n117089",
+   "dominio": "elnacional.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-21",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "elnacional.com.py",
+     "clase": "prensa",
+     "url": "https://elnacional.com.py/nacionales/inundaciones-golpean-antequera-organizacion-solicita-ayuda-asistir-familias-afectadas-n117089"
+    }
+   ],
+   "id": "cfe9179594",
+   "verificado": true
+  },
+  {
+   "titulo": "Crecida del río Paraguay: prevén picos superiores a los de 1983 en todas las ciudades",
+   "url": "https://www.abc.com.py/nacionales/2026/12/21/crecida-del-rio-paraguay-preven-picos-superiores-a-los-de-1983-en-todas-las-ciudades/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-21",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/nacionales/2026/12/21/crecida-del-rio-paraguay-preven-picos-superiores-a-los-de-1983-en-todas-las-ciudades/"
+    }
+   ],
+   "id": "64d87981d9",
+   "verificado": true
   },
   {
    "titulo": "Emblemático buque de la Armada lleva ayuda a familias de Alberdi",
@@ -5296,35 +5816,6 @@
    "verificado": true
   },
   {
-   "titulo": "LN PM: edición del 11 de diciembre",
-   "url": "http://www.lanacion.com.py/tapa-lnpm/2026/12/11/ln-pm-edicion-del-11-de-diciembre/",
-   "dominio": "lanacion.com.py",
-   "clase": "prensa",
-   "fecha": "2026-12-11",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "lanacion.com.py",
-     "clase": "prensa",
-     "url": "http://www.lanacion.com.py/tapa-lnpm/2026/12/11/ln-pm-edicion-del-11-de-diciembre/"
-    }
-   ],
-   "id": "4201c9e95a",
-   "verificado": true
-  },
-  {
    "titulo": "Presidente de la ANR dona colchones y frazadas para damnificados",
    "url": "http://www.lanacion.com.py/politica/2026/12/11/presidente-de-la-anr-dona-colchones-y-frazadas-para-damnificados/",
    "dominio": "lanacion.com.py",
@@ -6032,8 +6523,24 @@
  ],
  "sin_tipo": [
   {
-   "titulo": "AUDIO: Río Paraguay llega a 8,5 metros en Asunción",
-   "url": "https://www.abc.com.py/730am/la-primera-manana/2026/12/21/audio-rio-paraguay-llega-a-85-metros-en-asuncion/",
+   "titulo": "Familias de Villa del Rosario abandonan sus casas por el desborde del río Paraguay",
+   "url": "https://www.abc.com.py/clima/2026/12/21/familias-de-villa-del-rosario-abandonan-sus-casas-por-el-desborde-del-rio-paraguay/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-21",
+   "lugares": []
+  },
+  {
+   "titulo": "Cierre de Puerto Falcón: estas son las medidas de la DNIT para el comercio exterior",
+   "url": "https://www.abc.com.py/economia/2026/12/21/cierre-de-puerto-falcon-estas-son-las-medidas-de-la-dnit-para-el-comercio-exterior/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Puerto Falcón"
+   ]
+  },
+  {
+   "titulo": "Río Paraguay amenaza con llegar a 9,95 metros y obligaría a reubicar a 15.000 personas en Asunción",
+   "url": "https://www.abc.com.py/nacionales/2026/12/21/rio-paraguay-amenaza-con-llegar-a-995-metros-y-obligaria-a-reubicar-a-15000-personas-en-asuncion/",
    "dominio": "abc.com.py",
    "fecha": "2026-12-21",
    "lugares": [
@@ -6041,14 +6548,38 @@
    ]
   },
   {
-   "titulo": "Río Paraguay llega a 9,10 metros y cierran el cruce fronterizo Alberdi-Formosa",
-   "url": "https://www.abc.com.py/clima/2026/12/21/rio-paraguay-llega-a-910-metros-y-cierran-el-cruce-fronterizo-alberdi-formosa/",
-   "dominio": "abc.com.py",
+   "titulo": "Salud refuerza la asistencia sanitaria con embarcaciones en zonas inundadas de Ñeembucú",
+   "url": "http://www.lanacion.com.py/pais/2026/12/21/salud-refuerza-la-asistencia-sanitaria-con-embarcaciones-en-zonas-inundadas-de-neembucu/",
+   "dominio": "lanacion.com.py",
    "fecha": "2026-12-21",
    "lugares": [
-    "Alberdi",
-    "Formosa"
+    "Pilar"
    ]
+  },
+  {
+   "titulo": "Brasileño con tobillera electrónica vuelve a ser aprehendido en Ciudad del Este",
+   "url": "http://www.lanacion.com.py/pais/2026/12/21/brasileno-con-tobillera-electronica-vuelve-a-ser-aprehendido-en-ciudad-del-este/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Ciudad del Este"
+   ]
+  },
+  {
+   "titulo": "El río Paraguay podría alcanzar los 10 metros en Asunción, afirmó especialista",
+   "url": "http://www.lanacion.com.py/pais/2026/12/21/el-rio-paraguay-podria-alcanzar-los-10-metros-en-asuncion-afirmo-especialista/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Cinco puertos superan sus máximos históricos por las lluvias extremas, informa la DMH",
+   "url": "http://www.lanacion.com.py/pais/2026/12/21/cinco-puertos-superan-sus-maximos-historicos-por-las-lluvias-extremas-informa-la-dmh/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-21",
+   "lugares": []
   },
   {
    "titulo": "Policía queda grave tras choque en Presidente Franco; conductor ebrio fue detenido",
@@ -6075,6 +6606,136 @@
    "fecha": "2026-12-21",
    "lugares": [
     "Concepción"
+   ]
+  },
+  {
+   "titulo": "Rio Dourados encobre 2 quilômetros da BR-463 e inunda condomínio rural",
+   "url": "https://www.campograndenews.com.br/cidades/interior/rio-dourados-encobre-2-quilometros-da-br-463-e-inunda-condominio-rural",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Com três rodovias bloqueadas, Ponta Porã beira o isolamento",
+   "url": "https://correiodoestado.com.br/cidades/2026/12/21/com-tres-rodovias-bloqueadas-ponta-pora-beira-o-isolamento.html",
+   "dominio": "correiodoestado.com.br",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Ponta Porã",
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "Filhote de uma das maiores aves de rapina do mundo é resgatado no Acre e viaja mais de 2 mil km para reabilitação no Paraná",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/21/filhote-viaja-reabilitacao-no-parana.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Foz do Iguaçu",
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Homem segue mulher a caminho do trabalho, pratica importunação sexual e a agride em Foz do Iguaçu",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/21/homem-segue-mulher-pratica-importunacao-sexual-preso-parana.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Itaipú",
+    "Santa Terezinha de Itaipu"
+   ]
+  },
+  {
+   "titulo": "Tras reiterados reclamos de Misiones, se comenzó a agilizar el paso entre Iguazú y Foz",
+   "url": "https://www.misionesopina.com.ar/tras-reiterados-reclamos-de-misiones-se-comenzo-a-agilizar-el-paso-entre-iguazu-y-foz/",
+   "dominio": "misionesopina.com.ar",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Foz do Iguaçu",
+    "Puerto Iguazú"
+   ]
+  },
+  {
+   "titulo": "Misiones renueva la flota policial con 170 móviles y se crea la División Yaguareté",
+   "url": "https://www.primeraedicion.com.ar/nota/101171077/misiones-170-moviles-policiales-division-yaguarete/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Cuatro localidades de Misiones con mesas solidarias para las fiestas",
+   "url": "https://www.primeraedicion.com.ar/nota/101171067/cuatro-localidades-de-misiones-con-mesas-solidarias-para-las-fiestas/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Buscan a una adolescente que está desaparecida desde el viernes",
+   "url": "https://www.diarioepoca.com/1398160-buscan-a-una-adolescente-que-esta-desaparecida-desde-el-viernes?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "Puerto Antequera: El río Paraguay alcanzó 8,57 m y la ciudad se rinde ante la naturaleza",
+   "url": "https://www.abc.com.py/clima/2026/12/21/puerto-antequera-el-rio-paraguay-alcanzo-857-m-y-la-ciudad-se-rinde-ante-la-naturaleza/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-21",
+   "lugares": []
+  },
+  {
+   "titulo": "Río Paraguay llega a 9,10 metros y cierran el cruce fronterizo Alberdi-Formosa",
+   "url": "https://www.abc.com.py/clima/2026/12/21/rio-paraguay-llega-a-910-metros-y-cierran-el-cruce-fronterizo-alberdi-formosa/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Alberdi",
+    "Formosa"
+   ]
+  },
+  {
+   "titulo": "Itaipú 2027: la millonaria decisión que deberá tomar el Gobierno sobre los gastos sociales",
+   "url": "https://www.abc.com.py/economia/2026/12/21/itaipu-2027-la-millonaria-decision-que-debera-tomar-el-gobierno-sobre-los-gastos-sociales/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Com água sobre a ponte, PRF volta a interditar trecho da BR-463 entre Dourados e Ponta Porã",
+   "url": "https://www.douradosnews.com.br/dourados/2026/12/21/com-agua-sobre-a-ponte-prf-interdita-trecho-da-br-463-entre-dourados-e-ponta-pora.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Ponta Porã",
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "AUDIO: Río Paraguay llega a 8,5 metros en Asunción",
+   "url": "https://www.abc.com.py/730am/la-primera-manana/2026/12/21/audio-rio-paraguay-llega-a-85-metros-en-asuncion/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Asunción"
    ]
   },
   {
@@ -6120,16 +6781,6 @@
    "fecha": "2026-12-21",
    "lugares": [
     "Dourados"
-   ]
-  },
-  {
-   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-21",
-   "lugares": [
-    "Itaipú",
-    "Santa Terezinha de Itaipu"
    ]
   },
   {
@@ -6185,15 +6836,6 @@
    "fecha": "2026-12-21",
    "lugares": [
     "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Itaipú 2027: la millonaria decisión que deberá tomar el Gobierno sobre los gastos sociales",
-   "url": "https://www.abc.com.py/economia/2026/12/21/itaipu-2027-la-millonaria-decision-que-debera-tomar-el-gobierno-sobre-los-gastos-sociales/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-21",
-   "lugares": [
-    "Itaipú"
    ]
   },
   {
@@ -6566,6 +7208,15 @@
    ]
   },
   {
+   "titulo": "Prófugo desde 2024, cayó en Almagro el narco rosarino más buscado: ofrecían 70 millones de pesos de recompensa",
+   "url": "https://www.clarin.com/policiales/profugo-2024-cayo-almagro-narco-rosarino-buscado-ofrecian-10-millones-pesos-recompensa_0_B9YMbrVZUn.html",
+   "dominio": "clarin.com",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Santa Fe"
+   ]
+  },
+  {
    "titulo": "Tras el temporal, el río Paraguay llega a 8,07 metros y mantiene en alerta a zonas ribereñas",
    "url": "http://www.lanacion.com.py/pais/2026/12/19/tras-el-temporal-el-rio-paraguay-llega-a-807-metros-y-mantiene-en-alerta-a-zonas-riberenas/",
    "dominio": "lanacion.com.py",
@@ -6579,15 +7230,6 @@
    "fecha": "2026-12-19",
    "lugares": [
     "Villa Hayes"
-   ]
-  },
-  {
-   "titulo": "Prófugo desde 2024, cayó en Almagro el narco rosarino más buscado: ofrecían 70 millones de pesos de recompensa",
-   "url": "https://www.clarin.com/policiales/profugo-2024-cayo-almagro-narco-rosarino-buscado-ofrecian-10-millones-pesos-recompensa_0_B9YMbrVZUn.html",
-   "dominio": "clarin.com",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Santa Fe"
    ]
   },
   {
@@ -6941,152 +7583,6 @@
    "fecha": "2026-12-19",
    "lugares": [
     "Posadas"
-   ]
-  },
-  {
-   "titulo": "Dos de cada tres comercios de Iguazú cierran el 2026 con balance negativo",
-   "url": "https://www.primeraedicion.com.ar/nota/101170566/dos-de-cada-tres-comercios-de-iguazu-cierran-el-2026-con-balance-negativo/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Puerto Iguazú"
-   ]
-  },
-  {
-   "titulo": "Villa Blosset cumple 122 años",
-   "url": "https://www.primeraedicion.com.ar/nota/100955576/aniversario-villa-blosset/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-19",
-   "lugares": []
-  },
-  {
-   "titulo": "JP Valdés confirmó el traspaso del Puerto de Corrientes a la Provincia",
-   "url": "https://www.diarioepoca.com/1398020-jp-valdes-confirmo-el-traspaso-del-puerto-de-corrientes-a-la-provincia?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "AUDIO: Esto es lo que ganaría la ANDE si Itaipú baja la tarifa al mínimo, según Fabián Cáceres",
-   "url": "https://www.abc.com.py/730am/periodisticamente/2026/12/18/audio-esto-es-lo-que-ganaria-la-ande-si-itaipu-baja-la-tarifa-al-minimo-segun-fabian-caceres/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Rota Bioceânica: Orçamento 2027 prevê R$ 76,45 milhões para a BR-267",
-   "url": "https://acritica.net/economia/rota-bioceanica-orcamento-2027-br-267-76-milhoes-dnit-bataguassu-porto-murtinho/",
-   "dominio": "acritica.net",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Porto Murtinho"
-   ]
-  },
-  {
-   "titulo": "Paraguay tendrá USD 500 millones en gastos sociales si se mantiene la tarifa de Itaipú",
-   "url": "https://elnacional.com.py/politica/paraguay-tendra-usd-500-millones-gastos-sociales-mantiene-tarifa-itaipu-n116961",
-   "dominio": "elnacional.com.py",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Bomba tóxica amenaza al Río Paraguay",
-   "url": "https://elnacional.com.py/nacionales/bomba-toxica-amenaza-rio-paraguay-n116936",
-   "dominio": "elnacional.com.py",
-   "fecha": "2026-12-18",
-   "lugares": []
-  },
-  {
-   "titulo": "Caso secuestro: tres imputados, dos detenidos y un prófugo con pedido fiscal de rebeldía",
-   "url": "http://www.lanacion.com.py/pais/2026/12/18/caso-secuestro-tres-imputados-dos-detenidos-y-un-profugo-con-pedido-fiscal-de-rebeldia/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Alto Paraná"
-   ]
-  },
-  {
-   "titulo": "CDE: hallan tobillera electrónica brasileña cortada",
-   "url": "http://www.lanacion.com.py/pais/2026/12/18/cde-hallan-tobillera-electronica-brasilena-cortada/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Ciudad del Este"
-   ]
-  },
-  {
-   "titulo": "Fiscal general recoge necesidades de las sedes fiscales de Alto Paraná y anuncia medidas de apoyo",
-   "url": "http://www.lanacion.com.py/pais/2026/12/18/fiscal-general-recoge-necesidades-de-las-sedes-fiscales-de-alto-parana-y-anuncia-medidas-de-apoyo/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Alto Paraná"
-   ]
-  },
-  {
-   "titulo": "Policía fallece tras sufrir una descompensación mientras trasladaba víveres en Canindeyú",
-   "url": "http://www.lanacion.com.py/pais/2026/12/18/policia-fallece-tras-sufrir-una-descompensacion-mientras-trasladaba-viveres-en-canindeyu/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Canindeyú"
-   ]
-  },
-  {
-   "titulo": "Esto es lo que ganaría la ANDE si Itaipú baja la tarifa al mínimo, según Fabián Cáceres",
-   "url": "https://www.abc.com.py/economia/2026/12/18/esto-es-lo-que-ganaria-la-ande-si-itaipu-baja-la-tarifa-al-minimo-segun-fabian-caceres/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Itaipú: Alliana no busca progreso y se entregará al Brasil por gastos sociales, afirma senadora Martínez",
-   "url": "https://www.abc.com.py/politica/2026/12/18/itaipu-alliana-no-busca-progreso-y-se-entregara-al-brasil-por-gastos-sociales-afirma-senadora-martinez/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Río Paraná superó la marca crítica por 2,02 metros y refuerzan asistencia a familias damnificadas",
-   "url": "http://www.lanacion.com.py/pais/2026/12/17/rio-parana-supero-la-marca-critica-por-202-metros-y-refuerzan-asistencia-a-familias-damnificadas/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-18",
-   "lugares": []
-  },
-  {
-   "titulo": "Prisión perpetua para los policías que fueron a detener a un hombre y terminaron matándolo",
-   "url": "https://www.clarin.com/policiales/juicio-policias-atropellar-hombre-detener-termino-muerto-conoce-fallo_0_dSbk6HuYkt.html",
-   "dominio": "clarin.com",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Corrientes",
-    "Goya"
-   ]
-  },
-  {
-   "titulo": "Rio Paraná sobe e alaga ponto turístico da 3ª maior cidade de MS",
-   "url": "https://correiodoestado.com.br/cidades/2026/12/18/rio-parana-sobe-e-alaga-ponto-turistico-da-3a-maior-cidade-de-ms.html",
-   "dominio": "correiodoestado.com.br",
-   "fecha": "2026-12-18",
-   "lugares": []
-  },
-  {
-   "titulo": "Rio Dourados transborda, interdita BR-163 e amplia bloqueios em rodovias de MS",
-   "url": "https://www.pontaporainforma.com.br/rio-dourados-transborda/",
-   "dominio": "pontaporainforma.com.br",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Dourados"
    ]
   }
  ]
