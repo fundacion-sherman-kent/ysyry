@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-20T21:29:09Z",
+ "obtenido": "2026-12-21T05:22:15Z",
  "dias": 14,
  "fuentes": [
   {
@@ -7,14 +7,14 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 14,
+   "items": 11,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 6,
+   "candidatos": 10,
    "fallos_seguidos": 0
   },
   {
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 90,
+   "items": 93,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -102,7 +102,7 @@
    "dominio": "lanacion.com.py",
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/category/pais/?outputType=xml",
    "ok": true,
-   "items": 42,
+   "items": 40,
    "candidatos": 6,
    "fallos_seguidos": 0
   },
@@ -174,7 +174,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 361,
+   "items": 343,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -229,18 +229,17 @@
   {
    "dominio": "misionesopina.com.ar",
    "url": "https://misionesopina.com.ar/feed/",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 10,
    "candidatos": 0,
-   "error": "<urlopen error [Errno -2] Name or service not known>",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 0
   },
   {
    "dominio": "primeraedicion.com.ar",
    "url": "https://www.primeraedicion.com.ar/feed/",
    "ok": true,
    "items": 20,
-   "candidatos": 2,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -302,14 +301,114 @@
   {
    "dominio": "pantanalnews.com.br",
    "url": "https://pantanalnews.com.br/feed/",
-   "ok": true,
-   "items": 10,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "HTTP Error 415: Unsupported Media Type",
+   "fallos_seguidos": 1
   }
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "Río Paraguay: seis localidades, en nivel de desastre por la crecida",
+   "url": "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/21/rio-paraguay-seis-localidades-en-nivel-de-desastre-por-la-crecida/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-21",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Villeta",
+    "Asunción",
+    "Concepción"
+   ],
+   "ubicacion": [
+    -25.51,
+    -57.56
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/21/rio-paraguay-seis-localidades-en-nivel-de-desastre-por-la-crecida/"
+    }
+   ],
+   "id": "6771673ed3",
+   "verificado": true
+  },
+  {
+   "titulo": "Asunción, a menos de 70 cm de alcanzar la inundación del 83",
+   "url": "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/21/asuncion-a-menos-de-70-cm-de-alcanzar-la-inundacion-del-83/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-21",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/21/asuncion-a-menos-de-70-cm-de-alcanzar-la-inundacion-del-83/"
+    }
+   ],
+   "id": "543ada5b94",
+   "verificado": true
+  },
+  {
+   "titulo": "Conocer el río",
+   "url": "http://www.lanacion.com.py/columnistas/2026/12/21/conocer-el-rio/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-21",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/columnistas/2026/12/21/conocer-el-rio/"
+    }
+   ],
+   "id": "50f8c1cc5b",
+   "verificado": true
+  },
   {
    "titulo": "Emblemático buque de la Armada lleva ayuda a familias de Alberdi",
    "url": "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/20/emblematico-buque-de-la-armada-lleva-ayuda-a-familias-de-alberdi/",
@@ -656,6 +755,75 @@
     }
    ],
    "id": "6391b499d9",
+   "verificado": true
+  },
+  {
+   "titulo": "Reportan largas filas de vehículos, incidentes y cierre temporal en Puerto Falcón por inundaciones",
+   "url": "http://www.lanacion.com.py/pais/2026/12/20/reportan-largas-filas-de-vehiculos-incidentes-y-cierre-temporal-en-puerto-falcon-por-inundaciones/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-20",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Clorinda",
+    "Puerto Falcón"
+   ],
+   "ubicacion": [
+    -25.29,
+    -57.72
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais/2026/12/20/reportan-largas-filas-de-vehiculos-incidentes-y-cierre-temporal-en-puerto-falcon-por-inundaciones/"
+    }
+   ],
+   "id": "57f0c963a7",
+   "verificado": true
+  },
+  {
+   "titulo": "El río Paraguay está cerca de superar el récord de 9 metros y se halla en categoría de desastre",
+   "url": "http://www.lanacion.com.py/pais/2026/12/20/el-rio-paraguay-esta-cerca-de-superar-el-record-de-9-metros-y-se-halla-en-categoria-de-desastre/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-20",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais/2026/12/20/el-rio-paraguay-esta-cerca-de-superar-el-record-de-9-metros-y-se-halla-en-categoria-de-desastre/"
+    }
+   ],
+   "id": "85fee288fd",
    "verificado": true
   },
   {
@@ -5499,50 +5667,68 @@
    ],
    "id": "a79f3e6f0e",
    "verificado": true
-  },
-  {
-   "titulo": "De Paraguay al conurbano: una encomienda con 73 celulares destapó una red de contrabando que movió 37 toneladas",
-   "url": "https://www.infobae.com/sociedad/policiales/2026/12/06/de-paraguay-al-conurbano-una-encomienda-con-73-celulares-destapo-una-red-de-contrabando-que-movio-37-toneladas/",
-   "dominio": "infobae.com",
-   "clase": "prensa",
-   "fecha": "2026-12-06",
-   "tipos": [
-    [
-     "detencion",
-     "Detención u operativo contra el crimen organizado"
-    ]
-   ],
-   "lugares": [
-    "Puerto Iguazú"
-   ],
-   "ubicacion": [
-    -25.6,
-    -54.57
-   ],
-   "zona": "z4",
-   "cantidad": {
-    "valor": 37.0,
-    "unidad": "toneladas"
-   },
-   "puntaje": 5,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "infobae.com",
-     "clase": "prensa",
-     "url": "https://www.infobae.com/sociedad/policiales/2026/12/06/de-paraguay-al-conurbano-una-encomienda-con-73-celulares-destapo-una-red-de-contrabando-que-movio-37-toneladas/"
-    }
-   ],
-   "id": "6c91ec5e0f",
-   "verificado": true
   }
  ],
  "sin_tipo": [
   {
-   "titulo": "Río Paraguay alcanza la Costanera Norte y analizan reevacuar a familias",
-   "url": "https://www.abc.com.py/nacionales/2026/12/20/rio-paraguay-alcanza-la-costanera-norte-y-analizan-reevacuar-a-familias/",
+   "titulo": "Video: río Paraguay llega a 9,24 metros y se amplía zonas de evacuación en Concepción",
+   "url": "https://www.abc.com.py/nacionales/2026/12/21/video-rio-paraguay-llega-a-924-metros-y-se-amplia-zonas-de-evacuacion-en-concepcion/",
    "dominio": "abc.com.py",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Concepción"
+   ]
+  },
+  {
+   "titulo": "Motorista ilhado em caminhão é resgatado durante cheia do Rio Dourados",
+   "url": "https://www.campograndenews.com.br/cidades/interior/motorista-ilhado-em-caminhao-e-resgatado-durante-cheia-do-rio-dourados",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Itaipú",
+    "Santa Terezinha de Itaipu"
+   ]
+  },
+  {
+   "titulo": "Un adolescente fue demorado en Posadas tras vender elementos que robó de un polideportivo",
+   "url": "https://www.primeraedicion.com.ar/nota/101170952/adolescente-fue-demorado-tras-vender-elementos-robo-polideportivo/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "PF prende mulher com 37 frascos de medicamentos irregulares no Galeão",
+   "url": "https://acritica.net/noticias/pf-prende-mulher-com-37-frascos-de-medicamentos-irregulares-no-galeao/",
+   "dominio": "acritica.net",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "El río Paraná rompió el muro de contención en Paso de Patria y el agua avanza hacia zona urbana",
+   "url": "https://www.abc.com.py/nacionales/2026/12/20/el-rio-parana-rompio-el-muro-de-contencion-en-paso-de-patria-y-el-agua-avanza-hacia-zona-urbana/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-20",
+   "lugares": [
+    "Paso de Patria"
+   ]
+  },
+  {
+   "titulo": "Acceso a Puerto Paredón registra un avance del 86 % en Itapúa",
+   "url": "http://www.lanacion.com.py/negocios/2026/12/20/acceso-a-puerto-paredon-registra-un-avance-del-86-en-itapua/",
+   "dominio": "lanacion.com.py",
    "fecha": "2026-12-20",
    "lugares": []
   },
@@ -5556,20 +5742,6 @@
    ]
   },
   {
-   "titulo": "El río Paraguay llega a los 8,07 metros y mantiene en alerta a los bañados",
-   "url": "http://www.lanacion.com.py/pais/2026/12/20/el-rio-paraguay-llega-a-los-807-metros-y-mantiene-en-alerta-a-los-banados/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-20",
-   "lugares": []
-  },
-  {
-   "titulo": "Río Paraguay llega a 8,07 m y mantiene en alerta a bañados",
-   "url": "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/20/rio-paraguay-llega-a-807-m-y-mantiene-en-alerta-a-banados/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-20",
-   "lugares": []
-  },
-  {
    "titulo": "Río Paraguay supera muro de contención y avanza sobre Concepción",
    "url": "https://elnacional.com.py/nacionales/rio-paraguay-supera-muro-contencion-avanza-sobre-concepcion-n117061",
    "dominio": "elnacional.com.py",
@@ -5579,6 +5751,13 @@
    ]
   },
   {
+   "titulo": "El río Paraguay llega a los 8,07 metros y mantiene en alerta a los bañados",
+   "url": "http://www.lanacion.com.py/pais/2026/12/20/el-rio-paraguay-llega-a-los-807-metros-y-mantiene-en-alerta-a-los-banados/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-20",
+   "lugares": []
+  },
+  {
    "titulo": "Fechas para agendar de la temporada 2027 en el fútbol uruguayo",
    "url": "https://ladiaria.com.uy/deporte/articulo/2026/12/fechas-para-agendar-de-la-temporada-2027-en-el-futbol-uruguayo/",
    "dominio": "ladiaria.com.uy",
@@ -5586,13 +5765,11 @@
    "lugares": []
   },
   {
-   "titulo": "Chuva intensa alaga ruas e deixa barragem de usina em alerta em Ponta Porã",
-   "url": "https://www.campograndenews.com.br/cidades/interior/chuva-intensa-alaga-ruas-e-deixa-barragem-de-usina-em-alerta-em-ponta-pora",
+   "titulo": "Cheia do Rio Paraná obriga homem a deixar casa onde vive há três décadas",
+   "url": "https://www.campograndenews.com.br/cidades/interior/cheia-do-rio-parana-obriga-homem-a-deixar-casa-onde-vive-ha-tres-decadas",
    "dominio": "campograndenews.com.br",
    "fecha": "2026-12-20",
-   "lugares": [
-    "Ponta Porã"
-   ]
+   "lugares": []
   },
   {
    "titulo": "Ponta Porã tem ruas e rodovias interditadas depois de chuva de 161 mm",
@@ -5611,6 +5788,63 @@
    "fecha": "2026-12-20",
    "lugares": [
     "Porto Murtinho"
+   ]
+  },
+  {
+   "titulo": "Río Paraguay alcanza la Costanera Norte y analizan reevacuar a familias",
+   "url": "https://www.abc.com.py/nacionales/2026/12/20/rio-paraguay-alcanza-la-costanera-norte-y-analizan-reevacuar-a-familias/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-20",
+   "lugares": []
+  },
+  {
+   "titulo": "Concepción: río Paraguay inunda calles céntricas",
+   "url": "https://www.abc.com.py/nacionales/2026/12/20/concepcion-rio-paraguay-inunda-calles-centricas/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-20",
+   "lugares": [
+    "Concepción"
+   ]
+  },
+  {
+   "titulo": "Río Paraguay alcanza los 8,42 en Puerto Antequera: evacuación, resistencia y solidaridad en medio de la peor crisis de su historia",
+   "url": "https://www.abc.com.py/nacionales/2026/12/20/rio-paraguay-alcanza-los-842-en-puerto-antequera-evacuacion-resistencia-y-solidaridad-en-medio-de-la-peor-crisis-de-su-historia/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-20",
+   "lugares": []
+  },
+  {
+   "titulo": "Video: río Paraguay llega a a 9 metros en Concepción, supera el nivel muro de contención y piden evacuación",
+   "url": "https://www.abc.com.py/nacionales/2026/12/20/video-rio-paraguay-llega-a-a-9-metros-en-concepcion-supera-el-nivel-muro-de-contencion-y-piden-evacuacion/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-20",
+   "lugares": [
+    "Concepción"
+   ]
+  },
+  {
+   "titulo": "Cheia do rio Paraná inunda casa e mobiliza resgate de morador e animais em MS",
+   "url": "https://www.douradosnews.com.br/noticias/2026/12/20/cheia-do-rio-parana-inunda-casa-e-mobiliza-resgate-de-morador-e-animais-em-ms.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-20",
+   "lugares": [
+    "Mundo Novo"
+   ]
+  },
+  {
+   "titulo": "Río Paraguay llega a 8,07 m y mantiene en alerta a bañados",
+   "url": "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/20/rio-paraguay-llega-a-807-m-y-mantiene-en-alerta-a-banados/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-20",
+   "lugares": []
+  },
+  {
+   "titulo": "Chuva intensa alaga ruas e deixa barragem de usina em alerta em Ponta Porã",
+   "url": "https://www.campograndenews.com.br/cidades/interior/chuva-intensa-alaga-ruas-e-deixa-barragem-de-usina-em-alerta-em-ponta-pora",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-20",
+   "lugares": [
+    "Ponta Porã"
    ]
   },
   {
@@ -5675,40 +5909,6 @@
    "fecha": "2026-12-20",
    "lugares": [
     "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Concepción: río Paraguay inunda calles céntricas",
-   "url": "https://www.abc.com.py/nacionales/2026/12/20/concepcion-rio-paraguay-inunda-calles-centricas/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-20",
-   "lugares": [
-    "Concepción"
-   ]
-  },
-  {
-   "titulo": "Río Paraguay alcanza los 8,42 en Puerto Antequera: evacuación, resistencia y solidaridad en medio de la peor crisis de su historia",
-   "url": "https://www.abc.com.py/nacionales/2026/12/20/rio-paraguay-alcanza-los-842-en-puerto-antequera-evacuacion-resistencia-y-solidaridad-en-medio-de-la-peor-crisis-de-su-historia/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-20",
-   "lugares": []
-  },
-  {
-   "titulo": "Video: río Paraguay llega a a 9 metros en Concepción, supera el nivel muro de contención y piden evacuación",
-   "url": "https://www.abc.com.py/nacionales/2026/12/20/video-rio-paraguay-llega-a-a-9-metros-en-concepcion-supera-el-nivel-muro-de-contencion-y-piden-evacuacion/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-20",
-   "lugares": [
-    "Concepción"
-   ]
-  },
-  {
-   "titulo": "Cheia do rio Paraná inunda casa e mobiliza resgate de morador e animais em MS",
-   "url": "https://www.douradosnews.com.br/noticias/2026/12/20/cheia-do-rio-parana-inunda-casa-e-mobiliza-resgate-de-morador-e-animais-em-ms.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-20",
-   "lugares": [
-    "Mundo Novo"
    ]
   },
   {
@@ -5811,15 +6011,6 @@
    ]
   },
   {
-   "titulo": "PJC: Hallan sin vida a hombre arrastrado por raudal y su hijo sigue desaparecido",
-   "url": "http://www.lanacion.com.py/pais/2026/12/19/pjc-hallan-sin-vida-a-hombre-arrastrado-por-raudal-y-su-hijo-sigue-desaparecido/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Pedro Juan Caballero"
-   ]
-  },
-  {
    "titulo": "El río Paraguay llegó a los 8,07 metros en Asunción y subió 37 centímetros en 24 horas",
    "url": "https://elnacional.com.py/nacionales/el-rio-paraguay-llego-807-metros-asuncion-subio-37-centimetros-24-horas-n117005",
    "dominio": "elnacional.com.py",
@@ -5828,6 +6019,15 @@
     "Rosario",
     "Asunción",
     "Concepción"
+   ]
+  },
+  {
+   "titulo": "PJC: Hallan sin vida a hombre arrastrado por raudal y su hijo sigue desaparecido",
+   "url": "http://www.lanacion.com.py/pais/2026/12/19/pjc-hallan-sin-vida-a-hombre-arrastrado-por-raudal-y-su-hijo-sigue-desaparecido/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Pedro Juan Caballero"
    ]
   },
   {
@@ -5847,12 +6047,12 @@
    ]
   },
   {
-   "titulo": "Tornozeleira eletrônica de brasileiro é encontrada rompida no centro de cidade do Paraguai",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/19/tornozeleira-eletronica-encontrada-rompida.ghtml",
-   "dominio": "g1.globo.com",
+   "titulo": "Posadas: el Municipio y nueve concejales apelaron la suspensión del nuevo régimen electoral",
+   "url": "https://www.misionesopina.com.ar/posadas-el-municipio-y-nueve-concejales-apelaron-la-suspension-del-nuevo-regimen-electoral/",
+   "dominio": "misionesopina.com.ar",
    "fecha": "2026-12-19",
    "lugares": [
-    "Foz do Iguaçu"
+    "Posadas"
    ]
   },
   {
@@ -5919,6 +6119,15 @@
    ]
   },
   {
+   "titulo": "Tornozeleira eletrônica de brasileiro é encontrada rompida no centro de cidade do Paraguai",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/19/tornozeleira-eletronica-encontrada-rompida.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-19",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
    "titulo": "Río Paraguay sigue creciendo y hoy llegó al nivel de desastre en Asunción",
    "url": "https://www.abc.com.py/clima/2026/12/19/rio-paraguay-supero-hoy-los-8-metros-de-altura-en-asuncion-y-llega-al-nivel-de-desastre/",
    "dominio": "abc.com.py",
@@ -5934,15 +6143,6 @@
    "fecha": "2026-12-19",
    "lugares": [
     "Santa Fe"
-   ]
-  },
-  {
-   "titulo": "Posadas: el Municipio y nueve concejales apelaron la suspensión del nuevo régimen electoral",
-   "url": "https://www.misionesopina.com.ar/posadas-el-municipio-y-nueve-concejales-apelaron-la-suspension-del-nuevo-regimen-electoral/",
-   "dominio": "misionesopina.com.ar",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Posadas"
    ]
   },
   {
@@ -6520,76 +6720,6 @@
    "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/18/cheia-do-rio-apa-alaga-casas-e-quartel-da-pma-em-porto-murtinho.html",
    "dominio": "douradosnews.com.br",
    "fecha": "2026-12-18",
-   "lugares": [
-    "Porto Murtinho"
-   ]
-  },
-  {
-   "titulo": "Com Rio Dourados atingindo 11 metros, ponte na BR-463 continua interditada",
-   "url": "https://www.douradosnews.com.br/dourados/2026/12/18/com-rio-dourados-em-11-metros-ponte-na-br-463-continua-interditada.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Río Paraguay llegaría a 8,75 metros en Navidad",
-   "url": "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/18/rio-paraguay-llegaria-a-875-metros-en-navidad/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-18",
-   "lugares": []
-  },
-  {
-   "titulo": "Juzgan a seis policías por la muerte de un hombre",
-   "url": "https://www.pagina12.com.ar/2026/12/18/juzgan-a-seis-policias-por-la-muerte-de-un-hombre/",
-   "dominio": "pagina12.com.ar",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Zárate"
-   ]
-  },
-  {
-   "titulo": "Veja rotas alternativas após chuvas bloquearem estradas em MS",
-   "url": "https://www.campograndenews.com.br/cidades/interior/veja-rotas-alternativas-apos-chuvas-bloquearem-estradas-em-ms",
-   "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Ponta Porã",
-    "Dourados"
-   ]
-  },
-  {
-   "titulo": "Candelaria: Hallaron el auto que atropelló a un motociclista y ahora buscan a su conductor",
-   "url": "https://www.primeraedicion.com.ar/nota/101170275/candelaria-hallaron-el-auto-que-atropello-a-un-motociclista-y-ahora-buscan-a-su-conductor/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "El río Paraná continúa creciendo y se acerca al pico máximo del año",
-   "url": "https://www.diarioepoca.com/1397974-el-rio-parana-continua-creciendo-y-se-acerca-al-pico-maximo-del-ano?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-12-18",
-   "lugares": []
-  },
-  {
-   "titulo": "El río Paraguay llegó a 7,80 metros en Formosa y hay alerta naranja",
-   "url": "https://www.diarioepoca.com/1397955-el-rio-paraguay-llego-a-780-metros-en-formosa-y-hay-alerta-naranja?utm_source=feed&utm_medium=rss&utm_term=rss&utm_campaign=Rss%20Feed",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-12-18",
-   "lugares": [
-    "Clorinda",
-    "Formosa"
-   ]
-  },
-  {
-   "titulo": "Forças estaduais fazem resgate e entregam alimentos a famílias isoladas em Porto Murtinho",
-   "url": "https://www.pantanalnews.com.br/forcas-estaduais-fazem-resgate-e-entregam-alimentos-a-familias-isoladas-em-porto-murtinho/",
-   "dominio": "pantanalnews.com.br",
-   "fecha": "2026-12-17",
    "lugares": [
     "Porto Murtinho"
    ]
