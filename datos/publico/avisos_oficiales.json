@@ -1,10 +1,10 @@
 {
- "obtenido": "2026-12-22T10:30:13Z",
+ "obtenido": "2026-12-22T19:29:24Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
-   "ok": true,
-   "avisos_en_el_corredor": 3
+   "ok": false,
+   "error": "<urlopen error timed out>"
   },
   {
    "nombre": "Meteorología de Paraguay",
@@ -14,7 +14,7 @@
   {
    "nombre": "SMN (Argentina)",
    "ok": true,
-   "avisos_en_el_corredor": 3
+   "avisos_en_el_corredor": 1
   },
   {
    "nombre": "GDACS",
@@ -24,100 +24,18 @@
  ],
  "avisos": [
   {
-   "fuente": "INMET (Brasil)",
-   "pais": "BRA",
-   "fenomeno": "Tempestade",
-   "severidad": "Perigo Potencial",
-   "color": "#FFFE00",
-   "inicio": "2026-12-22 00:00",
-   "fin": "2026-12-22 23:59",
-   "lugares": [
-    "Corumbá",
-    "Cáceres",
-    "Foz do Iguaçu",
-    "Ponta Porã",
-    "Guaíra"
-   ],
-   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "id": "inmet-28941"
-  },
-  {
-   "fuente": "INMET (Brasil)",
-   "pais": "BRA",
-   "fenomeno": "Tempestade",
-   "severidad": "Perigo",
-   "color": "#F96602",
-   "inicio": "2026-12-22 00:00",
-   "fin": "2026-12-22 23:59",
-   "lugares": [
-    "Foz do Iguaçu",
-    "Ponta Porã",
-    "Guaíra"
-   ],
-   "riesgos": "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações,  queda de árvores e de alagamentos.",
-   "id": "inmet-28943"
-  },
-  {
-   "fuente": "INMET (Brasil)",
-   "pais": "BRA",
-   "fenomeno": "Tempestade",
-   "severidad": "Perigo Potencial",
-   "color": "#FFFE00",
-   "inicio": "2026-12-23 00:00",
-   "fin": "2026-12-23 23:59",
-   "lugares": [
-    "Corumbá",
-    "Ladário",
-    "Porto Murtinho",
-    "Cáceres",
-    "Foz do Iguaçu",
-    "Ponta Porã",
-    "Guaíra"
-   ],
-   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "id": "inmet-28945"
-  },
-  {
    "fuente": "Servicio Meteorológico Nacional (Argentina)",
    "pais": "ARG",
    "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-22 07:04",
+   "inicio": "2026-12-22 16:02",
    "fin": "",
    "lugares": [
-    "SANTIAGO DEL ESTERO: Rivadavia.; ; SANTA FE: 9 de Julio - Castellanos - Gral Obligado - Las Colonias - San Cristobal - San Javier - San Justo - Vera.; ; CORDOBA: San Justo."
+    "SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Justo - San Martin.; ; CORDOBA: San Justo.; ; ENTRE RIOS: Parana."
    ],
    "riesgos": "",
-   "id": "smn-5257"
-  },
-  {
-   "fuente": "Servicio Meteorológico Nacional (Argentina)",
-   "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "severidad": "",
-   "color": "",
-   "inicio": "2026-12-22 06:55",
-   "fin": "",
-   "lugares": [
-    "SANTA FE: Gral Obligado - Vera.; ; CORRIENTES: Bella Vista - Concepcion - Curuzu Cuatia - Goya - Lavalle - Mercedes - Saladas - San Roque."
-   ],
-   "riesgos": "",
-   "id": "smn-5256"
-  },
-  {
-   "fuente": "Servicio Meteorológico Nacional (Argentina)",
-   "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "severidad": "",
-   "color": "",
-   "inicio": "2026-12-22 06:35",
-   "fin": "",
-   "lugares": [
-    "CORRIENTES: Beron de Astrada - Concepcion - Gral Alvear - Gral Paz - Ituzaingo - Mburucuya - Mercedes - San Martin - San Miguel - Santo Tome.; ; MISIONES: Apostoles."
-   ],
-   "riesgos": "",
-   "id": "smn-5255"
+   "id": "smn-5276"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
