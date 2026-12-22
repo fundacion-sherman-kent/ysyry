@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-22T02:45:51Z",
+ "obtenido": "2026-12-22T10:30:13Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
@@ -14,7 +14,7 @@
   {
    "nombre": "SMN (Argentina)",
    "ok": true,
-   "avisos_en_el_corredor": 2
+   "avisos_en_el_corredor": 3
   },
   {
    "nombre": "GDACS",
@@ -83,13 +83,13 @@
    "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-21 22:52",
+   "inicio": "2026-12-22 07:04",
    "fin": "",
    "lugares": [
-    "ENTRE RIOS: Colon - Concepcion del Ururguay - Federal - La Paz - Nogoya - Parana - San Salvador - Tala - Villaguay."
+    "SANTIAGO DEL ESTERO: Rivadavia.; ; SANTA FE: 9 de Julio - Castellanos - Gral Obligado - Las Colonias - San Cristobal - San Javier - San Justo - Vera.; ; CORDOBA: San Justo."
    ],
    "riesgos": "",
-   "id": "smn-5227"
+   "id": "smn-5257"
   },
   {
    "fuente": "Servicio Meteorológico Nacional (Argentina)",
@@ -97,13 +97,27 @@
    "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-21 22:43",
+   "inicio": "2026-12-22 06:55",
    "fin": "",
    "lugares": [
-    "SANTA FE: Garay - Las Colonias - San Cristobal - San Javier - San Justo - Vera.; ; CORRIENTES: Esquina - Goya - Sauce.; ; ENTRE RIOS: Federal - La Paz - S. J. de Feliciano."
+    "SANTA FE: Gral Obligado - Vera.; ; CORRIENTES: Bella Vista - Concepcion - Curuzu Cuatia - Goya - Lavalle - Mercedes - Saladas - San Roque."
    ],
    "riesgos": "",
-   "id": "smn-5225"
+   "id": "smn-5256"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-22 06:35",
+   "fin": "",
+   "lugares": [
+    "CORRIENTES: Beron de Astrada - Concepcion - Gral Alvear - Gral Paz - Ituzaingo - Mburucuya - Mercedes - San Martin - San Miguel - Santo Tome.; ; MISIONES: Apostoles."
+   ],
+   "riesgos": "",
+   "id": "smn-5255"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
