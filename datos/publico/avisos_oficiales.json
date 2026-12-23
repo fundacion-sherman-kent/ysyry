@@ -1,10 +1,10 @@
 {
- "obtenido": "2026-12-22T19:29:24Z",
+ "obtenido": "2026-12-23T01:28:54Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
-   "ok": false,
-   "error": "<urlopen error timed out>"
+   "ok": true,
+   "avisos_en_el_corredor": 1
   },
   {
    "nombre": "Meteorología de Paraguay",
@@ -14,28 +14,84 @@
   {
    "nombre": "SMN (Argentina)",
    "ok": true,
-   "avisos_en_el_corredor": 1
+   "avisos_en_el_corredor": 4
   },
   {
    "nombre": "GDACS",
    "ok": true,
-   "avisos_en_el_corredor": 3
+   "avisos_en_el_corredor": 2
   }
  ],
  "avisos": [
   {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo Potencial",
+   "color": "#FFFE00",
+   "inicio": "2026-12-22 09:00",
+   "fin": "2026-12-22 23:59",
+   "lugares": [
+    "Foz do Iguaçu"
+   ],
+   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+   "id": "inmet-28953"
+  },
+  {
    "fuente": "Servicio Meteorológico Nacional (Argentina)",
    "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-22 16:02",
+   "inicio": "2026-12-22 21:58",
    "fin": "",
    "lugares": [
-    "SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Justo - San Martin.; ; CORDOBA: San Justo.; ; ENTRE RIOS: Parana."
+    "BUENOS AIRES: Gral Belgrano - Las Flores - Lobos - Roque Perez - S. M. del Monte."
    ],
    "riesgos": "",
-   "id": "smn-5276"
+   "id": "smn-5298"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-22 21:21",
+   "fin": "",
+   "lugares": [
+    "BUENOS AIRES: 25 de Mayo - Alberti - Bragado - Chacabuco - Chivilcoy - Gral Viamonte - Junin."
+   ],
+   "riesgos": "",
+   "id": "smn-5295"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-22 21:17",
+   "fin": "",
+   "lugares": [
+    "SANTA FE: Caseros - Constitucion - Gral Lopez - Rosario - San Lorenzo.; ; ENTRE RIOS: Gualeguay - Victoria.; ; BUENOS AIRES: Colon - Pergamino - San Nicolas."
+   ],
+   "riesgos": "",
+   "id": "smn-5294"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-22 20:38",
+   "fin": "",
+   "lugares": [
+    "BUENOS AIRES: Canuelas - Chivilcoy - Gral Belgrano - Gral Las Heras - Lobos - Lujan - Marcos Paz - Mercedes - Navarro - S. M. del Monte - San Vicente - Suipacha."
+   ],
+   "riesgos": "",
+   "id": "smn-5289"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
@@ -68,22 +124,6 @@
    "id": "gdacs-&amp;eventid=1104305",
    "lat": -34.4599649,
    "lon": -58.5390452
-  },
-  {
-   "fuente": "GDACS (ONU y Comisión Europea)",
-   "pais": "",
-   "fenomeno": "Green flood alert in Brazil",
-   "severidad": "",
-   "color": "",
-   "inicio": "",
-   "fin": "",
-   "lugares": [
-    "-15.56, -56.29"
-   ],
-   "riesgos": "",
-   "id": "gdacs-&amp;eventid=1104216",
-   "lat": -15.5587854,
-   "lon": -56.2921698
   }
  ],
  "no_consultadas": [
