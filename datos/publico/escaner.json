@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-22T23:01:34Z",
+ "obtenido": "2026-12-23T05:51:08Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 26,
+   "items": 28,
    "candidatos": 2,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 5,
+   "candidatos": 6,
    "fallos_seguidos": 0
   },
   {
@@ -109,11 +109,10 @@
   {
    "dominio": "ip.gov.py",
    "url": "https://www.ip.gov.py/ip/feed/",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 10,
    "candidatos": 0,
-   "error": "<urlopen error timed out>",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 0
   },
   {
    "dominio": "agenciabrasil.ebc.com.br",
@@ -142,20 +141,18 @@
   {
    "dominio": "annp.gov.py",
    "url": "https://annp.gov.py/?feed=rss2",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 10,
    "candidatos": 0,
-   "error": "<urlopen error timed out>",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 0
   },
   {
    "dominio": "armadaparaguaya.mil.py",
    "url": "https://armadaparaguaya.mil.py/feed",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 10,
    "candidatos": 0,
-   "error": "<urlopen error timed out>",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 0
   },
   {
    "dominio": "pagina12.com.ar",
@@ -177,27 +174,25 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 324,
+   "items": 338,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "senad.gov.py",
    "url": "https://senad.gov.py/feed",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 10,
    "candidatos": 0,
-   "error": "<urlopen error timed out>",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 0
   },
   {
    "dominio": "policianacional.gov.py",
    "url": "https://www.policianacional.gov.py/feed/",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 5,
    "candidatos": 0,
-   "error": "<urlopen error timed out>",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 0
   },
   {
    "dominio": "campograndenews.com.br",
@@ -244,7 +239,7 @@
    "url": "https://www.primeraedicion.com.ar/feed/",
    "ok": true,
    "items": 20,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -276,7 +271,7 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 7,
+   "candidatos": 6,
    "fallos_seguidos": 0
   },
   {
@@ -306,15 +301,43 @@
   {
    "dominio": "pantanalnews.com.br",
    "url": "https://pantanalnews.com.br/feed/",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 10,
    "candidatos": 0,
-   "error": "HTTP Error 415: Unsupported Media Type",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 0
   }
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "El agua no da tregua en el Litoral: las evacuaciones siguen en aumento y las familias reclaman ayuda",
+   "url": "https://www.infobae.com/sociedad/2026/12/23/el-agua-no-da-tregua-en-el-litoral-las-evacuaciones-siguen-en-aumento-y-las-familias-reclaman-ayuda/",
+   "dominio": "infobae.com",
+   "clase": "prensa",
+   "fecha": "2026-12-23",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "infobae.com",
+     "clase": "prensa",
+     "url": "https://www.infobae.com/sociedad/2026/12/23/el-agua-no-da-tregua-en-el-litoral-las-evacuaciones-siguen-en-aumento-y-las-familias-reclaman-ayuda/"
+    }
+   ],
+   "id": "373796706e",
+   "verificado": true
+  },
   {
    "titulo": "Abandonaron una camioneta robada con 783 kilos de marihuana",
    "url": "https://www.primeraedicion.com.ar/nota/101171448/abandonaron-una-camioneta-robada-con-783-kilos-de-marihuana/",
@@ -938,6 +961,40 @@
    "verificado": true
   },
   {
+   "titulo": "Mientras el río crece, Pilar abrió sus quirófanos y benefició a 152 pacientes",
+   "url": "http://www.lanacion.com.py/pais/2026/12/22/mientras-el-rio-crece-pilar-abrio-sus-quirofanos-y-beneficio-a-152-pacientes/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-22",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Pilar"
+   ],
+   "ubicacion": [
+    -26.86,
+    -58.3
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais/2026/12/22/mientras-el-rio-crece-pilar-abrio-sus-quirofanos-y-beneficio-a-152-pacientes/"
+    }
+   ],
+   "id": "e079fccf03",
+   "verificado": true
+  },
+  {
    "titulo": "Tres detenidos tras allanamientos contra microtráfico en Asunción",
    "url": "https://www.abc.com.py/policiales/2026/12/22/tres-detenidos-tras-allanamientos-contra-microtrafico-en-asuncion/",
    "dominio": "abc.com.py",
@@ -1147,6 +1204,35 @@
     }
    ],
    "id": "ea69c85e42",
+   "verificado": true
+  },
+  {
+   "titulo": "Alliana alerta sobre “situación de catástrofe” y refuerza medidas sanitarias en albergues",
+   "url": "http://www.lanacion.com.py/politica/2026/12/22/alliana-alerta-sobre-situacion-de-catastrofe-y-refuerza-medidas-sanitarias-en-albergues/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-22",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/politica/2026/12/22/alliana-alerta-sobre-situacion-de-catastrofe-y-refuerza-medidas-sanitarias-en-albergues/"
+    }
+   ],
+   "id": "546b8d77b0",
    "verificado": true
   },
   {
@@ -6735,113 +6821,80 @@
    ],
    "id": "ca982ce1b7",
    "verificado": false
-  },
-  {
-   "titulo": "Alberdi: Junta Municipal rechaza pedido de emergencia distrital por la crecida del río Paraguay",
-   "url": "https://www.abc.com.py/clima/2026/12/11/alberdi-junta-municipal-rechaza-pedido-de-emergencia-distrital-por-la-crecida-del-rio-paraguay/",
-   "dominio": "abc.com.py",
-   "clase": "prensa",
-   "fecha": "2026-12-11",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [
-    "Alberdi"
-   ],
-   "ubicacion": [
-    -26.2,
-    -58.14
-   ],
-   "zona": "z5",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "abc.com.py",
-     "clase": "prensa",
-     "url": "https://www.abc.com.py/clima/2026/12/11/alberdi-junta-municipal-rechaza-pedido-de-emergencia-distrital-por-la-crecida-del-rio-paraguay/"
-    }
-   ],
-   "id": "bd109006d2",
-   "verificado": true
-  },
-  {
-   "titulo": "Concepción: nivel del río Paraguay sigue subiendo y un arroyo inunda una comunidad indígena",
-   "url": "https://www.abc.com.py/clima/2026/12/11/concepcion-nivel-del-rio-paraguay-sigue-subiendo-y-un-arroyo-inunda-una-comunidad-indigena/",
-   "dominio": "abc.com.py",
-   "clase": "prensa",
-   "fecha": "2026-12-11",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [
-    "Concepción"
-   ],
-   "ubicacion": [
-    -23.4,
-    -57.43
-   ],
-   "zona": "z5",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "abc.com.py",
-     "clase": "prensa",
-     "url": "https://www.abc.com.py/clima/2026/12/11/concepcion-nivel-del-rio-paraguay-sigue-subiendo-y-un-arroyo-inunda-una-comunidad-indigena/"
-    }
-   ],
-   "id": "e18ec7ab83",
-   "verificado": true
-  },
-  {
-   "titulo": "MOPC restringe la circulación por el Puente Nanawa a causa de choque de barcaza",
-   "url": "http://www.lanacion.com.py/negocios/2026/12/11/mopc-restringe-la-circulacion-por-el-puente-nanawa-a-causa-de-choque-de-barcaza/",
-   "dominio": "lanacion.com.py",
-   "clase": "prensa",
-   "fecha": "2026-12-11",
-   "tipos": [
-    [
-     "siniestro",
-     "Siniestro náutico"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 4,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "lanacion.com.py",
-     "clase": "prensa",
-     "url": "http://www.lanacion.com.py/negocios/2026/12/11/mopc-restringe-la-circulacion-por-el-puente-nanawa-a-causa-de-choque-de-barcaza/"
-    }
-   ],
-   "id": "fdd2fff6b9",
-   "verificado": true
   }
  ],
  "sin_tipo": [
   {
-   "titulo": "LN PM: edición del 22 de diciembre",
-   "url": "http://www.lanacion.com.py/tapa-lnpm/2026/12/22/ln-pm-edicion-del-22-de-diciembre/",
+   "titulo": "Concepción: río Paraguay llega a 9,64 metros y marca nuevo récord",
+   "url": "https://www.abc.com.py/nacionales/2026/12/22/concepcion-rio-paraguay-llega-a-964-metros-y-marca-nuevo-record/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-23",
+   "lugares": [
+    "Concepción"
+   ]
+  },
+  {
+   "titulo": "Imputan a conductor por homicidio culposo, tras muerte de policía en accidente de tránsito",
+   "url": "http://www.lanacion.com.py/pais/2026/12/22/imputan-a-conductor-por-homicidio-culposo-tras-muerte-de-policia-en-accidente-de-transito/",
    "dominio": "lanacion.com.py",
+   "fecha": "2026-12-23",
+   "lugares": [
+    "Presidente Franco"
+   ]
+  },
+  {
+   "titulo": "Barragem de hidrelétrica rompe e agrava enchente do rio Dourados em MS",
+   "url": "https://www.pontaporainforma.com.br/rompe-e-agrava-enchente-do-rio-dourados/",
+   "dominio": "pontaporainforma.com.br",
+   "fecha": "2026-12-23",
+   "lugares": [
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-23",
+   "lugares": [
+    "Itaipú",
+    "Santa Terezinha de Itaipu"
+   ]
+  },
+  {
+   "titulo": "Filhote de harpia que viajou mais de 2 mil km para reabilitação no Paraná foi encontrado no chão e passa por avaliação de capacidade de voo",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/23/filhote-harpia-chao-arvore-derrubada-reabilitacao-acre-parana.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-23",
+   "lugares": [
+    "Itaipú"
+   ]
+  },
+  {
+   "titulo": "Juró el nuevo fiscal de Estado con reclamos a Nación como prioridad",
+   "url": "https://www.diarioepoca.com/1398265-juro-el-nuevo-fiscal-de-estado-con-reclamos-a-nacion-como-prioridad",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-23",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "Policía activa búsqueda de hombre de 32 años desaparecido en Asunción",
+   "url": "https://www.abc.com.py/policiales/2026/12/22/policia-activa-busqueda-de-hombre-de-32-anos-desaparecido-en-asuncion/",
+   "dominio": "abc.com.py",
    "fecha": "2026-12-22",
    "lugares": [
-    "Villeta"
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Río Paraguay alcanza los 8,70 metros en Asunción y se acerca al récord histórico",
+   "url": "https://elnacional.com.py/nacionales/rio-paraguay-alcanza-870-metros-asuncion-acerca-record-historico-n117146",
+   "dominio": "elnacional.com.py",
+   "fecha": "2026-12-22",
+   "lugares": [
+    "Asunción"
    ]
   },
   {
@@ -6863,15 +6916,6 @@
    ]
   },
   {
-   "titulo": "Río Paraguay alcanza los 8,70 metros en Asunción y se acerca al récord histórico",
-   "url": "https://elnacional.com.py/nacionales/rio-paraguay-alcanza-870-metros-asuncion-acerca-record-historico-n117146",
-   "dominio": "elnacional.com.py",
-   "fecha": "2026-12-22",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
    "titulo": "A 30 años de su inauguración, el Edificio de Producción sigue siendo el corazón operativo de Itaipú",
    "url": "http://www.lanacion.com.py/pais/2026/12/21/a-30-anos-de-su-inauguracion-el-edificio-de-produccion-sigue-siendo-el-corazon-operativo-de-itaipu/",
    "dominio": "lanacion.com.py",
@@ -6881,11 +6925,12 @@
    ]
   },
   {
-   "titulo": "Com gerador e adaptações, abastecimento de água é normalizado em Fátima do Sul",
-   "url": "https://www.campograndenews.com.br/cidades/interior/com-gerador-e-adaptacoes-abastecimento-de-agua-e-normalizado-em-fatima-do-sul",
+   "titulo": "Rio Dourados começa a baixar e revela destruição do asfalto na BR-463",
+   "url": "https://www.campograndenews.com.br/cidades/interior/rio-dourados-comeca-a-baixar-e-revela-destruicao-do-asfalto-na-br-463",
    "dominio": "campograndenews.com.br",
    "fecha": "2026-12-22",
    "lugares": [
+    "Ponta Porã",
     "Dourados"
    ]
   },
@@ -6893,6 +6938,69 @@
    "titulo": "Rio Dourados enfrenta cheia com estação sem dados há 12 dias",
    "url": "https://correiodoestado.com.br/cidades/2026/12/22/rio-dourados-enfrenta-cheia-com-estacao-sem-dados-ha-12-dias.html",
    "dominio": "correiodoestado.com.br",
+   "fecha": "2026-12-22",
+   "lugares": [
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "Yacyretá registra caudales históricos en el río Paraná y mantiene el monitoreo permanente",
+   "url": "https://www.misionesopina.com.ar/yacyreta-registra-caudales-historicos-en-el-rio-parana-y-mantiene-el-monitoreo-permanente/",
+   "dominio": "misionesopina.com.ar",
+   "fecha": "2026-12-22",
+   "lugares": [
+    "Yacyretá"
+   ]
+  },
+  {
+   "titulo": "Decomisaron más de 1.100 unidades de pirotecnia en Puerto Iguazú",
+   "url": "https://www.primeraedicion.com.ar/nota/101171486/decomisaron-mas-de-1-100-unidades-de-pirotecnia-en-puerto-iguazu/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-22",
+   "lugares": [
+    "Puerto Iguazú"
+   ]
+  },
+  {
+   "titulo": "Insólito: un carpincho ingresó a un local de ropa en Posadas",
+   "url": "https://www.primeraedicion.com.ar/nota/101171475/insolito-un-carpincho-ingreso-a-un-local-de-ropa-en-posadas/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-22",
+   "lugares": [
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "Sanesul restabelece abastecimento de água em Fátima do Sul",
+   "url": "https://www.douradosnews.com.br/regiao/2026/12/22/sanesul-restabelece-abastecimento-de-agua-em-fatima-do-sul.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-22",
+   "lugares": [
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "Nível do Rio Dourados diminui, mas ponte na BR-463 não deve ser liberada",
+   "url": "https://www.douradosnews.com.br/2026/12/22/nivel-do-rio-dourados-diminui-mas-ponte-na-br-463-nao-deve-ser-liberada.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-22",
+   "lugares": [
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "LN PM: edición del 22 de diciembre",
+   "url": "http://www.lanacion.com.py/tapa-lnpm/2026/12/22/ln-pm-edicion-del-22-de-diciembre/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-22",
+   "lugares": [
+    "Villeta"
+   ]
+  },
+  {
+   "titulo": "Com gerador e adaptações, abastecimento de água é normalizado em Fátima do Sul",
+   "url": "https://www.campograndenews.com.br/cidades/interior/com-gerador-e-adaptacoes-abastecimento-de-agua-e-normalizado-em-fatima-do-sul",
+   "dominio": "campograndenews.com.br",
    "fecha": "2026-12-22",
    "lugares": [
     "Dourados"
@@ -6927,24 +7035,6 @@
    ]
   },
   {
-   "titulo": "Decomisaron más de 1.100 unidades de pirotecnia en Puerto Iguazú",
-   "url": "https://www.primeraedicion.com.ar/nota/101171486/decomisaron-mas-de-1-100-unidades-de-pirotecnia-en-puerto-iguazu/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-22",
-   "lugares": [
-    "Puerto Iguazú"
-   ]
-  },
-  {
-   "titulo": "Insólito: un carpincho ingresó a un local de ropa en Posadas",
-   "url": "https://www.primeraedicion.com.ar/nota/101171475/insolito-un-carpincho-ingreso-a-un-local-de-ropa-en-posadas/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-22",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
    "titulo": "El paso fronterizo entre Ituzaingó y Ayolas funcionará con horario extendido",
    "url": "https://www.primeraedicion.com.ar/nota/101171457/el-paso-fronterizo-entre-ituzaingo-y-ayolas-funcionara-con-horario-extendido/",
    "dominio": "primeraedicion.com.ar",
@@ -6970,15 +7060,6 @@
    "dominio": "diarioepoca.com",
    "fecha": "2026-12-22",
    "lugares": []
-  },
-  {
-   "titulo": "Nível do Rio Dourados diminui, mas ponte na BR-463 não deve ser liberada",
-   "url": "https://www.douradosnews.com.br/2026/12/22/nivel-do-rio-dourados-diminui-mas-ponte-na-br-463-nao-deve-ser-liberada.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-22",
-   "lugares": [
-    "Dourados"
-   ]
   },
   {
    "titulo": "Realizan requisa simultánea en dos penitenciarías con despliegue de 700 efectivos",
@@ -7162,6 +7243,15 @@
    ]
   },
   {
+   "titulo": "Chuva mantém quatro BRs fechadas em MS",
+   "url": "https://www.pantanalnews.com.br/chuva-mantem-quatro-brs-fechadas-em-ms/",
+   "dominio": "pantanalnews.com.br",
+   "fecha": "2026-12-21",
+   "lugares": [
+    "Dourados"
+   ]
+  },
+  {
    "titulo": "Familias de Villa del Rosario abandonan sus casas por el desborde del río Paraguay",
    "url": "https://www.abc.com.py/clima/2026/12/21/familias-de-villa-del-rosario-abandonan-sus-casas-por-el-desborde-del-rio-paraguay/",
    "dominio": "abc.com.py",
@@ -7184,15 +7274,6 @@
    "fecha": "2026-12-21",
    "lugares": [
     "Asunción"
-   ]
-  },
-  {
-   "titulo": "Chuva mantém quatro BRs fechadas em MS",
-   "url": "https://www.pantanalnews.com.br/chuva-mantem-quatro-brs-fechadas-em-ms/",
-   "dominio": "pantanalnews.com.br",
-   "fecha": "2026-12-21",
-   "lugares": [
-    "Dourados"
    ]
   },
   {
@@ -7819,94 +7900,6 @@
     "Rosario",
     "Asunción",
     "Concepción"
-   ]
-  },
-  {
-   "titulo": "Prófugo desde 2024, cayó en Almagro el narco rosarino más buscado: ofrecían 70 millones de pesos de recompensa",
-   "url": "https://www.clarin.com/policiales/profugo-2024-cayo-almagro-narco-rosarino-buscado-ofrecian-10-millones-pesos-recompensa_0_B9YMbrVZUn.html",
-   "dominio": "clarin.com",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Santa Fe"
-   ]
-  },
-  {
-   "titulo": "PJC: Hallan sin vida a hombre arrastrado por raudal y su hijo sigue desaparecido",
-   "url": "http://www.lanacion.com.py/pais/2026/12/19/pjc-hallan-sin-vida-a-hombre-arrastrado-por-raudal-y-su-hijo-sigue-desaparecido/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Pedro Juan Caballero"
-   ]
-  },
-  {
-   "titulo": "Tras el temporal, el río Paraguay llega a 8,07 metros y mantiene en alerta a zonas ribereñas",
-   "url": "http://www.lanacion.com.py/pais/2026/12/19/tras-el-temporal-el-rio-paraguay-llega-a-807-metros-y-mantiene-en-alerta-a-zonas-riberenas/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-19",
-   "lugares": []
-  },
-  {
-   "titulo": "Récord histórico en Concepción: el río Paraguay supera los 8,79 metros tras intensas lluvias",
-   "url": "https://www.abc.com.py/nacionales/2026/12/19/record-historico-en-concepcion-el-rio-paraguay-supera-los-879-metros-tras-intensas-lluvias/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Concepción"
-   ]
-  },
-  {
-   "titulo": "Posadas: el Municipio y nueve concejales apelaron la suspensión del nuevo régimen electoral",
-   "url": "https://www.misionesopina.com.ar/posadas-el-municipio-y-nueve-concejales-apelaron-la-suspension-del-nuevo-regimen-electoral/",
-   "dominio": "misionesopina.com.ar",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Tarifa de Itaipú: la ANDE perdería US$ 389 millones al año si se mantienen los US$ 19,28, advierten",
-   "url": "https://www.abc.com.py/economia/2026/12/19/tarifa-de-itaipu-la-ande-perderia-us-389-millones-al-ano-si-se-mantienen-los-us-1928-advierten/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Concepción: río Paraguay supera marca histórica y lluvia inunda la ciudad",
-   "url": "https://www.abc.com.py/clima/2026/12/19/concepcion-rio-paraguay-supera-marca-historica-y-lluvia-inunda-la-ciudad/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Concepción"
-   ]
-  },
-  {
-   "titulo": "Itaipú: Alliana expone qué busca Paraguay, mientras Lula no revela su pretensión tarifaria",
-   "url": "https://www.abc.com.py/economia/2026/12/19/itaipu-alliana-expone-que-busca-paraguay-mientras-lula-no-revela-su-pretension-tarifaria/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Sole Núñez pide habilitar más refugios en predios militares ante los 8,07 metros del río Paraguay",
-   "url": "https://www.abc.com.py/nacionales/2026/12/19/intendenta-pide-habilitar-mas-refugios-en-predios-militares-ante-los-807-m-del-rio-paraguay/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-19",
-   "lugares": []
-  },
-  {
-   "titulo": "Asistencia de Itaipú llega a Ciudad del Este, pero no alcanza a los evacuados de Presidente Franco",
-   "url": "https://www.abc.com.py/este/2026/12/19/asistencia-de-itaipu-llega-a-ciudad-del-este-pero-no-alcanza-a-los-evacuados-de-presidente-franco/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-19",
-   "lugares": [
-    "Ciudad del Este",
-    "Itaipú",
-    "Presidente Franco"
    ]
   }
  ]
