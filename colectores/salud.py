@@ -14,7 +14,7 @@ UA = {"User-Agent": "Ysyry-FUSK/1.0 (+https://github.com/fundacion-sherman-kent/
 SITIO = "https://ysyry.fundacionkent.org/sitio/"
 RAW = "https://raw.githubusercontent.com/fundacion-sherman-kent/ysyry/"
 SIWA = "https://siwa.fundacionkent.org/datos/publico/"
-FEM = "https://femonoe.fundacionkent.org/index.html"
+FEM = "https://femonoe.fundacionkent.org/alertas.json"
 
 
 def bajar(url, t=40):
@@ -64,9 +64,9 @@ def chequeos():
         return not fallas, "responden los 3 conjuntos" if not fallas else "fallan: " + ", ".join(fallas)
 
     def femonoe():
-        h = bajar(FEM)
-        n = len(re.findall(r'href="alerta/\d{4}-\d{2}-\d{2}-[A-Z0-9]+-[GSI]\.html"', h))
-        return n > 0, "el índice lista %d alertas (si bajara a 0 es que cambió la página)" % n
+        d = json.loads(bajar(FEM))
+        n = len(d["alertas"])
+        return d["version"] in (1, 2) and n > 0, "alertas.json versión %s con %d alertas (Ysyry entiende las versiones 1 y 2)" % (d["version"], n)
 
     def pulso():
         d = json.loads(bajar(RAW + "datos-pulso/pulso.json"))
@@ -119,7 +119,7 @@ def chequeos():
     uno("Nivel del río (Meteorología de Paraguay)", "leído hace menos de 36 horas", nivel)
     uno("Historial del nivel del río", "al menos una lectura", historial)
     uno("SIWA, conjuntos subnacionales", "los 3 responden con registros", siwa)
-    uno("FEMÓNOE, índice de alertas", "se puede leer y lista al menos una alerta", femonoe)
+    uno("FEMÓNOE, archivo de alertas", "versión conocida y al menos una alerta", femonoe)
     uno("Robots de GitHub Actions", "ninguno falló las últimas 3 veces seguidas", robots)
     uno("Canales de noticias del escáner", "ninguno sin leerse más de un día", canales)
     uno("Historial del pulso", "al menos un día guardado", pulso)

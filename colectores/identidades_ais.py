@@ -69,10 +69,8 @@ def main():
     vivo = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     previo = {}
     if Path(sys.argv[2]).exists():
-        try:
-            previo = json.loads(Path(sys.argv[2]).read_text(encoding="utf-8"))
-        except Exception:
-            previo = {}
+        # Si el registro anterior no se puede leer, se corta acá: seguir de cero lo sobrescribiría y borraría la historia.
+        previo = json.loads(Path(sys.argv[2]).read_text(encoding="utf-8"))
     nuevo, n = fusionar(previo, vivo, datetime.now(timezone.utc))
     Path(sys.argv[3]).write_text(json.dumps(nuevo, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")
     print("Registro de identidades: %d MMSI (desde %s); %d mensajes nuevos contados." % (nuevo["n_mmsi"], nuevo["desde"][:10], n))

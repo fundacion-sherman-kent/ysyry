@@ -45,8 +45,10 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           mkdir -p /tmp/ident
-          if git fetch -q --depth=1 origin datos-identidades 2>/dev/null; then
-            git show FETCH_HEAD:identidades.json > /tmp/ident/previo.json || echo '{}' > /tmp/ident/previo.json
+          # Sólo se empieza de cero si la rama no existe. Si no se puede consultar o bajar, no se escribe nada (antes se borraba la historia).
+          existe=$(git ls-remote --heads origin datos-identidades) || { echo "::error::No se pudo consultar la rama datos-identidades; no se toca el registro."; exit 1; }
+          if [ -n "$existe" ]; then
+            git fetch -q --depth=1 origin datos-identidades && git show FETCH_HEAD:identidades.json > /tmp/ident/previo.json || { echo "::error::No se pudo bajar el registro anterior; no se toca."; exit 1; }
           else
             echo '{}' > /tmp/ident/previo.json
           fi

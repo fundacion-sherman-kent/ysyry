@@ -10,7 +10,7 @@ import re
 import urllib.request
 
 BASE = "https://femonoe.fundacionkent.org/"
-VERSION_JSON = 1
+VERSIONES_JSON = (1, 2)
 CORREDOR = {"ARG": "Argentina", "BRA": "Brasil", "BOL": "Bolivia", "PRY": "Paraguay", "URY": "Uruguay"}
 # estados del sello que valen como alerta en curso: FEMÓNOE rotula «publicada» a la que está corriendo hasta su vencimiento
 VIVAS = ("publicada", "vigente")
@@ -49,7 +49,7 @@ def _alerta(ruta):
 def desde_json(texto):
     """Convierte alertas.json a la forma que usa el bloque. Lanza error si la versión o la forma no son las esperadas."""
     d = json.loads(texto)
-    if d.get("version") != VERSION_JSON or not isinstance(d.get("alertas"), list):
+    if d.get("version") not in VERSIONES_JSON or not isinstance(d.get("alertas"), list):
         raise ValueError("alertas.json con una versión o forma desconocida: %r" % d.get("version"))
     out = []
     for x in d["alertas"]:
