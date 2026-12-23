@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-23T10:29:43Z",
+ "obtenido": "2026-12-23T19:11:23Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
@@ -14,7 +14,7 @@
   {
    "nombre": "SMN (Argentina)",
    "ok": true,
-   "avisos_en_el_corredor": 2
+   "avisos_en_el_corredor": 0
   },
   {
    "nombre": "GDACS",
@@ -23,34 +23,6 @@
   }
  ],
  "avisos": [
-  {
-   "fuente": "Servicio Meteorológico Nacional (Argentina)",
-   "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO N° 5339 por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "severidad": "",
-   "color": "",
-   "inicio": "2026-12-23 07:25",
-   "fin": "",
-   "lugares": [
-    "SANTA FE: Belgrano - Iriondo - San Martin.; ; CORDOBA: Gral San Martin - Juarez Celman - Marcos Juarez - Rio Cuarto - Tercero Arriba - Union."
-   ],
-   "riesgos": "",
-   "id": "smn-5339"
-  },
-  {
-   "fuente": "Servicio Meteorológico Nacional (Argentina)",
-   "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO N° 5337 por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "severidad": "",
-   "color": "",
-   "inicio": "2026-12-23 06:29",
-   "fin": "",
-   "lugares": [
-    "SANTA FE: Castellanos - La Capital - Las Colonias - San Jeronimo - San Martin.; ; ENTRE RIOS: Concepcion del Ururguay - Diamante - Gualeguaychu - Nogoya - Parana - Tala - Victoria - Villaguay."
-   ],
-   "riesgos": "",
-   "id": "smn-5337"
-  },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
    "pais": "",
