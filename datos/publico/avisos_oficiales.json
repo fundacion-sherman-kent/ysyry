@@ -1,10 +1,10 @@
 {
- "obtenido": "2026-12-24T10:43:01Z",
+ "obtenido": "2026-12-24T18:59:48Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
-   "ok": true,
-   "avisos_en_el_corredor": 3
+   "ok": false,
+   "error": "<urlopen error timed out>"
   },
   {
    "nombre": "Meteorología de Paraguay",
@@ -24,52 +24,18 @@
  ],
  "avisos": [
   {
-   "fuente": "INMET (Brasil)",
-   "pais": "BRA",
-   "fenomeno": "Onda de Calor",
-   "severidad": "Grande Perigo",
-   "color": "#F80703",
-   "inicio": "2026-12-23 12:25",
-   "fin": "2026-12-28 18:00",
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-24 14:25",
+   "fin": "",
    "lugares": [
-    "Corumbá",
-    "Cáceres"
+    "SANTA FE: Garay.; ; ENTRE RIOS: Federal - La Paz - Parana - Villaguay."
    ],
-   "riesgos": "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias. ",
-   "id": "inmet-28966"
-  },
-  {
-   "fuente": "INMET (Brasil)",
-   "pais": "BRA",
-   "fenomeno": "Tempestade",
-   "severidad": "Perigo Potencial",
-   "color": "#FFFE00",
-   "inicio": "2026-12-26 00:00",
-   "fin": "2026-12-26 23:59",
-   "lugares": [
-    "Corumbá",
-    "Ladário",
-    "Porto Murtinho",
-    "Ponta Porã",
-    "Guaíra"
-   ],
-   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "id": "inmet-28958"
-  },
-  {
-   "fuente": "INMET (Brasil)",
-   "pais": "BRA",
-   "fenomeno": "Onda de Calor",
-   "severidad": "Grande Perigo",
-   "color": "#F80703",
-   "inicio": "2026-12-23 12:25",
-   "fin": "2026-12-28 18:00",
-   "lugares": [
-    "Corumbá",
-    "Cáceres"
-   ],
-   "riesgos": "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias. ",
-   "id": "inmet-28966"
+   "riesgos": "",
+   "id": "smn-5403"
   },
   {
    "fuente": "Servicio Meteorológico Nacional (Argentina)",
@@ -77,27 +43,13 @@
    "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-24 06:29",
+   "inicio": "2026-12-24 14:00",
    "fin": "",
    "lugares": [
-    "CORRIENTES: Curuzu Cuatia - Monte Caseros - Paso de los Libres."
+    "SANTA FE: La Capital.; ; ENTRE RIOS: Diamante - Nogoya - Parana - Tala - Villaguay."
    ],
    "riesgos": "",
-   "id": "smn-5401"
-  },
-  {
-   "fuente": "Servicio Meteorológico Nacional (Argentina)",
-   "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "severidad": "",
-   "color": "",
-   "inicio": "2026-12-24 05:50",
-   "fin": "",
-   "lugares": [
-    "CORRIENTES: Curuzu Cuatia - Monte Caseros - Sauce.; ; ENTRE RIOS: Colon - Concordia - Federacion - Federal - S. J. de Feliciano - San Salvador - Villaguay."
-   ],
-   "riesgos": "",
-   "id": "smn-5399"
+   "id": "smn-5402"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
