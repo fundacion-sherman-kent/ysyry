@@ -320,6 +320,8 @@ ESPECIFICAS = {  # nombre AIS exacto -> página de Wikipedia de ese mismo buque
     "GC-24 MANTILLA": "Clase Halcón", "GC-25 AZOPARDO": "PNA Azopardo (GC-25)",
     "ARA CDAD ZARATE": "ARA Ciudad de Zárate (Q-61)", "ALMIRANTE IRIZAR": "ARA Almirante Irízar (Q-5)",
 }
+RE_PNA = _re.compile(r"^GC[\s\-]?\d")   # guardacostas de la Prefectura Naval Argentina: GC-24, GC 79, GC73
+
 def fuerza_inferida(p):
     n = (p.get("nombre") or "").strip().upper()
     if n.startswith("ARP"): return "Armada Paraguaya (inferido por el prefijo ARP)"
@@ -358,7 +360,11 @@ def foto_buque(p):
         f = foto_de_pagina(ESPECIFICAS[n])
         if f: return f
     if es_estado(p):
-        return foto_generica("Prefectura Naval Argentina" if not n.startswith("ARA") else "Guardia costera")
+        # sólo se ilustra una fuerza cuando se la puede atribuir sin duda: prefijo GC con número y bandera argentina.
+        # Una unidad de otra fuerza o de otro país queda sin imagen: mejor ninguna que la de una fuerza ajena.
+        if RE_PNA.match(n) and p.get("bandera") == "AR":
+            return foto_generica("Prefectura Naval Argentina")
+        return None
     t = p.get("tipo_ais")
     for rango, clave in IMG_POR_TIPO:
         if t is not None and t in rango:

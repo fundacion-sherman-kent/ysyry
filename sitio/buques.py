@@ -7,6 +7,8 @@ import re as _re
 def categoria_ais(tipo):
     if tipo is None: return ("desconocido", "#ffd400")
     t = int(tipo)
+    # 35 (militar) y 55 (fuerzas del orden) van antes que sus decenas: no son ni pesca ni servicio de puerto
+    if t in (35, 55): return ("militar o de seguridad", "#dfe6e9")
     if 30 <= t < 40: return ("pesca/remolque", "#8fd9c4")
     if 50 <= t < 60: return ("servicio portuario", "#dfe6e9")
     if 60 <= t < 70: return ("pasajeros", "#b8f06a")
