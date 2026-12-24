@@ -1,10 +1,10 @@
 {
- "obtenido": "2026-12-23T19:11:23Z",
+ "obtenido": "2026-12-24T01:35:42Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
-   "ok": false,
-   "error": "<urlopen error timed out>"
+   "ok": true,
+   "avisos_en_el_corredor": 4
   },
   {
    "nombre": "Meteorología de Paraguay",
@@ -14,7 +14,7 @@
   {
    "nombre": "SMN (Argentina)",
    "ok": true,
-   "avisos_en_el_corredor": 0
+   "avisos_en_el_corredor": 1
   },
   {
    "nombre": "GDACS",
@@ -23,6 +23,83 @@
   }
  ],
  "avisos": [
+  {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo Potencial",
+   "color": "#FFFE00",
+   "inicio": "2026-12-23 09:00",
+   "fin": "2026-12-23 23:59",
+   "lugares": [
+    "Foz do Iguaçu",
+    "Guaíra"
+   ],
+   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+   "id": "inmet-28963"
+  },
+  {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Onda de Calor",
+   "severidad": "Grande Perigo",
+   "color": "#F80703",
+   "inicio": "2026-12-23 12:25",
+   "fin": "2026-12-28 18:00",
+   "lugares": [
+    "Corumbá",
+    "Cáceres"
+   ],
+   "riesgos": "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias. ",
+   "id": "inmet-28966"
+  },
+  {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo Potencial",
+   "color": "#FFFE00",
+   "inicio": "2026-12-26 00:00",
+   "fin": "2026-12-26 23:59",
+   "lugares": [
+    "Corumbá",
+    "Ladário",
+    "Porto Murtinho",
+    "Ponta Porã",
+    "Guaíra"
+   ],
+   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+   "id": "inmet-28958"
+  },
+  {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Onda de Calor",
+   "severidad": "Grande Perigo",
+   "color": "#F80703",
+   "inicio": "2026-12-23 12:25",
+   "fin": "2026-12-28 18:00",
+   "lugares": [
+    "Corumbá",
+    "Cáceres"
+   ],
+   "riesgos": "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias. ",
+   "id": "inmet-28966"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-23 21:49",
+   "fin": "",
+   "lugares": [
+    "BUENOS AIRES: Canuelas - Castelli - Chascomus - Gral Belgrano - Gral Paz - Las Flores - Pila - Rauch - Roque Perez - S. M. del Monte - Saladillo."
+   ],
+   "riesgos": "",
+   "id": "smn-5362"
+  },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
    "pais": "",
