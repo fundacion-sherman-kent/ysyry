@@ -1,10 +1,10 @@
 {
- "obtenido": "2026-12-24T01:35:42Z",
+ "obtenido": "2026-12-24T10:43:01Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
    "ok": true,
-   "avisos_en_el_corredor": 4
+   "avisos_en_el_corredor": 3
   },
   {
    "nombre": "Meteorología de Paraguay",
@@ -14,30 +14,15 @@
   {
    "nombre": "SMN (Argentina)",
    "ok": true,
-   "avisos_en_el_corredor": 1
+   "avisos_en_el_corredor": 2
   },
   {
    "nombre": "GDACS",
    "ok": true,
-   "avisos_en_el_corredor": 2
+   "avisos_en_el_corredor": 3
   }
  ],
  "avisos": [
-  {
-   "fuente": "INMET (Brasil)",
-   "pais": "BRA",
-   "fenomeno": "Tempestade",
-   "severidad": "Perigo Potencial",
-   "color": "#FFFE00",
-   "inicio": "2026-12-23 09:00",
-   "fin": "2026-12-23 23:59",
-   "lugares": [
-    "Foz do Iguaçu",
-    "Guaíra"
-   ],
-   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "id": "inmet-28963"
-  },
   {
    "fuente": "INMET (Brasil)",
    "pais": "BRA",
@@ -89,16 +74,46 @@
   {
    "fuente": "Servicio Meteorológico Nacional (Argentina)",
    "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-23 21:49",
+   "inicio": "2026-12-24 06:29",
    "fin": "",
    "lugares": [
-    "BUENOS AIRES: Canuelas - Castelli - Chascomus - Gral Belgrano - Gral Paz - Las Flores - Pila - Rauch - Roque Perez - S. M. del Monte - Saladillo."
+    "CORRIENTES: Curuzu Cuatia - Monte Caseros - Paso de los Libres."
    ],
    "riesgos": "",
-   "id": "smn-5362"
+   "id": "smn-5401"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-24 05:50",
+   "fin": "",
+   "lugares": [
+    "CORRIENTES: Curuzu Cuatia - Monte Caseros - Sauce.; ; ENTRE RIOS: Colon - Concordia - Federacion - Federal - S. J. de Feliciano - San Salvador - Villaguay."
+   ],
+   "riesgos": "",
+   "id": "smn-5399"
+  },
+  {
+   "fuente": "GDACS (ONU y Comisión Europea)",
+   "pais": "",
+   "fenomeno": "Green flood alert in Peru",
+   "severidad": "",
+   "color": "",
+   "inicio": "",
+   "fin": "",
+   "lugares": [
+    "-15.82, -70.03"
+   ],
+   "riesgos": "",
+   "id": "gdacs-&amp;eventid=1104326",
+   "lat": -15.8222743,
+   "lon": -70.0295922
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
