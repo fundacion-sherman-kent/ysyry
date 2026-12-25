@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-25T01:15:14Z",
+ "obtenido": "2026-12-25T10:17:44Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 19,
+   "items": 17,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 7,
+   "candidatos": 4,
    "fallos_seguidos": 0
   },
   {
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 87,
+   "items": 88,
    "candidatos": 1,
    "fallos_seguidos": 0
   },
@@ -95,15 +95,15 @@
    "url": "https://www.elnacional.com.py/feed/",
    "ok": true,
    "items": 65,
-   "candidatos": 4,
+   "candidatos": 5,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.py",
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/category/pais/?outputType=xml",
    "ok": true,
-   "items": 55,
-   "candidatos": 7,
+   "items": 52,
+   "candidatos": 6,
    "fallos_seguidos": 0
   },
   {
@@ -254,7 +254,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 22,
+   "items": 19,
    "candidatos": 1,
    "fallos_seguidos": 0
   },
@@ -370,6 +370,35 @@
     }
    ],
    "id": "09b87c5742",
+   "verificado": true
+  },
+  {
+   "titulo": "Municipalidad y sector privado intensifican la limpieza en zonas afectadas por la crecida del río Paraguay",
+   "url": "https://elnacional.com.py/nacionales/municipalidad-sector-privado-intensifican-limpieza-zonas-afectadas-crecida-rio-paraguay-n117277",
+   "dominio": "elnacional.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-25",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "elnacional.com.py",
+     "clase": "prensa",
+     "url": "https://elnacional.com.py/nacionales/municipalidad-sector-privado-intensifican-limpieza-zonas-afectadas-crecida-rio-paraguay-n117277"
+    }
+   ],
+   "id": "61eaa7f8e7",
    "verificado": true
   },
   {
@@ -6773,43 +6802,28 @@
    ],
    "id": "0b33d10ca1",
    "verificado": false
-  },
-  {
-   "titulo": "Polícia recebe denúncia e apreende 770 quilos de maconha e cocaína",
-   "url": "https://www.douradosnews.com.br/policia/2026/12/16/policia-recebe-denuncia-e-apreende-770-quilos-de-maconha-e-cocaina.html",
-   "dominio": "douradosnews.com.br",
-   "clase": "prensa",
-   "fecha": "2026-12-16",
-   "tipos": [
-    [
-     "decomiso",
-     "Decomiso o incautación"
-    ]
-   ],
-   "lugares": [
-    "Corumbá"
-   ],
-   "ubicacion": [
-    -19.01,
-    -57.65
-   ],
-   "zona": "z5",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "douradosnews.com.br",
-     "clase": "prensa",
-     "url": "https://www.douradosnews.com.br/policia/2026/12/16/policia-recebe-denuncia-e-apreende-770-quilos-de-maconha-e-cocaina.html"
-    }
-   ],
-   "id": "92ec0945e1",
-   "verificado": true
   }
  ],
  "sin_tipo": [
+  {
+   "titulo": "¡Récord histórico! Río Paraguay supera la marca de 1983 y Asunción está bajo agua",
+   "url": "https://www.abc.com.py/nacionales/2026/12/24/record-historico-rio-paraguay-supera-la-marca-de-1983-y-asuncion-esta-bajo-agua/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-25",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-25",
+   "lugares": [
+    "Itaipú",
+    "Santa Terezinha de Itaipu"
+   ]
+  },
   {
    "titulo": "Río Paraguay iguala su récord histórico de 1983 en Asunción",
    "url": "https://www.abc.com.py/nacionales/2026/12/24/rio-paraguay-iguala-su-record-historico-de-1983-en-asuncion/",
@@ -6917,25 +6931,6 @@
    ]
   },
   {
-   "titulo": "Justiça permite que braço direito de Motinha viaje para acompanhar obra pública",
-   "url": "https://www.campograndenews.com.br/cidades/interior/justica-permite-que-braco-direito-de-motinha-viaje-para-acompanhar-obra-publica",
-   "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-24",
-   "lugares": [
-    "Porto Murtinho"
-   ]
-  },
-  {
-   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-24",
-   "lugares": [
-    "Itaipú",
-    "Santa Terezinha de Itaipu"
-   ]
-  },
-  {
    "titulo": "Le niegan la prisión domiciliaria al suegro del piloto Wiebel",
    "url": "https://www.misionesopina.com.ar/le-niegan-la-prision-domiciliaria-al-suegro-del-piloto-wiebel/",
    "dominio": "misionesopina.com.ar",
@@ -7024,6 +7019,25 @@
    "fecha": "2026-12-24",
    "lugares": [
     "Pedro Juan Caballero"
+   ]
+  },
+  {
+   "titulo": "Justiça permite que braço direito de Motinha viaje para acompanhar obra pública",
+   "url": "https://www.campograndenews.com.br/cidades/interior/justica-permite-que-braco-direito-de-motinha-viaje-para-acompanhar-obra-publica",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-24",
+   "lugares": [
+    "Porto Murtinho"
+   ]
+  },
+  {
+   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-24",
+   "lugares": [
+    "Itaipú",
+    "Santa Terezinha de Itaipu"
    ]
   },
   {
@@ -7872,24 +7886,6 @@
    "fecha": "2026-12-21",
    "lugares": [
     "Foz do Iguaçu"
-   ]
-  },
-  {
-   "titulo": "Posadas: cayó un presunto motodelivery de drogas frente a la Placita del Puente",
-   "url": "https://www.primeraedicion.com.ar/nota/101171185/posadas-cayo-un-presunto-motodelivery-de-drogas-frente-a-la-placita-del-puente/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-21",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Siete demorados y tres motocicletas secuestradas durante controles en Corrientes",
-   "url": "https://www.diarioepoca.com/1398178-siete-demorados-y-tres-motocicletas-secuestradas-durante-controles-en-corrientes",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-12-21",
-   "lugares": [
-    "Corrientes"
    ]
   }
  ]
