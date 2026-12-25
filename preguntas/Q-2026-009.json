@@ -1,6 +1,6 @@
 {
  "id": "Q-2026-009",
- "estado": "publicada",
+ "estado": "resuelta",
  "creada": "2026-12-09",
  "vence": "2026-12-24",
  "banda": "improbable",
@@ -28,5 +28,8 @@
   "hasta": "2026-12-24"
  },
  "publicada_el": "2026-12-09",
- "resolucion": "Automática el 25/12/2026 contra las lecturas diarias de Zárate de la Prefectura Naval Argentina, publicadas por el INA (historial público del repositorio). Si hay menos lecturas que la mitad de los días del período, queda «sin datos suficientes» y no cuenta."
+ "resolucion": "Automática el 25/12/2026 contra las lecturas diarias de Zárate de la Prefectura Naval Argentina, publicadas por el INA (historial público del repositorio). Si hay menos lecturas que la mitad de los días del período, queda «sin datos suficientes» y no cuenta.",
+ "resultado": false,
+ "valor_observado": "1.67 m",
+ "resuelta_el": "2026-12-25"
 }
