@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-25T01:28:04Z",
+ "obtenido": "2026-12-25T10:50:08Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
@@ -14,7 +14,7 @@
   {
    "nombre": "SMN (Argentina)",
    "ok": true,
-   "avisos_en_el_corredor": 0
+   "avisos_en_el_corredor": 5
   },
   {
    "nombre": "GDACS",
@@ -107,6 +107,76 @@
    ],
    "riesgos": "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias. ",
    "id": "inmet-28966"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-25 07:46",
+   "fin": "",
+   "lugares": [
+    "SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Jeronimo.; ; ENTRE RIOS: Diamante - Nogoya - Parana."
+   ],
+   "riesgos": "",
+   "id": "smn-5430"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-25 06:18",
+   "fin": "",
+   "lugares": [
+    "SANTA FE: Castellanos - La Capital - Las Colonias - San Cristobal - San Justo.; ; CORDOBA: San Justo."
+   ],
+   "riesgos": "",
+   "id": "smn-5428"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-25 06:11",
+   "fin": "",
+   "lugares": [
+    "ENTRE RIOS: Colon - Federal - La Paz - Nogoya - Parana - San Salvador - Tala - Villaguay."
+   ],
+   "riesgos": "",
+   "id": "smn-5427"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-25 06:07",
+   "fin": "",
+   "lugares": [
+    "SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Jeronimo - San Martin.; ; ENTRE RIOS: Diamante - Parana."
+   ],
+   "riesgos": "",
+   "id": "smn-5426"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-25 06:02",
+   "fin": "",
+   "lugares": [
+    "CORRIENTES: Curuzu Cuatia - Mercedes - Monte Caseros - Paso de los Libres - Sauce.; ; ENTRE RIOS: Federacion - S. J. de Feliciano."
+   ],
+   "riesgos": "",
+   "id": "smn-5425"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
