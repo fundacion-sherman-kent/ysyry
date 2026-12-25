@@ -1,20 +1,20 @@
 {
- "obtenido": "2026-12-25T10:50:08Z",
+ "obtenido": "2026-12-25T18:52:20Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
    "ok": true,
-   "avisos_en_el_corredor": 5
+   "avisos_en_el_corredor": 6
   },
   {
    "nombre": "Meteorología de Paraguay",
    "ok": true,
-   "avisos_en_el_corredor": 0
+   "avisos_en_el_corredor": 1
   },
   {
    "nombre": "SMN (Argentina)",
    "ok": true,
-   "avisos_en_el_corredor": 5
+   "avisos_en_el_corredor": 4
   },
   {
    "nombre": "GDACS",
@@ -37,25 +37,6 @@
    ],
    "riesgos": "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias. ",
    "id": "inmet-28966"
-  },
-  {
-   "fuente": "INMET (Brasil)",
-   "pais": "BRA",
-   "fenomeno": "Tempestade",
-   "severidad": "Perigo Potencial",
-   "color": "#FFFE00",
-   "inicio": "2026-12-27 00:00",
-   "fin": "2026-12-27 23:59",
-   "lugares": [
-    "Corumbá",
-    "Ladário",
-    "Porto Murtinho",
-    "Foz do Iguaçu",
-    "Ponta Porã",
-    "Guaíra"
-   ],
-   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "id": "inmet-28978"
   },
   {
    "fuente": "INMET (Brasil)",
@@ -109,32 +90,54 @@
    "id": "inmet-28966"
   },
   {
-   "fuente": "Servicio Meteorológico Nacional (Argentina)",
-   "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
-   "severidad": "",
-   "color": "",
-   "inicio": "2026-12-25 07:46",
-   "fin": "",
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo Potencial",
+   "color": "#FFFE00",
+   "inicio": "2026-12-27 00:00",
+   "fin": "2026-12-27 23:59",
    "lugares": [
-    "SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Jeronimo.; ; ENTRE RIOS: Diamante - Nogoya - Parana."
+    "Corumbá",
+    "Porto Murtinho",
+    "Foz do Iguaçu",
+    "Ponta Porã",
+    "Guaíra"
    ],
-   "riesgos": "",
-   "id": "smn-5430"
+   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+   "id": "inmet-28989"
   },
   {
-   "fuente": "Servicio Meteorológico Nacional (Argentina)",
-   "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo Potencial",
+   "color": "#FFFE00",
+   "inicio": "2026-12-29 00:00",
+   "fin": "2026-12-29 23:59",
+   "lugares": [
+    "Corumbá",
+    "Porto Murtinho",
+    "Foz do Iguaçu",
+    "Ponta Porã",
+    "Guaíra"
+   ],
+   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+   "id": "inmet-28990"
+  },
+  {
+   "fuente": "Dirección de Meteorología e Hidrología (Paraguay)",
+   "pais": "PRY",
+   "fenomeno": "Fenómeno esperado: Lluvias con tormentas eléctricas moderadas a fuertes, ráfagas de vientos moderadas y la ocasional caída de granizos.",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-25 06:18",
+   "inicio": "",
    "fin": "",
    "lugares": [
-    "SANTA FE: Castellanos - La Capital - Las Colonias - San Cristobal - San Justo.; ; CORDOBA: San Justo."
+    "Paraguay"
    ],
    "riesgos": "",
-   "id": "smn-5428"
+   "id": "dmh-vigente"
   },
   {
    "fuente": "Servicio Meteorológico Nacional (Argentina)",
@@ -142,41 +145,55 @@
    "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-25 06:11",
+   "inicio": "2026-12-25 14:53",
    "fin": "",
    "lugares": [
-    "ENTRE RIOS: Colon - Federal - La Paz - Nogoya - Parana - San Salvador - Tala - Villaguay."
+    "ENTRE RIOS: Concepcion del Ururguay - Gualeguay - Gualeguaychu - Nogoya - Tala."
    ],
    "riesgos": "",
-   "id": "smn-5427"
+   "id": "smn-5449"
   },
   {
    "fuente": "Servicio Meteorológico Nacional (Argentina)",
    "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-25 06:07",
+   "inicio": "2026-12-25 14:30",
    "fin": "",
    "lugares": [
-    "SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Jeronimo - San Martin.; ; ENTRE RIOS: Diamante - Parana."
+    "ENTRE RIOS: Gualeguay - Gualeguaychu - Islas del Ibicuy.; ; BUENOS AIRES: Baradero - San Pedro - Zarate."
    ],
    "riesgos": "",
-   "id": "smn-5426"
+   "id": "smn-5446"
   },
   {
    "fuente": "Servicio Meteorológico Nacional (Argentina)",
    "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-25 06:02",
+   "inicio": "2026-12-25 14:30",
    "fin": "",
    "lugares": [
-    "CORRIENTES: Curuzu Cuatia - Mercedes - Monte Caseros - Paso de los Libres - Sauce.; ; ENTRE RIOS: Federacion - S. J. de Feliciano."
+    "ENTRE RIOS: Gualeguay - Gualeguaychu - Islas del Ibicuy.; ; BUENOS AIRES: Baradero - San Pedro - Zarate."
    ],
    "riesgos": "",
-   "id": "smn-5425"
+   "id": "smn-5446"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-25 14:27",
+   "fin": "",
+   "lugares": [
+    "ENTRE RIOS: Gualeguay - Islas del Ibicuy.; ; BUENOS AIRES: Baradero - Campana - Escobar - Exaltacion de la Cruz - Lujan - Malvinas Argentina - Pilar - S. A. de Giles - San A. Areco - San Fernando - San Isidro - Tigre - Zarate.; ; RIO DE LA PLATA: Rio de la Plata Interior."
+   ],
+   "riesgos": "",
+   "id": "smn-5445"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
