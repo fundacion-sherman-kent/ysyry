@@ -1,10 +1,10 @@
 {
- "obtenido": "2026-12-24T18:59:48Z",
+ "obtenido": "2026-12-25T01:28:04Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
-   "ok": false,
-   "error": "<urlopen error timed out>"
+   "ok": true,
+   "avisos_en_el_corredor": 5
   },
   {
    "nombre": "Meteorología de Paraguay",
@@ -14,42 +14,99 @@
   {
    "nombre": "SMN (Argentina)",
    "ok": true,
-   "avisos_en_el_corredor": 2
+   "avisos_en_el_corredor": 0
   },
   {
    "nombre": "GDACS",
    "ok": true,
-   "avisos_en_el_corredor": 3
+   "avisos_en_el_corredor": 1
   }
  ],
  "avisos": [
   {
-   "fuente": "Servicio Meteorológico Nacional (Argentina)",
-   "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "severidad": "",
-   "color": "",
-   "inicio": "2026-12-24 14:25",
-   "fin": "",
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Onda de Calor",
+   "severidad": "Grande Perigo",
+   "color": "#F80703",
+   "inicio": "2026-12-23 12:25",
+   "fin": "2026-12-28 18:00",
    "lugares": [
-    "SANTA FE: Garay.; ; ENTRE RIOS: Federal - La Paz - Parana - Villaguay."
+    "Corumbá",
+    "Cáceres"
    ],
-   "riesgos": "",
-   "id": "smn-5403"
+   "riesgos": "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias. ",
+   "id": "inmet-28966"
   },
   {
-   "fuente": "Servicio Meteorológico Nacional (Argentina)",
-   "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "severidad": "",
-   "color": "",
-   "inicio": "2026-12-24 14:00",
-   "fin": "",
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo Potencial",
+   "color": "#FFFE00",
+   "inicio": "2026-12-27 00:00",
+   "fin": "2026-12-27 23:59",
    "lugares": [
-    "SANTA FE: La Capital.; ; ENTRE RIOS: Diamante - Nogoya - Parana - Tala - Villaguay."
+    "Corumbá",
+    "Ladário",
+    "Porto Murtinho",
+    "Foz do Iguaçu",
+    "Ponta Porã",
+    "Guaíra"
    ],
-   "riesgos": "",
-   "id": "smn-5402"
+   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+   "id": "inmet-28978"
+  },
+  {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo Potencial",
+   "color": "#FFFE00",
+   "inicio": "2026-12-28 00:00",
+   "fin": "2026-12-28 23:59",
+   "lugares": [
+    "Corumbá",
+    "Porto Murtinho",
+    "Foz do Iguaçu",
+    "Ponta Porã",
+    "Guaíra"
+   ],
+   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+   "id": "inmet-28983"
+  },
+  {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo Potencial",
+   "color": "#FFFE00",
+   "inicio": "2026-12-26 00:00",
+   "fin": "2026-12-26 23:59",
+   "lugares": [
+    "Corumbá",
+    "Ladário",
+    "Porto Murtinho",
+    "Ponta Porã",
+    "Guaíra"
+   ],
+   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+   "id": "inmet-28958"
+  },
+  {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Onda de Calor",
+   "severidad": "Grande Perigo",
+   "color": "#F80703",
+   "inicio": "2026-12-23 12:25",
+   "fin": "2026-12-28 18:00",
+   "lugares": [
+    "Corumbá",
+    "Cáceres"
+   ],
+   "riesgos": "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias. ",
+   "id": "inmet-28966"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
@@ -66,38 +123,6 @@
    "id": "gdacs-&amp;eventid=1104326",
    "lat": -15.8222743,
    "lon": -70.0295922
-  },
-  {
-   "fuente": "GDACS (ONU y Comisión Europea)",
-   "pais": "",
-   "fenomeno": "Green flood alert in Paraguay",
-   "severidad": "",
-   "color": "",
-   "inicio": "",
-   "fin": "",
-   "lugares": [
-    "-26.17, -56.00"
-   ],
-   "riesgos": "",
-   "id": "gdacs-&amp;eventid=1104311",
-   "lat": -26.166667,
-   "lon": -56.0
-  },
-  {
-   "fuente": "GDACS (ONU y Comisión Europea)",
-   "pais": "",
-   "fenomeno": "Green flood alert in Argentina",
-   "severidad": "",
-   "color": "",
-   "inicio": "",
-   "fin": "",
-   "lugares": [
-    "-34.46, -58.54"
-   ],
-   "riesgos": "",
-   "id": "gdacs-&amp;eventid=1104305",
-   "lat": -34.4599649,
-   "lon": -58.5390452
   }
  ],
  "no_consultadas": [
