@@ -1,20 +1,20 @@
 {
- "obtenido": "2026-12-26T10:21:13Z",
+ "obtenido": "2026-12-26T17:44:57Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
    "ok": true,
-   "avisos_en_el_corredor": 6
+   "avisos_en_el_corredor": 7
   },
   {
    "nombre": "Meteorología de Paraguay",
    "ok": true,
-   "avisos_en_el_corredor": 0
+   "avisos_en_el_corredor": 1
   },
   {
    "nombre": "SMN (Argentina)",
    "ok": true,
-   "avisos_en_el_corredor": 2
+   "avisos_en_el_corredor": 1
   },
   {
    "nombre": "GDACS",
@@ -29,17 +29,18 @@
    "fenomeno": "Tempestade",
    "severidad": "Perigo Potencial",
    "color": "#FFFE00",
-   "inicio": "2026-12-26 00:00",
+   "inicio": "2026-12-26 08:15",
    "fin": "2026-12-26 23:59",
    "lugares": [
     "Corumbá",
     "Ladário",
     "Porto Murtinho",
+    "Foz do Iguaçu",
     "Ponta Porã",
     "Guaíra"
    ],
    "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "id": "inmet-28958"
+   "id": "inmet-28993"
   },
   {
    "fuente": "INMET (Brasil)",
@@ -126,32 +127,47 @@
    "id": "inmet-28990"
   },
   {
-   "fuente": "Servicio Meteorológico Nacional (Argentina)",
-   "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo",
+   "color": "#F96602",
+   "inicio": "2026-12-27 11:00",
+   "fin": "2026-12-27 23:59",
+   "lugares": [
+    "Foz do Iguaçu",
+    "Guaíra"
+   ],
+   "riesgos": "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações,  queda de árvores e de alagamentos.",
+   "id": "inmet-28994"
+  },
+  {
+   "fuente": "Dirección de Meteorología e Hidrología (Paraguay)",
+   "pais": "PRY",
+   "fenomeno": "Fenómeno esperado: Lluvias con tormentas eléctricas aisladas moderadas y ráfagas de vientos moderadas a fuertes. Ocasional caída de granizos.",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-26 05:52",
+   "inicio": "",
    "fin": "",
    "lugares": [
-    "CHACO: Mayor L. J. Fontana - Tapenaga.; ; SANTA FE: 9 de Julio - Gral Obligado - San Javier - Vera.; ; CORRIENTES: Bella Vista."
+    "Paraguay"
    ],
    "riesgos": "",
-   "id": "smn-5498"
+   "id": "dmh-vigente"
   },
   {
    "fuente": "Servicio Meteorológico Nacional (Argentina)",
    "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-26 05:47",
+   "inicio": "2026-12-26 13:11",
    "fin": "",
    "lugares": [
-    "SANTA FE: Gral Obligado - San Javier.; ; CORRIENTES: Bella Vista - Concepcion - Curuzu Cuatia - Esquina - Goya - Lavalle - Mercedes - Monte Caseros - Paso de los Libres - Saladas - San Martin - San Roque - Sauce.; ; ENTRE RIOS: Federacion - S. J. de Feliciano."
+    "FORMOSA: Formosa - Laishi - Pilcomayo - Pirane."
    ],
    "riesgos": "",
-   "id": "smn-5497"
+   "id": "smn-5510"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
