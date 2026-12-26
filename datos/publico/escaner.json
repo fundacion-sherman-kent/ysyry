@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-26T17:37:56Z",
+ "obtenido": "2026-12-26T21:42:00Z",
  "dias": 14,
  "fuentes": [
   {
@@ -7,14 +7,14 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 2,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 11,
+   "items": 14,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 4,
+   "candidatos": 8,
    "fallos_seguidos": 0
   },
   {
@@ -55,14 +55,14 @@
    "url": "https://www.perfil.com/feed",
    "ok": true,
    "items": 50,
-   "candidatos": 2,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 79,
+   "items": 84,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -95,15 +95,15 @@
    "url": "https://www.elnacional.com.py/feed/",
    "ok": true,
    "items": 65,
-   "candidatos": 5,
+   "candidatos": 6,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.py",
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/category/pais/?outputType=xml",
    "ok": true,
-   "items": 39,
-   "candidatos": 6,
+   "items": 43,
+   "candidatos": 10,
    "fallos_seguidos": 0
   },
   {
@@ -159,7 +159,7 @@
    "url": "https://www.pagina12.com.ar/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 25,
-   "candidatos": 3,
+   "candidatos": 2,
    "fallos_seguidos": 0
   },
   {
@@ -174,7 +174,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 314,
+   "items": 318,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -247,15 +247,15 @@
    "url": "https://www.diarioepoca.com/rss",
    "ok": true,
    "items": 30,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 18,
-   "candidatos": 1,
+   "items": 16,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -655,6 +655,212 @@
     }
    ],
    "id": "82e0f83420",
+   "verificado": true
+  },
+  {
+   "titulo": "Las inundaciones en Paraguay dan la vuelta al mundo y generan alarma por la evacuación de Alberdi",
+   "url": "http://www.lanacion.com.py/pais/2026/12/26/las-inundaciones-en-paraguay-dan-la-vuelta-al-mundo-y-generan-alarma-por-la-evacuacion-de-alberdi/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-26",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Alberdi"
+   ],
+   "ubicacion": [
+    -26.2,
+    -58.14
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais/2026/12/26/las-inundaciones-en-paraguay-dan-la-vuelta-al-mundo-y-generan-alarma-por-la-evacuacion-de-alberdi/"
+    }
+   ],
+   "id": "5b7927f90f",
+   "verificado": true
+  },
+  {
+   "titulo": "Buque Escuela Cañonero Paraguay navega hacia Alberdi para reforzar la evacuación de familias",
+   "url": "http://www.lanacion.com.py/pais/2026/12/26/buque-escuela-canonero-paraguay-navega-hacia-alberdi-para-reforzar-la-evacuacion-de-familias/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-26",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Alberdi"
+   ],
+   "ubicacion": [
+    -26.2,
+    -58.14
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais/2026/12/26/buque-escuela-canonero-paraguay-navega-hacia-alberdi-para-reforzar-la-evacuacion-de-familias/"
+    }
+   ],
+   "id": "878ba5a94d",
+   "verificado": true
+  },
+  {
+   "titulo": "Menor de 15 años desaparece en aguas del río Paraguay en la Costanera Norte de Asunción",
+   "url": "http://www.lanacion.com.py/pais/2026/12/26/menor-de-15-anos-desaparece-en-aguas-del-rio-paraguay-en-la-costanera-norte-de-asuncion/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-26",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais/2026/12/26/menor-de-15-anos-desaparece-en-aguas-del-rio-paraguay-en-la-costanera-norte-de-asuncion/"
+    }
+   ],
+   "id": "fec822684d",
+   "verificado": true
+  },
+  {
+   "titulo": "Inundaciones: evacuan a más de 300 familias de Humaitá con apoyo de Yacyretá",
+   "url": "http://www.lanacion.com.py/pais/2026/12/26/inundaciones-evacuan-a-mas-de-300-familias-de-humaita-con-apoyo-de-yacyreta/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-26",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Yacyretá"
+   ],
+   "ubicacion": [
+    -27.4,
+    -56.72
+   ],
+   "zona": "z4",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais/2026/12/26/inundaciones-evacuan-a-mas-de-300-familias-de-humaita-con-apoyo-de-yacyreta/"
+    }
+   ],
+   "id": "2807796c0f",
+   "verificado": true
+  },
+  {
+   "titulo": "Río Paraguay alcanza los 9,11 metros y supera nuevo récord histórico en Asunción",
+   "url": "https://elnacional.com.py/nacionales/rio-paraguay-alcanza-911-metros-supera-nuevo-record-historico-asuncion-n117370",
+   "dominio": "elnacional.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-26",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "elnacional.com.py",
+     "clase": "prensa",
+     "url": "https://elnacional.com.py/nacionales/rio-paraguay-alcanza-911-metros-supera-nuevo-record-historico-asuncion-n117370"
+    }
+   ],
+   "id": "31835f2bcc",
+   "verificado": true
+  },
+  {
+   "titulo": "Alberdi prepara evacuación voluntaria de 2.000 familias ante avance del río",
+   "url": "https://elnacional.com.py/nacionales/alberdi-prepara-evacuacion-voluntaria-2000-familias-avance-rio-n117366",
+   "dominio": "elnacional.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-26",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, calado y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Villeta",
+    "Alberdi",
+    "Formosa"
+   ],
+   "ubicacion": [
+    -25.51,
+    -57.56
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "elnacional.com.py",
+     "clase": "prensa",
+     "url": "https://elnacional.com.py/nacionales/alberdi-prepara-evacuacion-voluntaria-2000-familias-avance-rio-n117366"
+    }
+   ],
+   "id": "948ad1ec72",
    "verificado": true
   },
   {
@@ -6660,203 +6866,27 @@
    ],
    "id": "40dd4ffa00",
    "verificado": true
-  },
-  {
-   "titulo": "Asunción declara emergencia ambiental en Cateura por riesgo de contaminación del río Paraguay",
-   "url": "http://www.lanacion.com.py/pais/2026/12/18/asuncion-declara-emergencia-ambiental-en-cateura-por-riesgo-de-contaminacion-del-rio-paraguay/",
-   "dominio": "lanacion.com.py",
-   "clase": "prensa",
-   "fecha": "2026-12-18",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [
-    "Asunción"
-   ],
-   "ubicacion": [
-    -25.28,
-    -57.63
-   ],
-   "zona": "z5",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "lanacion.com.py",
-     "clase": "prensa",
-     "url": "http://www.lanacion.com.py/pais/2026/12/18/asuncion-declara-emergencia-ambiental-en-cateura-por-riesgo-de-contaminacion-del-rio-paraguay/"
-    }
-   ],
-   "id": "6eed5a8257",
-   "verificado": true
-  },
-  {
-   "titulo": "A 45 días de gestión, Soledad Núñez busca recuperar una Asunción golpeada",
-   "url": "https://elnacional.com.py/politica/a-45-dias-gestion-soledad-nunez-busca-recuperar-una-asuncion-golpeada-n116983",
-   "dominio": "elnacional.com.py",
-   "clase": "prensa",
-   "fecha": "2026-12-18",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [
-    "Asunción"
-   ],
-   "ubicacion": [
-    -25.28,
-    -57.63
-   ],
-   "zona": "z5",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "elnacional.com.py",
-     "clase": "prensa",
-     "url": "https://elnacional.com.py/politica/a-45-dias-gestion-soledad-nunez-busca-recuperar-una-asuncion-golpeada-n116983"
-    }
-   ],
-   "id": "54a382767b",
-   "verificado": true
-  },
-  {
-   "titulo": "Videos de enfrentamientos generaron rechazo y frenaron donaciones para damnificados",
-   "url": "https://elnacional.com.py/nacionales/videos-enfrentamientos-generaron-rechazo-frenaron-donaciones-damnificados-n116944",
-   "dominio": "elnacional.com.py",
-   "clase": "prensa",
-   "fecha": "2026-12-18",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [
-    "Asunción"
-   ],
-   "ubicacion": [
-    -25.28,
-    -57.63
-   ],
-   "zona": "z5",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "elnacional.com.py",
-     "clase": "prensa",
-     "url": "https://elnacional.com.py/nacionales/videos-enfrentamientos-generaron-rechazo-frenaron-donaciones-damnificados-n116944"
-    }
-   ],
-   "id": "fbf5da6175",
-   "verificado": true
-  },
-  {
-   "titulo": "Cuatro migrantes mueren al encallar una barcaza frente a las costas de Lampedusa (Italia)",
-   "url": "https://www.abc.com.py/internacionales/2026/12/18/cuatro-migrantes-mueren-al-encallar-una-barcaza-frente-a-las-costas-de-lampedusa-italia/",
-   "dominio": "abc.com.py",
-   "clase": "prensa",
-   "fecha": "2026-12-18",
-   "tipos": [
-    [
-     "siniestro",
-     "Siniestro náutico"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 4,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "abc.com.py",
-     "clase": "prensa",
-     "url": "https://www.abc.com.py/internacionales/2026/12/18/cuatro-migrantes-mueren-al-encallar-una-barcaza-frente-a-las-costas-de-lampedusa-italia/"
-    }
-   ],
-   "id": "6b9b5aec6f",
-   "verificado": true
-  },
-  {
-   "titulo": "Persecución, camionetas robadas en Brasil y un prófugo bajo el agua: el contundente golpe al contrabando en Corrientes",
-   "url": "https://www.perfil.com/nea/persecucion-camionetas-robadas-en-brasil-y-un-profugo-bajo-el-agua-el-contundente-golpe-al-contrabando-en-corrientes-aggIj2z5rbGG",
-   "dominio": "perfil.com",
-   "clase": "prensa",
-   "fecha": "2026-12-18",
-   "tipos": [
-    [
-     "detencion",
-     "Detención u operativo contra el crimen organizado"
-    ]
-   ],
-   "lugares": [
-    "Corrientes"
-   ],
-   "ubicacion": [
-    -27.47,
-    -58.83
-   ],
-   "zona": "z5",
-   "cantidad": null,
-   "puntaje": 4,
-   "rio": false,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "perfil.com",
-     "clase": "prensa",
-     "url": "https://www.perfil.com/nea/persecucion-camionetas-robadas-en-brasil-y-un-profugo-bajo-el-agua-el-contundente-golpe-al-contrabando-en-corrientes-aggIj2z5rbGG"
-    }
-   ],
-   "id": "ec4d69a8b8",
-   "verificado": true
-  },
-  {
-   "titulo": "Crecida del río Paraguay: estas son las zonas con nivel de ‘desastre’",
-   "url": "https://www.abc.com.py/clima/2026/12/18/crecida-del-rio-paraguay-estas-son-las-zonas-que-se-encuentran-en-nivel-de-desastre/",
-   "dominio": "abc.com.py",
-   "clase": "prensa",
-   "fecha": "2026-12-18",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, calado y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "abc.com.py",
-     "clase": "prensa",
-     "url": "https://www.abc.com.py/clima/2026/12/18/crecida-del-rio-paraguay-estas-son-las-zonas-que-se-encuentran-en-nivel-de-desastre/"
-    }
-   ],
-   "id": "640e789bcc",
-   "verificado": true
   }
  ],
  "sin_tipo": [
+  {
+   "titulo": "Concepción: después de un mes el río Paraguay experimenta su primer descenso",
+   "url": "https://www.abc.com.py/nacionales/2026/12/26/concepcion-despues-de-un-mes-el-rio-paraguay-experimenta-su-primer-descenso/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-26",
+   "lugares": [
+    "Concepción"
+   ]
+  },
+  {
+   "titulo": "Río Paraguay rompe nuevamente su récord histórico en Asunción: alcanza los 9,11 metros",
+   "url": "https://www.abc.com.py/clima/2026/12/26/rio-paraguay-rompe-nuevamente-su-record-historico-en-asuncion-alcanza-los-911-metros/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-26",
+   "lugares": [
+    "Asunción"
+   ]
+  },
   {
    "titulo": "PLRA rechaza aumento de impuestos y propone incluir fondos de Itaipú y Yacyretá en el presupuesto",
    "url": "https://www.abc.com.py/politica/2026/12/26/plra-rechaza-aumento-de-impuestos-y-propone-incluir-fondos-de-itaipu-y-yacyreta-en-el-presupuesto/",
@@ -6868,13 +6898,11 @@
    ]
   },
   {
-   "titulo": "Río Paraguay vuelve a romper récord histórico en Asunción y llega a 9,09 m",
-   "url": "https://www.abc.com.py/nacionales/2026/12/26/rio-paraguay-vuelve-a-romper-su-record-historico-en-asuncion-y-llega-a-909-m/",
-   "dominio": "abc.com.py",
+   "titulo": "El río Paraguay mantiene su tendencia en ascenso y llega a los 9,11 metros",
+   "url": "http://www.lanacion.com.py/pais/2026/12/26/el-rio-paraguay-mantiene-su-tendencia-en-ascenso-y-llega-a-los-911-metros/",
+   "dominio": "lanacion.com.py",
    "fecha": "2026-12-26",
-   "lugares": [
-    "Asunción"
-   ]
+   "lugares": []
   },
   {
    "titulo": "El río Paraguay sube a 9,09 metros en Asunción y supera registro histórico de hace 43 años",
@@ -6913,6 +6941,16 @@
    ]
   },
   {
+   "titulo": "“Imparable”: preocupa en Reconquista el crecimiento del río Paraná, refuerzan defensas y piden dejar las casas inundadas",
+   "url": "https://www.lanacion.com.ar/sociedad/imparable-preocupa-en-reconquista-el-crecimiento-del-rio-parana-refuerzan-defensas-y-piden-dejar-las-nid26122026/",
+   "dominio": "lanacion.com.ar",
+   "fecha": "2026-12-26",
+   "lugares": [
+    "Reconquista",
+    "Santa Fe"
+   ]
+  },
+  {
    "titulo": "PLRA exige incluir fondos sociales de Itaipú y Yacyretá en el Presupuesto Nacional",
    "url": "https://elnacional.com.py/politica/plra-exige-incluir-fondos-sociales-itaipu-yacyreta-presupuesto-nacional-n117327",
    "dominio": "elnacional.com.py",
@@ -6926,6 +6964,22 @@
    "titulo": "Peñarol-River y Nacional-Boca: cruce de campeones del Río de la Plata para abrir el 2027",
    "url": "https://ladiaria.com.uy/deporte/articulo/2026/12/penarol-river-y-nacional-boca-cruce-de-campeones-del-rio-de-la-plata-para-abrir-el-2027/",
    "dominio": "ladiaria.com.uy",
+   "fecha": "2026-12-26",
+   "lugares": []
+  },
+  {
+   "titulo": "Há meio século no radar da Justiça, Fahd Jamil fecha 2026 com zero condenações",
+   "url": "https://www.campograndenews.com.br/cidades/interior/ha-meio-seculo-no-radar-da-justica-fahd-jamil-fecha-2026-com-zero-condenacoes",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-26",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Após cheias, usina na divisa de MS com SP prevê fechar comportas",
+   "url": "https://www.campograndenews.com.br/cidades/interior/apos-cheias-usina-na-divisa-de-ms-com-sp-preve-fechar-comportas",
+   "dominio": "campograndenews.com.br",
    "fecha": "2026-12-26",
    "lugares": []
   },
@@ -6948,21 +7002,21 @@
    ]
   },
   {
-   "titulo": "Cheia histórica do Rio Dourados ainda afeta abastecimento de energia",
-   "url": "https://www.campograndenews.com.br/cidades/interior/cheia-historica-do-rio-dourados-ainda-afeta-abastecimento-de-energia",
-   "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-26",
-   "lugares": [
-    "Dourados"
-   ]
-  },
-  {
    "titulo": "Polícia Militar prende homem por porte ilegal de arma de fogo em Antônio João",
    "url": "https://www.pontaporainforma.com.br/policia-militar-prende-homem-por-porte-ilegal-de-arma-de-fogo-em-antonio-joao/",
    "dominio": "pontaporainforma.com.br",
    "fecha": "2026-12-26",
    "lugares": [
     "Antônio João"
+   ]
+  },
+  {
+   "titulo": "Resgate de pessoas ilhadas, buscas com cães e distribuição de alimentos: veja como será a missão de bombeiros brasileiros no Paraguai",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/26/missao-bombeiros-paraguai.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-26",
+   "lugares": [
+    "Foz do Iguaçu"
    ]
   },
   {
@@ -7012,26 +7066,8 @@
    ]
   },
   {
-   "titulo": "Entre aguas cloacales y solidaridad: así fue la Navidad en La Tosquera",
-   "url": "https://www.diarioepoca.com/1398433-entre-aguas-cloacales-y-solidaridad-asi-fue-la-navidad-en-la-tosquera",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-12-26",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "El río volvió a crecer en la capital y quedó cerca del récord de 1998",
-   "url": "https://www.diarioepoca.com/1398432-el-rio-volvio-a-crecer-en-la-capital-y-quedo-cerca-del-record-de-1998",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-12-26",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Río Paraguay rompe nuevamente su récord histórico en Asunción: alcanza los 9,11 metros",
-   "url": "https://www.abc.com.py/clima/2026/12/26/rio-paraguay-rompe-nuevamente-su-record-historico-en-asuncion-alcanza-los-911-metros/",
+   "titulo": "Río Paraguay vuelve a romper récord histórico en Asunción y llega a 9,09 m",
+   "url": "https://www.abc.com.py/nacionales/2026/12/26/rio-paraguay-vuelve-a-romper-su-record-historico-en-asuncion-y-llega-a-909-m/",
    "dominio": "abc.com.py",
    "fecha": "2026-12-26",
    "lugares": [
@@ -7039,19 +7075,21 @@
    ]
   },
   {
-   "titulo": "FFAA recuperan el cuerpo de un trabajador tras el vuelco de una barcaza en Tipuani",
-   "url": "https://www.opinion.com.bo/pais/ffaa-recuperan-cuerpo-trabajador-vuelco-barcaza-tipuani/202612252032571001006.html",
-   "dominio": "opinion.com.bo",
-   "fecha": "2026-12-26",
-   "lugares": []
-  },
-  {
-   "titulo": "Carros roubados em Campo Grande e Corumbá são recuperados na Bolívia",
-   "url": "https://acritica.net/policia/carros-roubados-ms-recuperados-bolivia/",
+   "titulo": "Cheia do Rio Dourados destrói parte da rede elétrica e mantém imóveis sem energia",
+   "url": "https://acritica.net/cidades/cheia-rio-dourados-falta-energia/",
    "dominio": "acritica.net",
    "fecha": "2026-12-26",
    "lugares": [
-    "Corumbá"
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "Câmeras flagram invasão de casa e dois suspeitos são presos em MS",
+   "url": "https://acritica.net/policia/roubo-residencia-ponta-pora/",
+   "dominio": "acritica.net",
+   "fecha": "2026-12-26",
+   "lugares": [
+    "Ponta Porã"
    ]
   },
   {
@@ -7082,6 +7120,49 @@
    ]
   },
   {
+   "titulo": "Cheia histórica do Rio Dourados ainda afeta abastecimento de energia",
+   "url": "https://www.campograndenews.com.br/cidades/interior/cheia-historica-do-rio-dourados-ainda-afeta-abastecimento-de-energia",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-26",
+   "lugares": [
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "Entre aguas cloacales y solidaridad: así fue la Navidad en La Tosquera",
+   "url": "https://www.diarioepoca.com/1398433-entre-aguas-cloacales-y-solidaridad-asi-fue-la-navidad-en-la-tosquera",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-26",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "El río volvió a crecer en la capital y quedó cerca del récord de 1998",
+   "url": "https://www.diarioepoca.com/1398432-el-rio-volvio-a-crecer-en-la-capital-y-quedo-cerca-del-record-de-1998",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-26",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "FFAA recuperan el cuerpo de un trabajador tras el vuelco de una barcaza en Tipuani",
+   "url": "https://www.opinion.com.bo/pais/ffaa-recuperan-cuerpo-trabajador-vuelco-barcaza-tipuani/202612252032571001006.html",
+   "dominio": "opinion.com.bo",
+   "fecha": "2026-12-26",
+   "lugares": []
+  },
+  {
+   "titulo": "Carros roubados em Campo Grande e Corumbá são recuperados na Bolívia",
+   "url": "https://acritica.net/policia/carros-roubados-ms-recuperados-bolivia/",
+   "dominio": "acritica.net",
+   "fecha": "2026-12-26",
+   "lugares": [
+    "Corumbá"
+   ]
+  },
+  {
    "titulo": "Canindeyú, de frontera agrícola a polo de valor",
    "url": "https://www.abc.com.py/negocios/abc-campo/2026/12/26/canindeyu-de-frontera-agricola-a-polo-de-valor/",
    "dominio": "abc.com.py",
@@ -7109,15 +7190,6 @@
    ]
   },
   {
-   "titulo": "Pai e filho de 10 anos morrem em acidente entre três carros na BR-277, no Paraná",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/25/pai-e-filho-de-10-anos-morrem-em-acidente-entre-tres-carros-na-br-277-no-parana.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-25",
-   "lugares": [
-    "Foz do Iguaçu"
-   ]
-  },
-  {
    "titulo": "Alberdi en máxima alerta: temen que el río Paraguay desborde el muro construido tras la tragedia de 1983",
    "url": "https://www.abc.com.py/clima/2026/12/25/alberdi-en-maxima-alerta-temen-que-el-rio-paraguay-desborde-el-muro-construido-tras-la-tragedia-de-1983/",
    "dominio": "abc.com.py",
@@ -7133,6 +7205,15 @@
    "fecha": "2026-12-25",
    "lugares": [
     "Asunción"
+   ]
+  },
+  {
+   "titulo": "Pai e filho de 10 anos morrem em acidente entre três carros na BR-277, no Paraná",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/25/pai-e-filho-de-10-anos-morrem-em-acidente-entre-tres-carros-na-br-277-no-parana.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-25",
+   "lugares": [
+    "Foz do Iguaçu"
    ]
   },
   {
@@ -7864,78 +7945,6 @@
    "fecha": "2026-12-23",
    "lugares": [
     "Dourados"
-   ]
-  },
-  {
-   "titulo": "Filhote de harpia que viajou mais de 2 mil km para reabilitação no Paraná foi encontrado no chão e passa por avaliação de capacidade de voo",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/23/filhote-harpia-chao-arvore-derrubada-reabilitacao-acre-parana.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-23",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "Hallaron a correntino desorientado en Garupá y lo reunieron con su hermano",
-   "url": "https://www.primeraedicion.com.ar/nota/101171589/desorientado-en-garupa-y-lo-reunieron-con-su-hermano-santa-ana/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-23",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Desmontaron bosque nativo en las 600 Hectáreas de Iguazú y aplicaron una multa millonaria",
-   "url": "https://www.primeraedicion.com.ar/nota/101171563/multa-desmonte-bosque-nativo-puerto-iguazu/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-23",
-   "lugares": [
-    "Puerto Iguazú"
-   ]
-  },
-  {
-   "titulo": "Moto \"clonada\" é apreendida e dois levados à delegacia",
-   "url": "https://www.douradosnews.com.br/policia/2026/12/23/moto-clonada-e-apreendida-e-dois-levados-a-delegacia.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-23",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Barragem de hidrelétrica rompe e agrava enchente do rio Dourados em MS",
-   "url": "https://www.pontaporainforma.com.br/rompe-e-agrava-enchente-do-rio-dourados/",
-   "dominio": "pontaporainforma.com.br",
-   "fecha": "2026-12-23",
-   "lugares": [
-    "Dourados"
-   ]
-  },
-  {
-   "titulo": "Juró el nuevo fiscal de Estado con reclamos a Nación como prioridad",
-   "url": "https://www.diarioepoca.com/1398265-juro-el-nuevo-fiscal-de-estado-con-reclamos-a-nacion-como-prioridad",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-12-23",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Río Paraguay alcanza los 8,70 metros en Asunción y se acerca al récord histórico",
-   "url": "https://elnacional.com.py/nacionales/rio-paraguay-alcanza-870-metros-asuncion-acerca-record-historico-n117146",
-   "dominio": "elnacional.com.py",
-   "fecha": "2026-12-22",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Policía activa búsqueda de hombre de 32 años desaparecido en Asunción",
-   "url": "https://www.abc.com.py/policiales/2026/12/22/policia-activa-busqueda-de-hombre-de-32-anos-desaparecido-en-asuncion/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-22",
-   "lugares": [
-    "Asunción"
    ]
   }
  ]
