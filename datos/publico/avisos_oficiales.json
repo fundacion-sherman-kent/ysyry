@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-26T17:44:57Z",
+ "obtenido": "2026-12-26T22:06:25Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
@@ -144,7 +144,7 @@
   {
    "fuente": "Dirección de Meteorología e Hidrología (Paraguay)",
    "pais": "PRY",
-   "fenomeno": "Fenómeno esperado: Lluvias con tormentas eléctricas aisladas moderadas y ráfagas de vientos moderadas a fuertes. Ocasional caída de granizos.",
+   "fenomeno": "Fenómeno esperado: Lluvias con tormentas eléctricas puntualmente intensas y ráfagas de vientos moderadas a fuertes.",
    "severidad": "",
    "color": "",
    "inicio": "",
@@ -158,16 +158,16 @@
   {
    "fuente": "Servicio Meteorológico Nacional (Argentina)",
    "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-26 13:11",
+   "inicio": "2026-12-26 17:08",
    "fin": "",
    "lugares": [
-    "FORMOSA: Formosa - Laishi - Pilcomayo - Pirane."
+    "FORMOSA: Bermejo - Patino - Pilagas - Pirane."
    ],
    "riesgos": "",
-   "id": "smn-5510"
+   "id": "smn-5517"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
