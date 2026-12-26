@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-26T01:23:37Z",
+ "obtenido": "2026-12-26T10:21:13Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
@@ -14,7 +14,7 @@
   {
    "nombre": "SMN (Argentina)",
    "ok": true,
-   "avisos_en_el_corredor": 1
+   "avisos_en_el_corredor": 2
   },
   {
    "nombre": "GDACS",
@@ -23,6 +23,24 @@
   }
  ],
  "avisos": [
+  {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo Potencial",
+   "color": "#FFFE00",
+   "inicio": "2026-12-26 00:00",
+   "fin": "2026-12-26 23:59",
+   "lugares": [
+    "Corumbá",
+    "Ladário",
+    "Porto Murtinho",
+    "Ponta Porã",
+    "Guaíra"
+   ],
+   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+   "id": "inmet-28958"
+  },
   {
    "fuente": "INMET (Brasil)",
    "pais": "BRA",
@@ -55,24 +73,6 @@
    ],
    "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
    "id": "inmet-28983"
-  },
-  {
-   "fuente": "INMET (Brasil)",
-   "pais": "BRA",
-   "fenomeno": "Tempestade",
-   "severidad": "Perigo Potencial",
-   "color": "#FFFE00",
-   "inicio": "2026-12-26 00:00",
-   "fin": "2026-12-26 23:59",
-   "lugares": [
-    "Corumbá",
-    "Ladário",
-    "Porto Murtinho",
-    "Ponta Porã",
-    "Guaíra"
-   ],
-   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "id": "inmet-28958"
   },
   {
    "fuente": "INMET (Brasil)",
@@ -128,16 +128,30 @@
   {
    "fuente": "Servicio Meteorológico Nacional (Argentina)",
    "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-25 22:01",
+   "inicio": "2026-12-26 05:52",
    "fin": "",
    "lugares": [
-    "ENTRE RIOS: Colon - Concepcion del Ururguay - Gualeguay - Gualeguaychu - Islas del Ibicuy - Nogoya - Tala."
+    "CHACO: Mayor L. J. Fontana - Tapenaga.; ; SANTA FE: 9 de Julio - Gral Obligado - San Javier - Vera.; ; CORRIENTES: Bella Vista."
    ],
    "riesgos": "",
-   "id": "smn-5471"
+   "id": "smn-5498"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-26 05:47",
+   "fin": "",
+   "lugares": [
+    "SANTA FE: Gral Obligado - San Javier.; ; CORRIENTES: Bella Vista - Concepcion - Curuzu Cuatia - Esquina - Goya - Lavalle - Mercedes - Monte Caseros - Paso de los Libres - Saladas - San Martin - San Roque - Sauce.; ; ENTRE RIOS: Federacion - S. J. de Feliciano."
+   ],
+   "riesgos": "",
+   "id": "smn-5497"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
