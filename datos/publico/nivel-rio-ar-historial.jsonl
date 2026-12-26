@@ -3024,3 +3024,61 @@
 {"id": 1699, "estacion": "Nueva Palmira", "fecha": "2026-12-23", "nivel_m": 1.443}
 {"id": 85, "estacion": "Buenos Aires", "fecha": "2026-12-24", "nivel_m": 1.096}
 {"id": 1699, "estacion": "Nueva Palmira", "fecha": "2026-12-24", "nivel_m": 1.472}
+{"id": 14, "estacion": "Posadas", "fecha": "2026-12-25", "nivel_m": 10.29}
+{"id": 14, "estacion": "Posadas", "fecha": "2026-12-26", "nivel_m": 10.25}
+{"id": 15, "estacion": "Ituzaingó", "fecha": "2026-12-25", "nivel_m": 4.86}
+{"id": 15, "estacion": "Ituzaingó", "fecha": "2026-12-26", "nivel_m": 4.84}
+{"id": 18, "estacion": "Paso de la Patria", "fecha": "2026-12-25", "nivel_m": 8.69}
+{"id": 18, "estacion": "Paso de la Patria", "fecha": "2026-12-26", "nivel_m": 8.71}
+{"id": 19, "estacion": "Corrientes", "fecha": "2026-12-25", "nivel_m": 8.15}
+{"id": 19, "estacion": "Corrientes", "fecha": "2026-12-26", "nivel_m": 8.16}
+{"id": 20, "estacion": "Barranqueras", "fecha": "2026-12-25", "nivel_m": 7.92}
+{"id": 20, "estacion": "Barranqueras", "fecha": "2026-12-26", "nivel_m": 7.96}
+{"id": 21, "estacion": "Empedrado", "fecha": "2026-12-25", "nivel_m": 6.74}
+{"id": 21, "estacion": "Empedrado", "fecha": "2026-12-26", "nivel_m": 6.75}
+{"id": 22, "estacion": "Bella Vista", "fecha": "2026-12-25", "nivel_m": 6.98}
+{"id": 22, "estacion": "Bella Vista", "fecha": "2026-12-26", "nivel_m": 6.98}
+{"id": 23, "estacion": "Goya", "fecha": "2026-12-25", "nivel_m": 6.38}
+{"id": 23, "estacion": "Goya", "fecha": "2026-12-26", "nivel_m": 6.43}
+{"id": 24, "estacion": "Reconquista", "fecha": "2026-12-25", "nivel_m": 6.01}
+{"id": 24, "estacion": "Reconquista", "fecha": "2026-12-26", "nivel_m": 6.09}
+{"id": 25, "estacion": "Esquina", "fecha": "2026-12-25", "nivel_m": 5.55}
+{"id": 25, "estacion": "Esquina", "fecha": "2026-12-26", "nivel_m": 5.61}
+{"id": 26, "estacion": "La Paz", "fecha": "2026-12-25", "nivel_m": 6.13}
+{"id": 26, "estacion": "La Paz", "fecha": "2026-12-26", "nivel_m": 6.12}
+{"id": 28, "estacion": "Hernandarias", "fecha": "2026-12-25", "nivel_m": 5.94}
+{"id": 28, "estacion": "Hernandarias", "fecha": "2026-12-26", "nivel_m": 5.98}
+{"id": 29, "estacion": "Paraná", "fecha": "2026-12-25", "nivel_m": 5.5}
+{"id": 29, "estacion": "Paraná", "fecha": "2026-12-26", "nivel_m": 5.52}
+{"id": 30, "estacion": "Santa Fe", "fecha": "2026-12-25", "nivel_m": 5.61}
+{"id": 30, "estacion": "Santa Fe", "fecha": "2026-12-26", "nivel_m": 5.63}
+{"id": 31, "estacion": "Diamante", "fecha": "2026-12-25", "nivel_m": 5.73}
+{"id": 31, "estacion": "Diamante", "fecha": "2026-12-26", "nivel_m": 5.76}
+{"id": 32, "estacion": "Victoria", "fecha": "2026-12-25", "nivel_m": 5.18}
+{"id": 32, "estacion": "Victoria", "fecha": "2026-12-26", "nivel_m": 5.76}
+{"id": 33, "estacion": "San Lorenzo (San Martín)", "fecha": "2026-12-25", "nivel_m": 5.36}
+{"id": 33, "estacion": "San Lorenzo (San Martín)", "fecha": "2026-12-26", "nivel_m": 5.38}
+{"id": 34, "estacion": "Rosario", "fecha": "2026-12-25", "nivel_m": 5.01}
+{"id": 34, "estacion": "Rosario", "fecha": "2026-12-26", "nivel_m": 5.01}
+{"id": 35, "estacion": "Villa Constitución", "fecha": "2026-12-25", "nivel_m": 4.15}
+{"id": 35, "estacion": "Villa Constitución", "fecha": "2026-12-26", "nivel_m": 4.17}
+{"id": 36, "estacion": "San Nicolás", "fecha": "2026-12-25", "nivel_m": 3.89}
+{"id": 36, "estacion": "San Nicolás", "fecha": "2026-12-26", "nivel_m": 3.87}
+{"id": 38, "estacion": "San Pedro", "fecha": "2026-12-25", "nivel_m": 2.99}
+{"id": 38, "estacion": "San Pedro", "fecha": "2026-12-26", "nivel_m": 2.99}
+{"id": 39, "estacion": "Baradero", "fecha": "2026-12-25", "nivel_m": 2.69}
+{"id": 39, "estacion": "Baradero", "fecha": "2026-12-26", "nivel_m": 2.77}
+{"id": 40, "estacion": "Zárate", "fecha": "2026-12-25", "nivel_m": 1.25}
+{"id": 40, "estacion": "Zárate", "fecha": "2026-12-26", "nivel_m": 1.41}
+{"id": 41, "estacion": "Campana", "fecha": "2026-12-25", "nivel_m": 1.0}
+{"id": 41, "estacion": "Campana", "fecha": "2026-12-26", "nivel_m": 1.2}
+{"id": 43, "estacion": "Villa Paranacito", "fecha": "2026-12-25", "nivel_m": 2.1}
+{"id": 43, "estacion": "Villa Paranacito", "fecha": "2026-12-26", "nivel_m": 2.2}
+{"id": 45, "estacion": "Ibicuy", "fecha": "2026-12-25", "nivel_m": 1.8}
+{"id": 45, "estacion": "Ibicuy", "fecha": "2026-12-26", "nivel_m": 1.8}
+{"id": 57, "estacion": "Puerto Formosa", "fecha": "2026-12-25", "nivel_m": 9.94}
+{"id": 57, "estacion": "Puerto Formosa", "fecha": "2026-12-26", "nivel_m": 10.11}
+{"id": 79, "estacion": "Concordia", "fecha": "2026-12-25", "nivel_m": 11.34}
+{"id": 79, "estacion": "Concordia", "fecha": "2026-12-26", "nivel_m": 11.66}
+{"id": 85, "estacion": "Buenos Aires", "fecha": "2026-12-25", "nivel_m": 1.339}
+{"id": 1699, "estacion": "Nueva Palmira", "fecha": "2026-12-25", "nivel_m": 1.649}
