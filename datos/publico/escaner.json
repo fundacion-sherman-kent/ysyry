@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-27T05:31:42Z",
+ "obtenido": "2026-12-27T13:01:56Z",
  "dias": 14,
  "fuentes": [
   {
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 9,
+   "candidatos": 8,
    "fallos_seguidos": 0
   },
   {
@@ -55,15 +55,15 @@
    "url": "https://www.perfil.com/feed",
    "ok": true,
    "items": 50,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 87,
-   "candidatos": 1,
+   "items": 96,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -95,7 +95,7 @@
    "url": "https://www.elnacional.com.py/feed/",
    "ok": true,
    "items": 65,
-   "candidatos": 6,
+   "candidatos": 5,
    "fallos_seguidos": 0
   },
   {
@@ -103,7 +103,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/category/pais/?outputType=xml",
    "ok": true,
    "items": 39,
-   "candidatos": 11,
+   "candidatos": 10,
    "fallos_seguidos": 0
   },
   {
@@ -254,7 +254,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 17,
+   "items": 18,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -301,11 +301,10 @@
   {
    "dominio": "pantanalnews.com.br",
    "url": "https://pantanalnews.com.br/feed/",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 10,
    "candidatos": 0,
-   "error": "HTTP Error 415: Unsupported Media Type",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 0
   }
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
@@ -6885,12 +6884,30 @@
    ]
   },
   {
-   "titulo": "Los cuadernos de Pilar (I)",
-   "url": "http://www.lanacion.com.py/gran-diario-domingo/2026/12/27/los-cuadernos-de-pilar-i/",
+   "titulo": "Asunción: trasladan basura al Bajo Chaco ante el avance del río Paraguay en Cateura",
+   "url": "http://www.lanacion.com.py/pais/2026/12/27/asuncion-trasladan-basura-al-bajo-chaco-ante-el-avance-del-rio-paraguay-en-cateura/",
    "dominio": "lanacion.com.py",
    "fecha": "2026-12-27",
    "lugares": [
-    "Pilar"
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Nuevo récord del río Paraguay en Asunción: llegó a los 9,14 metros en la última lectura",
+   "url": "http://www.lanacion.com.py/pais/2026/12/27/nuevo-record-del-rio-paraguay-en-asuncion-llego-a-los-914-metros-en-la-ultima-lectura/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-27",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Asunción y Buenos Aires estarán conectadas con vuelos diarios desde marzo de 2027",
+   "url": "http://www.lanacion.com.py/foco/2026/12/27/asuncion-y-buenos-aires-estaran-conectadas-con-vuelos-diarios-desde-marzo-de-2027/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-27",
+   "lugares": [
+    "Asunción"
    ]
   },
   {
@@ -6909,6 +6926,15 @@
    "fecha": "2026-12-27",
    "lugares": [
     "Yacyretá"
+   ]
+  },
+  {
+   "titulo": "Los cuadernos de Pilar (I)",
+   "url": "http://www.lanacion.com.py/gran-diario-domingo/2026/12/27/los-cuadernos-de-pilar-i/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-27",
+   "lugares": [
+    "Pilar"
    ]
   },
   {
@@ -6938,6 +6964,15 @@
    ]
   },
   {
+   "titulo": "Padre e hijo misioneros cayeron en el tiroteo que desmanteló a la “Banda narco del peaje”",
+   "url": "https://www.primeraedicion.com.ar/nota/101172443/padre-e-hijo-misioneros-cayeron-en-el-tiroteo-que-desmantelo-a-la-banda-narco-del-peaje/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-27",
+   "lugares": [
+    "Santa Fe"
+   ]
+  },
+  {
    "titulo": "Rescataron a un hombre que cayó accidentalmente a un arroyo en Posadas",
    "url": "https://www.primeraedicion.com.ar/nota/101172429/rescataron-a-un-hombre-que-cayo-accidentalmente-a-un-arroyo-en-posadas/",
    "dominio": "primeraedicion.com.ar",
@@ -6956,12 +6991,12 @@
    ]
   },
   {
-   "titulo": "Concepción: después de un mes el río Paraguay experimenta su primer descenso",
-   "url": "https://www.abc.com.py/nacionales/2026/12/26/concepcion-despues-de-un-mes-el-rio-paraguay-experimenta-su-primer-descenso/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-26",
+   "titulo": "Polícia recupera motocicleta furtada e apreende dois adolescentes",
+   "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/27/pollicia-recupera-motocicleta-furtada-e-apreende-dois-adolescentes.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-27",
    "lugares": [
-    "Concepción"
+    "Dourados"
    ]
   },
   {
@@ -6990,39 +7025,11 @@
    ]
   },
   {
-   "titulo": "“Imparable”: preocupa en Reconquista el crecimiento del río Paraná, refuerzan defensas y piden dejar las casas inundadas",
-   "url": "https://www.lanacion.com.ar/sociedad/imparable-preocupa-en-reconquista-el-crecimiento-del-rio-parana-refuerzan-defensas-y-piden-dejar-las-nid26122026/",
-   "dominio": "lanacion.com.ar",
-   "fecha": "2026-12-26",
-   "lugares": [
-    "Reconquista",
-    "Santa Fe"
-   ]
-  },
-  {
    "titulo": "Peñarol-River y Nacional-Boca: cruce de campeones del Río de la Plata para abrir el 2027",
    "url": "https://ladiaria.com.uy/deporte/articulo/2026/12/penarol-river-y-nacional-boca-cruce-de-campeones-del-rio-de-la-plata-para-abrir-el-2027/",
    "dominio": "ladiaria.com.uy",
    "fecha": "2026-12-26",
    "lugares": []
-  },
-  {
-   "titulo": "Motoristas retiram barreiras na MS-276 e PMR alerta para risco de desmoronamento",
-   "url": "https://www.campograndenews.com.br/cidades/interior/motoristas-retiram-barreiras-na-ms-276-e-pmr-alerta-para-risco-de-desmoronamento",
-   "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-26",
-   "lugares": [
-    "Dourados"
-   ]
-  },
-  {
-   "titulo": "Há meio século no radar da Justiça, Fahd Jamil fecha 2026 com zero condenações",
-   "url": "https://www.campograndenews.com.br/cidades/interior/ha-meio-seculo-no-radar-da-justica-fahd-jamil-fecha-2026-com-zero-condenacoes",
-   "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-26",
-   "lugares": [
-    "Ponta Porã"
-   ]
   },
   {
    "titulo": "Polícia Militar prende homem por porte ilegal de arma de fogo em Antônio João",
@@ -7061,12 +7068,12 @@
    ]
   },
   {
-   "titulo": "Missão humanitária com 38 bombeiros brasileiros parte do Paraná para ajudar vítimas de inundações no Paraguai",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/26/missao-humanitaria-no-paraguai.ghtml",
-   "dominio": "g1.globo.com",
+   "titulo": "Concepción: después de un mes el río Paraguay experimenta su primer descenso",
+   "url": "https://www.abc.com.py/nacionales/2026/12/26/concepcion-despues-de-un-mes-el-rio-paraguay-experimenta-su-primer-descenso/",
+   "dominio": "abc.com.py",
    "fecha": "2026-12-26",
    "lugares": [
-    "Foz do Iguaçu"
+    "Concepción"
    ]
   },
   {
@@ -7098,15 +7105,6 @@
    ]
   },
   {
-   "titulo": "Cheia do Rio Dourados destrói parte da rede elétrica e mantém imóveis sem energia",
-   "url": "https://acritica.net/cidades/cheia-rio-dourados-falta-energia/",
-   "dominio": "acritica.net",
-   "fecha": "2026-12-26",
-   "lugares": [
-    "Dourados"
-   ]
-  },
-  {
    "titulo": "Homem é preso com carabina municiada",
    "url": "https://www.douradosnews.com.br/policia/2026/12/26/homem-e-preso-com-carabina-municiada.html",
    "dominio": "douradosnews.com.br",
@@ -7119,6 +7117,52 @@
    "titulo": "Cheia histórica do Rio Dourados mantém imóveis sem energia",
    "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/26/cheia-historica-do-rio-dourados-mantem-imoveis-sem-energia.html",
    "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-26",
+   "lugares": [
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "“Imparable”: preocupa en Reconquista el crecimiento del río Paraná, refuerzan defensas y piden dejar las casas inundadas",
+   "url": "https://www.lanacion.com.ar/sociedad/imparable-preocupa-en-reconquista-el-crecimiento-del-rio-parana-refuerzan-defensas-y-piden-dejar-las-nid26122026/",
+   "dominio": "lanacion.com.ar",
+   "fecha": "2026-12-26",
+   "lugares": [
+    "Reconquista",
+    "Santa Fe"
+   ]
+  },
+  {
+   "titulo": "Motoristas retiram barreiras na MS-276 e PMR alerta para risco de desmoronamento",
+   "url": "https://www.campograndenews.com.br/cidades/interior/motoristas-retiram-barreiras-na-ms-276-e-pmr-alerta-para-risco-de-desmoronamento",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-26",
+   "lugares": [
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "Há meio século no radar da Justiça, Fahd Jamil fecha 2026 com zero condenações",
+   "url": "https://www.campograndenews.com.br/cidades/interior/ha-meio-seculo-no-radar-da-justica-fahd-jamil-fecha-2026-com-zero-condenacoes",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-26",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Missão humanitária com 38 bombeiros brasileiros parte do Paraná para ajudar vítimas de inundações no Paraguai",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/26/missao-humanitaria-no-paraguai.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-26",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Cheia do Rio Dourados destrói parte da rede elétrica e mantém imóveis sem energia",
+   "url": "https://acritica.net/cidades/cheia-rio-dourados-falta-energia/",
+   "dominio": "acritica.net",
    "fecha": "2026-12-26",
    "lugares": [
     "Dourados"
@@ -7294,15 +7338,6 @@
    ]
   },
   {
-   "titulo": "El río Paraguay baja un centímetro y se mantiene en 9,01 metros en Asunción",
-   "url": "http://www.lanacion.com.py/pais/2026/12/25/el-rio-paraguay-baja-un-centimetro-y-se-mantiene-en-901-metros-en-asuncion/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-25",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
    "titulo": "Alberdi en máxima alerta: temen que el río Paraguay desborde el muro construido tras la tragedia de 1983",
    "url": "https://www.abc.com.py/clima/2026/12/25/alberdi-en-maxima-alerta-temen-que-el-rio-paraguay-desborde-el-muro-construido-tras-la-tragedia-de-1983/",
    "dominio": "abc.com.py",
@@ -7315,6 +7350,15 @@
    "titulo": "Tregua de Navidad: río Paraguay retrocede un centímetro en Asunción",
    "url": "https://www.abc.com.py/nacionales/2026/12/25/tregua-de-navidad-rio-paraguay-retrocede-un-centimetro-en-asuncion/",
    "dominio": "abc.com.py",
+   "fecha": "2026-12-25",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "El río Paraguay baja un centímetro y se mantiene en 9,01 metros en Asunción",
+   "url": "http://www.lanacion.com.py/pais/2026/12/25/el-rio-paraguay-baja-un-centimetro-y-se-mantiene-en-901-metros-en-asuncion/",
+   "dominio": "lanacion.com.py",
    "fecha": "2026-12-25",
    "lugares": [
     "Asunción"
@@ -7900,49 +7944,6 @@
    "lugares": [
     "Ponta Porã"
    ]
-  },
-  {
-   "titulo": "Feria navideña de emprendedores reúne a familias y ofrece productos en Ciudad del Este",
-   "url": "http://www.lanacion.com.py/negocios/2026/12/23/feria-navidena-de-emprendedores-reune-a-familias-y-ofrece-productos-en-ciudad-del-este/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-23",
-   "lugares": [
-    "Ciudad del Este",
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "“Era parceira para tudo”, lamenta filha de mulher arrastada e morta pelas águas",
-   "url": "https://www.campograndenews.com.br/cidades/interior/era-parceira-para-tudo-lamenta-filha-de-mulher-arrastada-e-morta-pelas-aguas",
-   "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-23",
-   "lugares": [
-    "Ponta Porã"
-   ]
-  },
-  {
-   "titulo": "Rio Paraná expulsa 15 mil bovinos de fazendas em Batayporã",
-   "url": "https://correiodoestado.com.br/cidades/2026/12/23/rio-parana-expulsa-15-mil-bovinos-de-fazendas-em-bataypora.html",
-   "dominio": "correiodoestado.com.br",
-   "fecha": "2026-12-23",
-   "lugares": []
-  },
-  {
-   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-23",
-   "lugares": [
-    "Itaipú",
-    "Santa Terezinha de Itaipu"
-   ]
-  },
-  {
-   "titulo": "Río Paraguay alcanza 8,82 metros y supera un registro de 121 años",
-   "url": "https://www.abc.com.py/nacionales/2026/12/23/rio-paraguay-alcanza-882-metros-y-advierten-que-superaria-los-9-metros-en-los-proximos-dias/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-23",
-   "lugares": []
   }
  ]
 }
