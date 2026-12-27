@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-26T22:30:20Z",
+ "obtenido": "2026-12-27T06:40:26Z",
  "fuente": {
   "nombre": "Mareógrafos de la red del Servicio de Hidrografía Naval (Argentina), publicados por el INA",
   "url": "https://alerta.ina.gob.ar/",
@@ -11,22 +11,22 @@
    "lat": -35.015,
    "lon": -57.536,
    "propietario": "Servicio de Hidrografía Naval",
-   "hora_local": "2026-12-26 18:54",
-   "nivel_m": 1.56,
-   "media_dia_m": 1.306,
-   "dia_media": "2026-12-25",
-   "var_cm": 26
+   "hora_local": "2026-12-26 23:54",
+   "nivel_m": 1.1,
+   "media_dia_m": 1.262,
+   "dia_media": "2026-12-26",
+   "var_cm": -4
   },
   {
    "nombre": "Pilote Norden",
    "lat": -34.626,
    "lon": -57.927,
    "propietario": "CARP",
-   "hora_local": "2026-12-26 18:48",
-   "nivel_m": 1.74,
-   "media_dia_m": 1.369,
-   "dia_media": "2026-12-25",
-   "var_cm": null
+   "hora_local": "2026-12-26 23:48",
+   "nivel_m": 1.36,
+   "media_dia_m": 1.3,
+   "dia_media": "2026-12-26",
+   "var_cm": -7
   }
  ]
 }
