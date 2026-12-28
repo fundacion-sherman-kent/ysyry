@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-27T19:53:07Z",
+ "obtenido": "2026-12-28T01:23:54Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
@@ -19,7 +19,7 @@
   {
    "nombre": "GDACS",
    "ok": true,
-   "avisos_en_el_corredor": 1
+   "avisos_en_el_corredor": 0
   }
  ],
  "avisos": [
@@ -62,7 +62,7 @@
   {
    "fuente": "Dirección de Meteorología e Hidrología (Paraguay)",
    "pais": "PRY",
-   "fenomeno": "Fenómeno esperado: Lluvias con tormentas eléctricas moderadas a fuertes y ráfagas de vientos moderadas a fuertes.",
+   "fenomeno": "Fenómeno esperado: Lluvias con tormentas eléctricas moderadas a fuertes, ráfagas de vientos moderadas a fuertes y la probabilidad de caída de granizos.",
    "severidad": "",
    "color": "",
    "inicio": "",
@@ -72,22 +72,6 @@
    ],
    "riesgos": "",
    "id": "dmh-vigente"
-  },
-  {
-   "fuente": "GDACS (ONU y Comisión Europea)",
-   "pais": "",
-   "fenomeno": "Green flood alert in Peru",
-   "severidad": "",
-   "color": "",
-   "inicio": "",
-   "fin": "",
-   "lugares": [
-    "-15.82, -70.03"
-   ],
-   "riesgos": "",
-   "id": "gdacs-&amp;eventid=1104326",
-   "lat": -15.8222743,
-   "lon": -70.0295922
   }
  ],
  "no_consultadas": [
