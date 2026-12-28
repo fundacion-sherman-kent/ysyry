@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-28T11:08:32Z",
+ "obtenido": "2026-12-28T22:17:24Z",
  "fuente": {
   "nombre": "Servicio Meteorológico Nacional (Argentina), estado del tiempo presente",
   "url": "https://www.smn.gob.ar/",
@@ -9,42 +9,42 @@
   {
    "nombre": "La Plata",
    "fecha": "28-diciembre-2026",
-   "hora": "07:00",
+   "hora": "18:00",
    "direccion": "Noreste",
-   "kmh": 7,
-   "estado": "Parcialmente nublado"
+   "kmh": 11,
+   "estado": "Despejado"
   },
   {
    "nombre": "Punta Indio B.A.",
-   "fecha": "27-diciembre-2026",
-   "hora": "21:00",
-   "direccion": "Sudeste",
-   "kmh": 9,
+   "fecha": "28-diciembre-2026",
+   "hora": "18:00",
+   "direccion": "Noreste",
+   "kmh": 22,
    "estado": "Despejado"
   },
   {
    "nombre": "San Fernando",
    "fecha": "28-diciembre-2026",
-   "hora": "07:00",
-   "direccion": "Noreste",
-   "kmh": 14,
-   "estado": "Nublado"
+   "hora": "18:00",
+   "direccion": "Norte",
+   "kmh": 18,
+   "estado": "Despejado"
   },
   {
    "nombre": "Aeroparque Buenos Aires",
    "fecha": "28-diciembre-2026",
-   "hora": "07:00",
+   "hora": "18:00",
    "direccion": "Norte",
-   "kmh": 18,
-   "estado": "Parcialmente nublado"
+   "kmh": 13,
+   "estado": "Algo nublado"
   },
   {
    "nombre": "Buenos Aires",
    "fecha": "28-diciembre-2026",
-   "hora": "07:00",
+   "hora": "18:00",
    "direccion": "Norte",
-   "kmh": 7,
-   "estado": "Parcialmente nublado"
+   "kmh": 14,
+   "estado": "Algo nublado"
   }
  ]
 }
