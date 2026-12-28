@@ -113,7 +113,7 @@ TIPOS = [
                                                                            r"(narco|trafico|contraband|banda|organizacion criminal|pcc|comando vermelho|crimen organizado|lavado|traffick|gang|criminal)"]),
     ("pirateria", "Piratería o robo de carga", 3, [r"(pirater|piratas|piracy|river pirates|cargo theft|robo de carga|asalt\w+ (a|al|una) (barcaza|buque|embarcacion|convoy)|abordaje (de|a|al) (un|una|la|el) (barcaza|buque|embarcacion|convoy|barco)|roubo de carga)"]),
     ("siniestro", "Siniestro náutico", 2, [r"(colision|colisao|choque|varadur|encall|encalh|hundimient|\bafund|naufrag|derrame|derramamento|vazamento|incendio)", r"(barcaza|barcaca|buque|convoy|comboio|embarcacion|embarcacao|remolcador|rebocador|empurrador|balsa|navio|barco)"]),
-    ("navegabilidad", "Bajante, calado y navegabilidad", 1, [r"(bajante|calado|altura del rio|nivel del rio|dragado|dragagem|vazante|crecida|creciente|inundaci)"]),
+    ("navegabilidad", "Bajante, crecida y navegabilidad", 1, [r"(bajante|calado|altura del rio|nivel del rio|dragado|dragagem|vazante|crecida|creciente|rio (parana|paraguay|paraguai|uruguay)\b.{0,60}\b(metros?|record|sube|subio|supera\w*|alcanz\w+|llega\w*|llego|crece))"]),
     ("regulatorio", "Licitación, peaje o conflicto gremial", 1, [r"(licitacion|peaje|concesion|paro\b|huelga|practicos|conflicto gremial|greve)", r"(hidrovia|puerto|portuari|navegacion|via navegable|porto)"]),
     ("estado", "Operativo de una fuerza del Estado", 1, [r"(prefectura|armada|gendarmeria|policia nacional|senad|fuerza naval|marinha)", r"(operativo|patrull|control|secuestro|incaut|detenc|apreens)"]),
 ]
@@ -122,6 +122,9 @@ CANTIDAD = re.compile(r"(\d{1,3}(?:[\.,]\d{3})+(?:[\.,]\d+)?|\d+(?:[\.,]\d+)?)\s
 
 def norm(s):
     return " ".join(re.sub(r"[^a-z0-9 ]+", " ", unicodedata.normalize("NFD", s or "").encode("ascii", "ignore").decode().lower()).split())
+
+
+TIPOS_NAV = next(r for a, _, _, r in TIPOS if a == "navegabilidad")[0]
 
 
 def num(s):
@@ -220,6 +223,15 @@ def clasificar(texto):
 ESTADOS = {"mato grosso do sul": ("Mato Grosso do Sul (ubicación imprecisa)", -20.8, -54.9), "misiones": ("Misiones (ubicación imprecisa)", -26.9, -54.7)}
 
 
+# Nombres que son a la vez provincia y ciudad: si sólo aparecen en el resumen (una nota de Berisso que menciona Santa Fe), no ubican el hecho.
+HOMONIMOS = ("santa fe", "corrientes", "formosa")
+
+
+def es_noticiero(titulo, url):
+    """Ediciones de noticieros y tapas: su resumen mezcla muchos temas y no describe un hecho."""
+    return "/tapa" in (url or "") or bool(re.search(r"\bedicion del \d", norm(titulo)))
+
+
 def analizar(titulo, desc, dominio, clase):
     t = norm(titulo + " " + desc)
     lugs = lugares_en(t, dominio)
@@ -230,6 +242,15 @@ def analizar(titulo, desc, dominio, clase):
         if not est:
             return None
         lugs, imprecisa = [est], True
+    tt = norm(titulo)
+    firmes = [(k, v) for k, v in lugs if k not in HOMONIMOS or re.search(r"\b" + k + r"\b", tt)]
+    if lugs and not firmes and rio:        # habla del río: se conserva, sin ubicar
+        lugs = []
+    elif lugs and not firmes:
+        k, v = lugs[0]
+        lugs, imprecisa = [(k, (v[0] + " (ubicación imprecisa)", v[1], v[2]))], True
+    else:
+        lugs = firmes
     tipos = clasificar(t)
     if not tipos or (imprecisa and not any(a == "decomiso" for a, _, _ in tipos)):
         return None
@@ -251,6 +272,27 @@ def analizar(titulo, desc, dominio, clase):
 
 # palabras de interés para la segunda lectura: sin alguna de ellas, un titular que sólo nombra una ciudad es ruido (elecciones, lotería, escuelas)
 INTERES = re.compile(r"(\brio\b|puerto|portuari|itaipu|yacyreta|represa|crecida|creciente|inundaci|frontera|aduana|narco|droga|contraband|policia|fiscal|armada|prefectura|embarcacion|barcaza|buque|navegacion)")
+
+
+def revisar_previo(e):
+    """Aplica las reglas nuevas a lo que ya estaba guardado (no hay resumen: sólo título, lugares y enlace). Devuelve None si sale."""
+    if es_noticiero(e["titulo"], e["url"]):
+        return None
+    tt = norm(e["titulo"])
+    lugs = e.get("lugares") or []
+    if lugs and not e.get("imprecisa") and all(norm(x) in HOMONIMOS and not re.search(r"\b" + norm(x) + r"\b", tt) for x in lugs):
+        if e.get("rio"):
+            e = dict(e, lugares=[], ubicacion=None, zona="general")
+        else:
+            e = dict(e, lugares=[lugs[0] + " (ubicación imprecisa)"], imprecisa=True, zona="general")
+    tipos = [list(x) for x in e["tipos"]]
+    if re.search(r"inundaci", tt) and not re.search(TIPOS_NAV, tt):
+        tipos = [x for x in tipos if x[0] != "navegabilidad"]
+    rotulos = {a: b for a, b, _, _ in TIPOS}
+    tipos = [[a, rotulos.get(a, b)] for a, b in tipos]
+    if not tipos or (e.get("imprecisa") and not any(a == "decomiso" for a, _ in tipos)):
+        return None
+    return dict(e, tipos=tipos)
 
 
 def casi(titulo, desc, dominio=""):
@@ -297,6 +339,8 @@ def main():
             n += 1
             if (fecha_iso(fecha) or hoy) < corte:      # nota más vieja que la memoria del escáner: archivo, no hecho reciente
                 continue
+            if es_noticiero(titulo, link):
+                continue
             a = analizar(titulo, desc, dominio, clase)
             if a:
                 c += 1
@@ -311,7 +355,7 @@ def main():
         print("Ninguna fuente respondió: no se toca el archivo anterior")
         return 1
     # juntar con lo previo y agrupar los titulares casi iguales en un solo hecho
-    todos = [dict(e, _vieja=True) for e in previo.get("eventos", [])] + nuevos
+    todos = [dict(r, _vieja=True) for r in map(revisar_previo, previo.get("eventos", [])) if r] + nuevos
     hechos = []
     for e in sorted(todos, key=lambda x: -x["puntaje"]):
         for h in hechos:

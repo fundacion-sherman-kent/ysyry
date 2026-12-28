@@ -35,7 +35,7 @@ d = json.load(open(D / "mapa_v10.json", encoding="utf-8"))
 marcos = json.load(open(MARCOS, encoding="utf-8"))
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from buques import categoria_ais, RE_ESTADO, RE_ESTADO_PY, RE_LP_PY, es_estado_py, es_estado   # compartido con la capa viva
+from buques import categoria_ais, RE_ESTADO, RE_ESTADO_PY, RE_LP_PY, es_estado_py, es_estado, recientes   # compartido con la capa viva
 colores = d["colores_pais"]
 # Ysyry es azul: los países se distinguen por tonos del gris azul de la casa (el violeta es de FEMÓNOE)
 colores = {"ARG": "#667B89", "PRY": "#C6C6C5", "BRA": "#3d5566", "URY": "#8aa0ae", "BOL": "#2b3a44", "CHL": "#1f3b4d"}
@@ -646,7 +646,7 @@ if marcos:
     _cifras = {"plataforma": "Ysyry", "url": _dir.APP,
                "actualizado_utc": __import__("datetime").datetime.now(__import__("datetime").timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                "corredor": {"estados": 5, "nombres": ["Argentina", "Bolivia", "Brasil", "Paraguay", "Uruguay"]},
-               "ultima_captura": {"hora_utc": marcos[-1]["hora"], "embarcaciones": len(marcos[-1]["puntos"])},
+               "ultima_captura": {"hora_utc": marcos[-1]["hora"], "embarcaciones": len(recientes(marcos[-1])), "posiciones_anteriores": len(marcos[-1]["puntos"]) - len(recientes(marcos[-1]))},
                "estaciones_de_nivel": len([e for e in _ests if e["estado"] != "vencida"]),
                "preguntas_abiertas": len([q for q in _PREGUNTAS if q.get("resultado") not in (True, False)]),
                "licencia": "CC BY 4.0, citando «Ysyry, Fundación Sherman Kent»"}
@@ -666,7 +666,7 @@ if marcos:
     (_dir_salida / "feed.xml").write_text('<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom"><id>%s</id><title>Ysyry: hechos detectados e indicios del corredor</title><updated>%s</updated>'
                                           '<link rel="self" href="%sfeed.xml"/><link href="%s"/><author><name>Fundación Sherman Kent</name></author><rights>Datos propios CC BY 4.0; cada entrada cita sus fuentes.</rights>%s</feed>'
                                           % (_base, _ahora, _base, _base, "".join(_ent)), encoding="utf-8")
-    _GUIA = _guia.catalogo({"n_buques": len(marcos[-1]["puntos"]), "ultima": marcos[-1]["hora"][:16].replace("T", " ") + " UTC",
+    _GUIA = _guia.catalogo({"n_buques": len(recientes(marcos[-1])), "ultima": marcos[-1]["hora"][:16].replace("T", " ") + " UTC",
                             "n_estaciones": len([e for e in _ests if e["pos"]]), "n_bajas": len([e for e in _ests if e["estado"] == "bajo"]),
                             "n_unidades_estado": len([p for p in marcos[-1]["puntos"] if es_estado(p)])})
     _reglas_previas = (json.load(open(PULSO, encoding="utf-8")).get("reglas", {}) if Path(PULSO).exists() else {})
@@ -1294,7 +1294,7 @@ __diseno_css__
   </div>
   <div class="franja-derecha">
     <nav><a href="#mapa">Corredor</a><a href="#metodo">Método</a><a href="https://fundacionkent.org/?utm_source=ysyry&amp;utm_medium=referral&amp;utm_campaign=marca&amp;utm_content=nav" target="_blank" rel="noopener">Fundación Sherman Kent ↗</a><a href="https://fundacionkent.org/articulos/?utm_source=ysyry&amp;utm_medium=referral&amp;utm_campaign=informes&amp;utm_content=nav" target="_blank" rel="noopener" title="Análisis de la Fundación Sherman Kent sobre América Latina y el Caribe">Análisis de la región ↗</a></nav>
-    <span class="estado-top"><b>__n_buques__</b> embarcaciones con AIS</span>
+    <span class="estado-top"><b>__n_buques__</b> embarcaciones con AIS (últimas 2 h)</span>
     <span class="ultima">Última captura <b>__ultima_captura__</b></span>
     <button type="button" id="tema" class="tema" aria-pressed="false">Fondo oscuro</button>
   </div>
@@ -1311,7 +1311,7 @@ __diseno_css__
 <div class="metricas entra r2">
   <div class="metrica"><div class="n">75,7 Mt</div><div class="k">Gran Rosario, 1.º nodo agroexportador del mundo, 2025, según la Bolsa de Comercio de Rosario (fuente única)</div></div>
   <div class="metrica"><div class="n">+73,5%</div><div class="k">Exportaciones de Rosario, ene-may 2026 vs. 2025, según la Bolsa de Comercio de Rosario (fuente única; no se explica aquí la base de comparación)</div></div>
-  <div class="metrica"><div class="n">__n_buques__</div><div class="k">Embarcaciones con AIS en la última captura (__ultima_captura__)</div></div>
+  <div class="metrica"><div class="n">__n_buques__</div><div class="k">Embarcaciones con posición AIS de las 2 horas previas a la última captura (__ultima_captura__). Otras __n_anteriores__ posiciones son anteriores: siguen en el mapa y no se cuentan</div></div>
   <div class="metrica"><div class="n">__n_capturas__</div><div class="k">Capturas horarias de AIS (≈ 1 día de historial); el AIS no cubre el río alto</div></div>
 </div>
 
@@ -1375,7 +1375,7 @@ __seg_cards__
   <span><span class="dot" style="background:#ff8a5c"></span>Tanque</span>
   <span><span class="dot" style="background:#8fd9c4"></span>Pesca/remolque</span>
   <span><svg width="11" height="11" viewBox="-7 -9 14 16"><path d="M0,-8 L6,6 L-6,6 Z" fill="#2f7bff" stroke="#fff" stroke-width="1.2"/></svg>Embarcación del Estado (seguridad) — hoy sólo Argentina: el AIS no cubre el río alto, donde opera la Armada paraguaya</span>
-  <span><span class="dot" style="background:#9aa7ad"></span>Otro — click para nombre, bandera y destino</span>
+  <span><span class="dot" style="background:#9aa7ad"></span>Otro o sin tipo declarado — click para nombre, bandera y destino</span>
   <span><span class="dot" style="background:var(--naranja)"></span>Hecho informado (piratería) · ciudades de la Triple Frontera, nodo de contexto: no implica actividad ilícita</span>
   <span><span class="sw" style="background:var(--naranja);opacity:.3"></span>Zona con presencia atribuida (según fuentes citadas)</span>
   <span><svg width="11" height="13" viewBox="-6 -7 12 14"><path d="M0,-5.5C3,-1.3 4.6,1 4.6,2.9A4.6,4.6 0 1 1 -4.6,2.9C-4.6,1 -3,-1.3 0,-5.5Z" fill="#8fd9c4" stroke="#00121E" stroke-width="1"/></svg>Estación de nivel del río (Meteorología de Paraguay) · naranja: en el cuarto inferior de su rango (Paraguay) o por debajo del umbral oficial de aguas bajas (Argentina), naranja claro: a menos de 30 cm de ese umbral · azul apagado: tramo regulado por represas, no mide sequía · hueca: lectura vencida</span>
@@ -2092,7 +2092,8 @@ SUST = {
     "logo_blanco": "data:image/svg+xml;base64," + base64.b64encode(open(D / "marca" / "fusk-lockup-blanco.svg", "rb").read()).decode(),
     "W": W, "H": H,
     "max_marco": max(0, len(marcos) - 1),
-    "n_buques": len(marcos[-1]["puntos"]) if marcos else 0,
+    "n_buques": len(recientes(marcos[-1])) if marcos else 0,
+    "n_anteriores": len(marcos[-1]["puntos"]) - len(recientes(marcos[-1])) if marcos else 0,
     "n_capturas": len(marcos),
     "ultima_captura": (__import__("datetime").datetime.strptime(marcos[-1]["hora"], "%Y-%m-%dT%H:%M:%SZ")
                        .strftime("%d/%m %H:%M UTC")) if marcos else "—",

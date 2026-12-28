@@ -494,7 +494,7 @@ def _interrupciones(marcos):
 
 # ---------------------------------------------------------------- escáner propio: hechos detectados por reglas en titulares
 ROTULO_TIPO = {"decomiso": "Decomiso o incautación", "detencion": "Detención u operativo contra el crimen organizado", "pirateria": "Piratería o robo de carga",
-               "siniestro": "Siniestro náutico", "navegabilidad": "Bajante, calado y navegabilidad", "regulatorio": "Licitación, peaje o conflicto gremial",
+               "siniestro": "Siniestro náutico", "navegabilidad": "Bajante, crecida y navegabilidad", "regulatorio": "Licitación, peaje o conflicto gremial",
                "estado": "Operativo de una fuerza del Estado"}
 
 
@@ -683,7 +683,7 @@ def marca_foco(p):
 
 # ---------------------------------------------------------------- prensa (segunda familia de fuentes)
 TEMAS_PRENSA = {"pirateria": "Piratería y robo de carga fluvial", "crimen_organizado": "Crimen organizado transnacional",
-                "narcotrafico": "Narcotráfico por la vía fluvial", "navegabilidad": "Bajante, calado y navegabilidad",
+                "narcotrafico": "Narcotráfico por la vía fluvial", "navegabilidad": "Bajante, crecida y navegabilidad",
                 "regulatorio": "Licitación, dragado y peaje", "gremial": "Conflictos gremiales en puertos", "operativos": "Operativos de fuerzas de seguridad"}
 
 

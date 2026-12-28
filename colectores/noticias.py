@@ -38,7 +38,7 @@ TEMAS = [
     {"id": "narcotrafico", "rotulo": "Narcotráfico por la vía fluvial", "idioma": "spanish",
      "q": '(narcotrafico OR cocaina OR cargamento OR "droga") (hidrovia OR "rio Parana" OR "rio Paraguay" OR barcaza OR "puerto de Rosario")',
      "exige": RIO, "excluye": r"(fentanilo|pacifico|caribe|ecuador|mexico)"},
-    {"id": "navegabilidad", "rotulo": "Bajante, calado y navegabilidad", "idioma": "spanish",
+    {"id": "navegabilidad", "rotulo": "Bajante, crecida y navegabilidad", "idioma": "spanish",
      "q": '(bajante OR "bajante del Parana" OR "bajante del rio Paraguay" OR calado OR "nivel del rio") (Parana OR Paraguay OR hidrovia OR Rosario OR Asuncion)',
      "exige": r"(bajante|calado|nivel del rio|navegab|hidrovia|parana|paraguay)", "excluye": r"(tarifa|lluvia en la ciudad)"},
     {"id": "regulatorio", "rotulo": "Licitación, dragado y peaje de la Hidrovía", "idioma": "spanish",
