@@ -1,15 +1,15 @@
 {
- "obtenido": "2026-12-28T11:55:35Z",
+ "obtenido": "2026-12-28T22:44:15Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
    "ok": true,
-   "avisos_en_el_corredor": 2
+   "avisos_en_el_corredor": 3
   },
   {
    "nombre": "Meteorología de Paraguay",
    "ok": true,
-   "avisos_en_el_corredor": 0
+   "avisos_en_el_corredor": 1
   },
   {
    "nombre": "SMN (Argentina)",
@@ -19,7 +19,7 @@
   {
    "nombre": "GDACS",
    "ok": true,
-   "avisos_en_el_corredor": 0
+   "avisos_en_el_corredor": 5
   }
  ],
  "avisos": [
@@ -30,7 +30,7 @@
    "severidad": "Perigo Potencial",
    "color": "#FFFE00",
    "inicio": "2026-12-28 00:00",
-   "fin": "2026-12-29 23:59",
+   "fin": "2026-12-28 23:59",
    "lugares": [
     "Foz do Iguaçu",
     "Ponta Porã",
@@ -45,15 +45,123 @@
    "fenomeno": "Tempestade",
    "severidad": "Perigo Potencial",
    "color": "#FFFE00",
-   "inicio": "2026-12-28 00:00",
+   "inicio": "2026-12-29 00:00",
    "fin": "2026-12-29 23:59",
    "lugares": [
     "Foz do Iguaçu",
-    "Ponta Porã",
     "Guaíra"
    ],
    "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "id": "inmet-29003"
+   "id": "inmet-29007"
+  },
+  {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo Potencial",
+   "color": "#FFFE00",
+   "inicio": "2026-12-30 00:00",
+   "fin": "2026-12-30 23:59",
+   "lugares": [
+    "Foz do Iguaçu",
+    "Guaíra"
+   ],
+   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+   "id": "inmet-29009"
+  },
+  {
+   "fuente": "Dirección de Meteorología e Hidrología (Paraguay)",
+   "pais": "PRY",
+   "fenomeno": "Fenómeno esperado: Lluvias intensas con tormentas eléctricas moderadas a fuertes, ráfagas de vientos fuertes a muy fuertes y la ocasional caída de granizos.",
+   "severidad": "",
+   "color": "",
+   "inicio": "",
+   "fin": "",
+   "lugares": [
+    "Paraguay"
+   ],
+   "riesgos": "",
+   "id": "dmh-vigente"
+  },
+  {
+   "fuente": "GDACS (ONU y Comisión Europea)",
+   "pais": "",
+   "fenomeno": "Green flood alert in Chile",
+   "severidad": "",
+   "color": "",
+   "inicio": "",
+   "fin": "",
+   "lugares": [
+    "-22.09, -70.20"
+   ],
+   "riesgos": "",
+   "id": "gdacs-&amp;eventid=1104333",
+   "lat": -22.0887189,
+   "lon": -70.1960657
+  },
+  {
+   "fuente": "GDACS (ONU y Comisión Europea)",
+   "pais": "",
+   "fenomeno": "Green flood alert in Uruguay",
+   "severidad": "",
+   "color": "",
+   "inicio": "",
+   "fin": "",
+   "lugares": [
+    "-33.49, -57.79"
+   ],
+   "riesgos": "",
+   "id": "gdacs-&amp;eventid=1104334",
+   "lat": -33.4921266,
+   "lon": -57.7893105
+  },
+  {
+   "fuente": "GDACS (ONU y Comisión Europea)",
+   "pais": "",
+   "fenomeno": "Green flood alert in Bolivia",
+   "severidad": "",
+   "color": "",
+   "inicio": "",
+   "fin": "",
+   "lugares": [
+    "-16.99, -64.95"
+   ],
+   "riesgos": "",
+   "id": "gdacs-&amp;eventid=1104324",
+   "lat": -16.9932247,
+   "lon": -64.947181
+  },
+  {
+   "fuente": "GDACS (ONU y Comisión Europea)",
+   "pais": "",
+   "fenomeno": "Green flood alert in Argentina",
+   "severidad": "",
+   "color": "",
+   "inicio": "",
+   "fin": "",
+   "lugares": [
+    "-31.40, -58.02"
+   ],
+   "riesgos": "",
+   "id": "gdacs-&amp;eventid=1104305",
+   "lat": -31.3972539,
+   "lon": -58.0173305
+  },
+  {
+   "fuente": "GDACS (ONU y Comisión Europea)",
+   "pais": "",
+   "fenomeno": "Green flood alert in Brazil",
+   "severidad": "",
+   "color": "",
+   "inicio": "",
+   "fin": "",
+   "lugares": [
+    "-30.25, -54.92"
+   ],
+   "riesgos": "",
+   "id": "gdacs-&amp;eventid=1104216",
+   "lat": -30.2527151,
+   "lon": -54.9179382
   }
  ],
  "no_consultadas": [
