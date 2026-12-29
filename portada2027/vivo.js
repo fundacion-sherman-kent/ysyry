@@ -17,6 +17,8 @@ const recientes = (h = ultimaH()) => marco(h).filter(esReciente);
 const viejas = (h = ultimaH()) => h > ULTIMA && VIVO
   ? BUQUES.filter(b => !VIVO.objs[b.k]).map(b => [b.k, b.x, b.y, b.r, b.e, edadDe(b)])
   : marco(h).filter(e => !esReciente(e));
+/* la misma regla que el total: las del Estado se cuentan sobre la última captura (o la capa en vivo), no sobre todas */
+const estadosEnCaptura = () => recientes().filter(e => e[4]).length;
 const buqueEn = (k, h = ultimaH()) => (h > ULTIMA && VIVO && VIVO.objs[k]) || porK[k];
 
 const ahoraMs = () => VIVO ? Date.now() : REF;

@@ -25,7 +25,7 @@ const NIVEL = {fuerte: 'Fuerte', corroborado: 'Corroborado', fuente: 'Fuente ún
 const cuentaPor = (l, f) => Object.entries(l.reduce((a, x) => { const k = f(x); if (k) a[k] = (a[k] || 0) + 1; return a; }, {})).sort((a, b) => b[1] - a[1]);
 
 /* ---------- INICIO ---------- */
-const cifrasInicio = () => [[nf(recientes().length), `embarcaciones con posición de las últimas 2 h (${corte()})`], [nf(estados().filter(reciente).length), 'del Estado, con la fuerza inferida por el nombre'], [nf(S.marcos.length), 'capturas horarias de AIS del 24/12; el AIS no cubre el río alto'], [nf(S.amarres.length), 'puertos, muelles y amarraderos en OpenStreetMap']].map(c => `<div><b class="num">${esc(c[0])}</b><small>${esc(c[1])}</small></div>`).join('');
+const cifrasInicio = () => [[nf(recientes().length), `embarcaciones con posición de las últimas 2 h (${corte()})`], [nf(estadosEnCaptura()), 'del Estado, con la fuerza inferida por el nombre'], [nf(S.marcos.length), 'capturas horarias de AIS del 24/12; el AIS no cubre el río alto'], [nf(S.amarres.length), 'puertos, muelles y amarraderos en OpenStreetMap']].map(c => `<div><b class="num">${esc(c[0])}</b><small>${esc(c[1])}</small></div>`).join('');
 const notaInicio = () => `${VIVO ? 'Posiciones en vivo, ' + hhmm(VIVO.hora) : 'Posiciones de la captura de las ' + horaTxt(ULTIMA) + ' del 24/12'}. Toque un punto para ver su ficha.`;
 const VISTAS = {};
 VISTAS.inicio = () => ({
@@ -116,7 +116,7 @@ VISTAS.mapa = () => ({
 });
 
 /* ---------- EMBARCACIONES ---------- */
-const kpisEmb = () => kpi(nf(recientes().length), 'con posición de las últimas 2 h', corte()) + kpi(nf(catalogo().filter(b => !reciente(b)).length), 'con posición vieja, aparte', 'última posición conocida') + kpi(nf(estados().filter(reciente).length), 'del Estado con posición reciente', 'fuerza inferida por el nombre') + kpi(nf(S.amarres.length), 'puertos, muelles y amarraderos', 'OpenStreetMap, fuente única');
+const kpisEmb = () => kpi(nf(recientes().length), 'con posición de las últimas 2 h', corte()) + kpi(nf(catalogo().filter(b => !reciente(b)).length), 'con posición vieja, aparte', 'última posición conocida') + kpi(nf(estadosEnCaptura()), 'del Estado con posición reciente', 'fuerza inferida por el nombre') + kpi(nf(S.amarres.length), 'puertos, muelles y amarraderos', 'OpenStreetMap, fuente única');
 const barrasEmb = () => { const l = catalogo().filter(reciente); return `<div class="carta"><h3>Por tipo declarado</h3>${barras(cuentaPor(l, b => b.p.tipo))}</div><div class="carta"><h3>Por bandera (las 8 primeras)</h3>${barras(cuentaPor(l, b => b.p.bandera).slice(0, 8))}</div>
       <div class="carta"><h3>En cada captura del 24/12</h3><p class="sub">Embarcaciones con posición de las 2 h previas.</p>${columnas(S.marcos.map((m, i) => recientes(i).length), S.horas.map(h => h.slice(11, 13) + ' h'), {alto: 130, cada: 2, unidad: 'embarcaciones'})}</div>`; };
 const notaAire = () => AIRE ? `En vivo, ${hhmm(AIRE.hora)}: aeronaves livianas, militares y helicópteros, con la misma regla del sitio. No se publica matrícula ni operador. Las fotos son del modelo, no de la aeronave.` : `Sin capa aérea en vivo en este momento. Los aviones de línea y de carga quedan afuera.`;
@@ -151,7 +151,7 @@ VISTAS.embarcaciones = () => {
 };
 
 /* ---------- FUERZAS ---------- */
-const kpisFz = () => { const e = estados(), r = e.filter(reciente).length; return kpi(nf(r), 'embarcaciones del Estado con posición de las últimas 2 h', corte()) + kpi(nf(e.length - r), 'más, sólo con su última posición conocida', 'no es su posición actual') + kpi(nf(X.puestos.length), 'puestos en tierra mapeados', 'OpenStreetMap, no es un padrón oficial') + kpi(nf(X.puestos.filter(q => q.tf).length), 'de ellos en la Triple Frontera', 'país cotejado uno por uno', false, '#/frontera'); };
+const kpisFz = () => { const e = estados(), r = estadosEnCaptura(); return kpi(nf(r), 'embarcaciones del Estado con posición de las últimas 2 h', corte()) + kpi(nf(e.length - r), 'más, sólo con su última posición conocida', 'no es su posición actual') + kpi(nf(X.puestos.length), 'puestos en tierra mapeados', 'OpenStreetMap, no es un padrón oficial') + kpi(nf(X.puestos.filter(q => q.tf).length), 'de ellos en la Triple Frontera', 'país cotejado uno por uno', false, '#/frontera'); };
 VISTAS.fuerzas = () => {
   const porPais = ['PY', 'BR', 'AR', 'UY', 'BO'].map(p => [p, X.puestos.filter(q => q.p === p)]).filter(x => x[1].length);
   const clases = Object.keys(POSTE).filter(k => X.puestos.some(q => q.k === k)).concat([...new Set(X.puestos.map(q => q.k))].filter(k => !POSTE[k]));
