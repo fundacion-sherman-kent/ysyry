@@ -1,6 +1,6 @@
 """Cartografía del mapa → geo.json. No descarga nada.
 
-Uso: python -I -X utf8 geo.py <copia-del-repo> <observatorio-fusk/datos/geo/adm1>
+Uso: python -I -X utf8 geo.py <copia-del-repo> <carpeta de trabajo>
 
 Fuentes: límites de geoBoundaries (CC BY 4.0); cauces del sitio (Natural Earth) y del agua ancha y las rutas
 (© colaboradores de OpenStreetMap, ODbL); aeropuertos de OurAirports (dominio público). El Alto Paraná, el

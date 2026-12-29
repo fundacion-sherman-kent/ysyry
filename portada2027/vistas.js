@@ -364,7 +364,7 @@ $('#cajon').innerHTML = RUTAS.map(r => `<a href="#/${r[0]}" data-r="${r[0]}">${i
 $('#bajo').innerHTML = ['inicio', 'mapa', 'embarcaciones', 'seguridad'].map(k => { const r = RUTAS.find(x => x[0] === k); return `<a href="#/${k}" data-r="${k}">${ico(r[2])}${k === 'embarcaciones' ? 'Buques' : r[1]}</a>`; }).join('') + `<button id="bajo-mas">${ico('menu')}Más</button>`;
 $('#buscar-b').innerHTML = ico('buscar'); $('#abrir-menu').innerHTML = ico('menu');
 $('#guia-b').innerHTML = ico('guia') + '<span>Guía</span>';
-$('#pie').innerHTML = S.pie + `<div class="pie-eco">${[['SIWA', SIWA], ['FEMÓNOE', FEMONOE], ['Plataformas', FUSK_WEB + 'plataformas/'], ...INSTITUCION.map(([n, r]) => [n, FUSK_WEB + r])].map(([n, h]) => fuera(h, n)).join('')}</div>` + '<div>Embarcaciones y aeronaves: capa en vivo cuando está disponible. Lo demás: último armado de la página, 24/12/2026.</div>';
+$('#pie').innerHTML = S.pie.replace('Ríos: Natural Earth', 'Ríos: Natural Earth; Paraná entre Corrientes e Itaipú, © colaboradores de OpenStreetMap (ODbL)') + `<div class="pie-eco">${[['SIWA', SIWA], ['FEMÓNOE', FEMONOE], ['Plataformas', FUSK_WEB + 'plataformas/'], ...INSTITUCION.map(([n, r]) => [n, FUSK_WEB + r])].map(([n, h]) => fuera(h, n)).join('')}</div>` + '<div>Embarcaciones y aeronaves: capa en vivo cuando está disponible. Lo demás: último armado de la página, 24/12/2026.</div>';
 const cajon = v => { $('#cajon').classList.toggle('abierto', v); $('#velo').classList.toggle('abierto', v); };
 const cerrarCajon = () => cajon(false);
 $('#abrir-menu').onclick = $('#bajo-mas').onclick = () => cajon(true);
