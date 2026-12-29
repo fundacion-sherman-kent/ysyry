@@ -1,0 +1,113 @@
+
+/* ---------- el río vivo (28/12): el celeste de Ysyry manda en cifras, puntos y trazos ---------- */
+:root{--serie:#667B89;--y:#667B89}
+:root[data-tema=oscuro]{--serie:#667B89}
+.firma{display:inline-block;width:.62em;height:.62em;margin-left:.18em;vertical-align:baseline}
+.rv-miga{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#C6C6C5}
+.rv{display:grid;grid-template-columns:minmax(330px,400px) minmax(0,1fr) minmax(0,1.3fr);grid-template-rows:auto 1fr;grid-template-areas:"texto mapa lupa" "control mapa lupa";column-gap:14px;background:#00121E;color:#fff;padding:0 14px 0 0;height:calc(100svh - 165px);min-height:600px}
+.rv-texto{grid-area:texto;padding:18px 0 0 clamp(16px,2.2vw,34px);min-width:0}
+.rv h1{font-size:clamp(23px,2.1vw,32px);letter-spacing:-.025em;margin-top:8px;color:#fff}
+.rv-cifra{margin-top:6px}
+.rv-cifra b{display:block;font-size:clamp(100px,10vw,168px);line-height:.92;letter-spacing:-.06em;color:#667B89;font-weight:700}
+.rv-cifra span{display:block;font-size:15px;font-weight:700;max-width:300px;line-height:1.3}
+.rv-control{grid-area:control;padding:10px 0 14px clamp(16px,2.2vw,34px);min-width:0;align-self:end}
+.rv-reloj{display:flex;gap:12px;align-items:center}
+.rv-reloj button,.ag-barra button{width:46px;height:46px;border-radius:50%;background:#667B89;color:#00121E;font-size:15px;font-weight:700;flex:none}
+.rv-reloj b{display:block;font-size:34px;line-height:1;letter-spacing:-.02em}
+.rv-reloj small{color:#C6C6C5;font-size:12px;font-weight:700}
+.rv-linea{margin-top:6px}
+.rv-linea input,.ag-barra input{width:100%;accent-color:#667B89}
+.rv-marcas{display:flex;justify-content:space-between;font-size:10px;color:#667B89}.rv-marcas i{font-style:normal}
+.rv-nota{font-size:11.5px;line-height:1.45;color:#C6C6C5;margin-top:6px}
+.rv-capas{margin-top:9px;gap:5px}
+.rv .chip{background:transparent;border-color:rgba(102,123,137,.55);color:#F9F9F7;font-size:11.5px;padding:5px 10px}
+.rv .chip[aria-pressed=true]{background:#667B89;border-color:#667B89;color:#00121E}
+.rv .acciones{margin-top:10px;gap:8px}.rv .btn{padding:9px 13px;font-size:13px}
+html body .rv .btn.nar{background:#667B89;border-color:#667B89;color:#00121E}
+.rv-mapa{grid-area:mapa;position:relative;min-width:0;min-height:0}
+.rv-lupa{grid-area:lupa;position:relative;min-width:0;min-height:0;margin:14px 0;border:1.5px solid rgba(249,249,247,.55);border-radius:18px;overflow:hidden}
+.rv canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+.rv-hud{display:none;position:absolute;left:10px;top:10px;background:rgba(0,18,30,.9);border-radius:12px;padding:8px 12px;pointer-events:none}
+.rv-hud b{display:block;font-size:30px;line-height:1;letter-spacing:-.02em}.rv-hud small{font-size:11px;font-weight:700;color:#C6C6C5}
+.rv-lupa span{position:absolute;left:12px;top:12px;font-size:12px;font-weight:700;background:rgba(0,18,30,.88);border-radius:8px;padding:6px 10px;pointer-events:none}
+.rv-zonas{position:absolute;left:0;right:0;top:12px;display:flex;flex-wrap:wrap;gap:5px;justify-content:center;pointer-events:none}
+.rv-zonas button{pointer-events:auto;font-size:11.5px;font-weight:700;border:1px solid rgba(102,123,137,.6);background:rgba(0,18,30,.88);color:#F9F9F7;border-radius:99px;padding:6px 10px}
+.rv-zonas button[aria-pressed=true]{background:#F9F9F7;color:#00121E;border-color:#F9F9F7}
+@media (max-width:1180px){
+ .rv{grid-template-columns:minmax(300px,360px) minmax(0,1fr);grid-template-areas:"texto mapa" "control mapa";padding:0}
+ .rv-lupa{display:none}
+}
+@media (max-width:760px){
+ .rv{display:flex;flex-direction:column;height:auto;min-height:0;padding:0 0 18px}
+ .rv-texto{padding:14px 14px 4px}
+ .rv h1{font-size:23px;margin-top:6px}
+ .rv-cifra{display:flex;align-items:flex-end;gap:12px;margin-top:6px}
+ .rv-cifra b{font-size:92px}
+ .rv-cifra span{font-size:13.5px;padding-bottom:8px}
+ .rv-mapa{height:58svh;min-height:430px;flex:none}
+ .rv-hud{display:block;left:auto;right:10px}
+ .rv-zonas{top:auto;bottom:8px;padding:0 6px;justify-content:flex-end;left:104px}
+ .rv-control{padding:10px 14px 0;align-self:stretch}
+}
+
+@media (max-height:860px) and (min-width:761px){.rv-texto{padding-top:12px}.rv h1{font-size:25px}.rv-cifra b{font-size:124px}.rv-nota{font-size:11px;line-height:1.35}.rv-control{padding-bottom:10px}.rv-reloj b{font-size:28px}.rv-reloj button{width:40px;height:40px}}
+@media (min-width:761px) and (max-width:1380px){.rv-zonas button{font-size:10.5px;padding:5px 7px}}
+
+/* el agua */
+.ag{background:#F9F9F7;color:#00121E;padding:34px clamp(12px,3vw,44px) 30px}
+.ag .rv-miga{color:#606060}
+.ag-cab{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.ag h2,.qn h2,.it h2{font-size:clamp(26px,3.6vw,46px);letter-spacing:-.028em;max-width:720px;margin-top:8px}
+.ag-num{display:flex;align-items:flex-end;gap:14px}
+.ag-num b{font-size:clamp(130px,17vw,240px);line-height:.82;letter-spacing:-.06em;color:#667B89}
+.ag-num span{font-size:15px;font-weight:700;padding-bottom:6px;line-height:1.35}.ag-num em{font-style:normal}
+.ag-barra{display:flex;gap:12px;align-items:center;margin:16px 0 8px}
+.ag canvas{display:block;width:100%;height:clamp(340px,calc(100svh - 440px),470px);cursor:pointer}
+.ag-pie{font-size:12.5px;color:#606060;max-width:900px;margin-top:10px}
+@media (max-width:760px){.ag{padding:26px 12px}.ag canvas{height:720px}.ag-num b{font-size:132px}}
+
+/* quién navega */
+.qn{background:#00121E;color:#fff;padding:36px clamp(12px,3vw,44px)}
+.qn canvas{display:block;width:100%;height:320px;margin-top:22px}
+.qn-sub{font-size:13.5px;color:#C6C6C5;margin-top:8px;max-width:640px}
+.qn-modos{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.qn-modos button{border:1.5px solid rgba(102,123,137,.7);border-radius:99px;padding:9px 16px;font-weight:700;font-size:13.5px;color:#F9F9F7}
+.qn-modos button[aria-pressed=true]{background:#667B89;border-color:#667B89;color:#00121E}
+
+/* Itaipú */
+.it{background:#00233B;color:#fff;border-radius:22px;padding:clamp(18px,3vw,40px);display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:center;margin-top:34px}
+.it:first-child{margin-top:0}
+.it-num{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-top:12px}
+.it-num b{font-size:clamp(120px,15vw,210px);line-height:.9;letter-spacing:-.06em;color:#667B89}.it-num b small{font-size:.38em;letter-spacing:0}
+.it-num span{font-size:17px;font-weight:700;max-width:230px;padding-bottom:12px;line-height:1.3}
+.it-ley{font-size:13.5px;font-weight:700;margin-top:14px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.it-ley span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.it-ley i{width:12px;height:12px;border-radius:50%;background:#667B89;display:inline-block}.it-ley i.t{background:none;border:2.5px solid #667B89}
+.it-cv{width:100%;aspect-ratio:1;max-height:440px;display:block}
+@media (max-width:760px){.it{grid-template-columns:minmax(0,1fr);border-radius:16px}}
+
+/* cifras gigantes en el resto del sitio */
+html body .kpi b{font-size:clamp(40px,4.6vw,62px);color:#667B89;letter-spacing:-.045em}
+html body .kpi::before{width:6px}
+.sec>h2{font-size:clamp(23px,2.8vw,34px);letter-spacing:-.025em}
+.titulo-v{margin:0;background:#00121E;padding:40px max(18px,calc((100vw - 1204px)/2)) 34px}
+.titulo-v .in{margin:0}
+.titulo-v h1{font-size:clamp(40px,7vw,86px);letter-spacing:-.04em;color:#667B89}
+.titulo-v p{color:#F9F9F7;font-size:16px}
+.titulo-v .miga{color:#C6C6C5}
+
+/* la escena en tres dimensiones, ahora como sección propia */
+.hero h2{font-size:clamp(28px,3.6vw,48px);letter-spacing:-.03em;border-left:6px solid #667B89;padding-left:16px}
+.hero.tres{min-height:640px}
+.hero .in>*{max-width:420px}
+html:not([data-tema=oscuro]) body .hero h2{color:#00121E}
+@media (max-width:900px){.hero.tres{min-height:0}.hero .in>*{max-width:none}.hero h2{border-left-width:4px;padding-left:11px}}
+.hero .malv{position:absolute;right:16px;top:76px;width:104px;background:rgba(0,18,30,.9);border:1px solid #667B89;border-radius:10px;z-index:3;pointer-events:none}
+.hero .malv path{fill:#C6C6C5}.hero .malv text{fill:#F9F9F7;font:700 11px Inter,system-ui;text-anchor:middle}
+@media (max-width:900px){.hero .malv{top:8px;right:8px;width:86px}}
+/* sobre claro, el texto chico va en azul oscuro: el celeste queda para lo grande */
+html:not([data-tema=oscuro]) .linea-t .t,html:not([data-tema=oscuro]) .pais .fem.hay{color:#00233B}
+html:not([data-tema=oscuro]) .prueba{color:#00233B}
+html body .kpi.al::before{background:var(--tinta)}
+
+.chips .chip{max-width:100%;white-space:normal;text-align:left}

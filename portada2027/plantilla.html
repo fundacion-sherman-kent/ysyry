@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!--CABECERA-->
+<style>
+/*FUENTES*/
+/*ESTILO*/
+</style>
+</head>
+<body>
+<div class="eco" id="eco" role="navigation" aria-label="Ecosistema de la Fundación Sherman Kent"></div>
+<header class="cab">
+ <div class="cab1">
+  <a class="marca-enlace" href="https://fundacionkent.org/" target="_blank" rel="noopener" title="Ir a la web de la Fundación Sherman Kent"><img class="fusk" src="__FUSK__" alt="Fundación Sherman Kent"></a>
+  <i class="sep"></i>
+  <a class="inicio" href="#/inicio" title="Volver a la portada de Ysyry">
+   <svg class="isotipo" width="34" height="34" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M6 8 L23 23" fill="none" stroke="#667B89" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M6 33 L23 23" fill="none" stroke="#667B89" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M23 23 C31 27, 34 33, 43 38" fill="none" stroke="#667B89" stroke-width="3.4" stroke-linecap="round"/>
+        <circle cx="23" cy="23" r="4.6" fill="#667B89"/>
+        <circle cx="23" cy="23" r="8.2" fill="none" stroke="#667B89" stroke-width="1.3" opacity=".55"/>
+      </svg>
+   <span><span class="nombre">Ysyry</span><small>Evidencia, alertas y prospectiva · Hidrovía Paraguay-Paraná</small></span>
+  </a>
+  <!--PRUEBA-->
+  <span class="esp"></span>
+  <span class="estado-top" id="estado-top"></span>
+  <button type="button" class="tema" id="tema">Fondo oscuro</button>
+  <button class="ico-b" id="buscar-b" aria-label="Buscar en todo el sitio"></button>
+  <button class="ico-b" id="abrir-menu" aria-label="Abrir menú"></button>
+ </div>
+ <nav class="menu" id="menu" aria-label="Secciones de Ysyry"></nav>
+</header>
+<main id="vista"></main>
+<footer><div class="in" id="pie"></div></footer>
+<nav class="bajo" id="bajo"></nav>
+<div class="velo" id="velo"></div>
+<nav class="cajon" id="cajon" aria-label="Secciones"></nav>
+<aside class="ficha" id="ficha" aria-label="Ficha" aria-live="polite"><button class="cerrar" aria-label="Cerrar ficha">×</button><div class="foto" id="f-foto"></div><div class="cue" id="f-cue"></div></aside>
+<button class="guia-b" id="guia-b" aria-expanded="false"></button>
+<section class="guia" id="guia" aria-label="Guía de navegación">
+ <header><div><b>Guía de Ysyry</b><small>Respuestas escritas de antemano y búsqueda. No es un modelo de IA.</small></div><button id="guia-x" aria-label="Cerrar guía" style="color:#fff;font-size:22px">×</button></header>
+ <div class="hilo" id="hilo"></div>
+ <form id="guia-f"><input id="guia-q" placeholder="Pregunte o busque un buque, puerto, escala…" autocomplete="off"><button class="btn">Enviar</button></form>
+</section>
+<div class="ruta" id="ruta" role="dialog" aria-label="Recorrido guiado"></div>
+<div id="tip"></div>
+<script id="datos" type="application/json">/*DATOS*/</script>
+<script>
+/* los enlaces de la versión anterior (#seccion) llevan a la sección que hoy tiene ese contenido */
+(function(){var v={'mapa':'mapa','mapa-lugar':'mapa','pulso-zonas':'seguridad','indicios-zonas':'seguridad','escaner':'seguridad','nivel-rio':'rio','calados':'rio','flujos-siwa':'flujos','actores':'actores','fuentes-vivas':'metodo','metodo':'metodo','alertas-femonoe':'prospectiva','prospectiva':'prospectiva'};
+var h=location.hash.slice(1);if(v.hasOwnProperty(h))history.replaceState(null,'','#/'+v[h]);})();
+</script>
+<script>
+/*APP*/
+</script>
+</body>
+</html>

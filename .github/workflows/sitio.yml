@@ -64,6 +64,15 @@ jobs:
           grep -q 'id="svg-mapa"' salida/index.html || { echo "La página no tiene el mapa"; exit 1; }
           touch salida/.nojekyll
 
+      # Diseño aprobado: se arma a partir de lo que produjo el paso anterior. Si falla, se publica la página de siempre.
+      - name: Portada nueva
+        run: |
+          if pip install -q playwright==1.62.0 shapely==2.1.2 && python3 -u portada2027/construir.py salida2027/index.html; then
+            cp salida2027/index.html salida/index.html
+          else
+            echo "::warning title=Portada nueva::No se pudo armar; se publica la página anterior"
+          fi
+
       - name: Guardar el historial en la rama datos-ais
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
