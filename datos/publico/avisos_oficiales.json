@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-29T17:25:53Z",
+ "obtenido": "2026-12-29T23:46:53Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
@@ -101,16 +101,16 @@
   {
    "fuente": "Servicio Meteorológico Nacional (Argentina)",
    "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-29 14:08",
+   "inicio": "2026-12-29 19:33",
    "fin": "",
    "lugares": [
-    "CHACO: Libertad - San Fernando - Tapenaga.; ; SANTA FE: Gral Obligado.; ; CORRIENTES: Bella Vista - Corrientes - Empedrado - Mburucuya - Saladas - San Luis del Palmar."
+    "CHACO: Gral Donovan - 1 de Mayo - 25 de Mayo - Bermejo - Ldor Gral S. Martin - Libertad - Pres de la Plaza - San Fernando - Sargento Cabral - Tapenaga.; ; CORRIENTES: Corrientes - Empedrado - San Cosme - San Luis del Palmar."
    ],
    "riesgos": "",
-   "id": "smn-5529"
+   "id": "smn-5538"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
