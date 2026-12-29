@@ -48,7 +48,7 @@ FUENTE_NIVEL_SHN = {"nombre": "Servicio de Hidrografía Naval (Argentina), mare�
 FUENTE_NIVEL_BR = {"nombre": "ANA (Brasil), telemetría de escalas del SGB-CPRM", "familia": "oficial", "calificacion": "A2", "url": "https://telemetriaws1.ana.gov.br/"}
 FUENTE_NIVEL = {"nombre": "Dirección de Meteorología e Hidrología, Paraguay", "familia": "oficial", "calificacion": "A2",
                 "url": "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php"}
-FUENTE_AIS = {"nombre": "AIS vía Open Waters (AISHub y aisstream.io)", "familia": "sensor", "calificacion": "B3"}
+FUENTE_AIS = {"nombre": "AIS vía Open Waters (AISHub y otras redes y estaciones)", "familia": "sensor", "calificacion": "B3"}
 FUENTE_ACLED = {"nombre": "ACLED vía SIWA", "familia": "base secundaria", "calificacion": "B2"}
 FUENTE_FIRMS = {"nombre": "NASA FIRMS (VIIRS Suomi NPP y NOAA-20)", "familia": "sensor", "calificacion": "A2"}
 

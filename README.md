@@ -80,8 +80,10 @@ Hay además robots privados (alertas candidatas para la curaduría, salud de las
 
 - **Código:** GPL-3.0. **Datos propios:** CC BY 4.0. Los datos derivados de OpenStreetMap
   (rutas, geocodificación) se rigen por la ODbL.
-- **AIS:** AISHub y aisstream.io, a través de Open Waters AIS. AISHub permite redistribuir citándolo;
-  aisstream.io no publica términos de uso.
+- **AIS:** Data: AISHub contributors (<https://www.aishub.net>), y otras redes y estaciones, a través de
+  [Open Waters AIS](https://openwaters.io/ais/): base de receptores voluntarios (ODbL 1.0) y BarentsWatch (NLOD 2.0).
+  Las posiciones de AIS **no** están cubiertas por la CC BY 4.0 de Ysyry: conservan las condiciones de cada fuente
+  ([AISHub no permite pasar a terceros posiciones ni recorridos](https://www.aishub.net/terms)). No las reutilice sin revisar esas condiciones.
 - **Nivel del río:** Dirección de Meteorología e Hidrología de Paraguay (lecturas diarias; historial en `datos/publico/nivel-rio-py-historial.jsonl`); ubicación de las estaciones geocodificada con OpenStreetMap.
 - **Cauces del Paraná bajo, el Delta y el Uruguay:** © colaboradores de OpenStreetMap (ODbL), simplificados (`sitio/datos/agua_osm.json`).
 - **Límites:** geoBoundaries (CC BY 4.0). **Ríos:** Natural Earth. **Rutas:** © colaboradores de

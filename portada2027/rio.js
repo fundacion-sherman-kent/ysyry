@@ -159,7 +159,7 @@ const portadaRio = () => `<section class="rv">
   <div class="rv-control">
     <div class="rv-reloj"><button id="rv-play" aria-label="Pausar">❚❚</button><div><b id="rv-hora" class="num">${S.horas[ULTIMA].slice(11, 16)}</b><small id="rv-dia">24/12/2026 · UTC</small></div></div>
     <div class="rv-linea"><input type="range" id="rv-t" min="0" max="${ULTIMA}" step="0.02" value="0" aria-label="Recorrer las capturas del 24/12"><div class="rv-marcas" aria-hidden="true">${S.horas.map(h => `<i>${h.slice(11, 13)}</i>`).join('')}</div></div>
-    <p class="rv-nota" id="rv-nota">Cada punto es una embarcación donde transmitió estar; el triángulo, una unidad del Estado. Entre captura y captura el movimiento se dibuja en línea recta. No es en vivo. Fuente única: AIS vía Open Waters.</p>
+    <p class="rv-nota" id="rv-nota">Cada punto es una embarcación donde transmitió estar; el triángulo, una unidad del Estado. Entre captura y captura el movimiento se dibuja en línea recta. No es en vivo. Fuente única: AIS. Data: <a href="https://www.aishub.net" target="_blank" rel="noopener">AISHub contributors</a>, vía Open Waters.</p>
     <div class="chips rv-capas">${[['rutas', 'Rutas'], ['grises', 'Zonas grises'], ['pasos', 'Pasos'], ['aire', 'Aeropuertos'], ['solo', 'Sólo fuerzas']].map(c => `<button class="chip" data-capa="${c[0]}" aria-pressed="${c[0] === 'rutas'}">${c[1]}</button>`).join('')}</div>
     <div class="acciones"><a class="btn nar" href="#/mapa">${ico('mapa').replace('<svg', '<svg width="18" height="18"')} Explorar el mapa</a><button class="btn linea" id="tour">▶ Recorrido guiado</button></div>
   </div>
@@ -193,7 +193,7 @@ function iniciarPortadaRio() {
   boton();
   $$('.rv-zonas button').forEach(x => x.onclick = () => { a.ir(x.dataset.acercar); $$('.rv-zonas button').forEach(y => y.setAttribute('aria-pressed', x === y)); });
   $$('.rv-capas [data-capa]').forEach(x => x.onclick = () => { const c = x.dataset.capa; if (c === 'solo') { E.solo = !E.solo; x.setAttribute('aria-pressed', E.solo); } else { E.capas.has(c) ? E.capas.delete(c) : E.capas.add(c); x.setAttribute('aria-pressed', E.capas.has(c)); } sucio(); });
-  const enVivo = () => { if (!VIVO) return; barra.max = LIVE; E.p = LIVE; E.andando = false; boton(); $('#rv-nota').textContent = 'Última lectura en vivo, con su fecha. Deslice la barra para recorrer las capturas del 24/12. Fuente única: AIS vía Open Waters.'; sucio(); };
+  const enVivo = () => { if (!VIVO) return; barra.max = LIVE; E.p = LIVE; E.andando = false; boton(); $('#rv-nota').innerHTML = 'Última lectura en vivo, con su fecha. Deslice la barra para recorrer las capturas del 24/12. Fuente única: AIS. Data: <a href="https://www.aishub.net" target="_blank" rel="noopener">AISHub contributors</a>, vía Open Waters.'; sucio(); };
   enVivo();
   return {vivo: enVivo, E, a, b};
 }

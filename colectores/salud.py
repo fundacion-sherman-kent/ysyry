@@ -45,7 +45,8 @@ def chequeos():
     def ais():
         m = json.loads(bajar(RAW + "datos-ais/marcos.json"))
         edad = horas(m[-1]["hora"])
-        return edad < 3, "última captura hace %.1f h, con %d buques; %d capturas guardadas" % (edad, len(m[-1]["puntos"]), len(m))
+        n = len(m[-1]["puntos"])
+        return edad < 3 and n >= 150, "última captura hace %.1f h, con %d buques; %d capturas guardadas" % (edad, n, len(m))
 
     def nivel():
         d = json.loads(bajar(RAW + "main/datos/publico/nivel-rio-py.json"))
@@ -117,7 +118,7 @@ def chequeos():
     uno("Focos de calor cerca del río", "corrió hace menos de 12 horas", lambda: frescura("focos_corredor.json", "obtenido", 12, "corrió"))
     uno("Lista de sanciones OFAC", "leída hace menos de 10 días", lambda: frescura("ofac_buques.json", "obtenido", 240, "leída"))
     uno("Sitio público", "responde y trae el mapa y el latido", sitio)
-    uno("Capturas de AIS", "última captura de menos de 3 horas", ais)
+    uno("Capturas de AIS", "última captura de menos de 3 horas y con 150 buques o más", ais)
     uno("Nivel del río (Meteorología de Paraguay)", "leído hace menos de 36 horas", nivel)
     uno("Historial del nivel del río", "al menos una lectura", historial)
     uno("SIWA, conjuntos subnacionales", "los 3 responden con registros", siwa)

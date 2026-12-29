@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Suma la captura horaria de AIS al historial que usa el sitio.
 
-Consulta Open Waters AIS (todas sus fuentes: AISHub y aisstream.io; decisión de la dirección,
+Consulta Open Waters AIS (todas sus fuentes: AISHub y otras redes y estaciones; decisión de la dirección,
 2/10/2026) en los mismos cinco tramos que el colector, arma un cuadro con una posición por MMSI y
 lo agrega a marcos.json, conservando los últimos CUADROS. Si ya hay un cuadro de esta misma hora, lo
 reemplaza. Si ningún tramo responde, NO toca el archivo y sale con error: mejor que el sitio siga

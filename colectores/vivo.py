@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Capa viva: posiciones de AIS de todo el corredor, para actualizarse cada pocos minutos sin reconstruir la página (8 MB).
-Pide los mismos cinco tramos que la captura horaria (Open Waters AIS: AISHub y aisstream.io), se queda con lo visto en los últimos
+Pide los mismos cinco tramos que la captura horaria (Open Waters AIS: AISHub y otras redes y estaciones), se queda con lo visto en los últimos
 VIVO_MAX_MIN minutos y escribe un JSON compacto (unas decenas de KB) que el mapa lee cada minuto. La clasificación (color, buque del Estado)
 es la misma de la página horaria (sitio/buques.py).
 Si ningún tramo responde, NO escribe nada y sale con error: es mejor que el mapa siga con lo último bueno, con su hora, que mostrar vacío.
@@ -61,7 +61,9 @@ def main():
         print("Ningún tramo respondió: no se escribe nada.")
         return 1
     salida = {"hora_utc": ahora.strftime("%Y-%m-%dT%H:%M:%SZ"), "vigencia_min": MAX_MIN,
-              "fuente": "AIS vía Open Waters (AISHub y aisstream.io). Posiciones tal como las transmiten los buques; sin validar.",
+              "fuente": "AIS vía Open Waters (AISHub y otras redes y estaciones). Posiciones tal como las transmiten los buques; sin validar.",
+              "atribucion": "Data: AISHub contributors (https://www.aishub.net). Open Waters AIS volunteer database (ODbL 1.0). BarentsWatch (NLOD 2.0).",
+              "licencia": "No cubierto por la CC BY 4.0 de Ysyry: cada posición conserva las condiciones de su fuente.",
               "tramos": tramos, "n": len(por_mmsi), "buques": list(por_mmsi.values())}
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text(json.dumps(salida, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")

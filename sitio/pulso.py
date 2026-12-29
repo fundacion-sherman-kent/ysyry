@@ -201,7 +201,7 @@ def info_zona(z, calc, hist, fecha, hechos, contexto):
     ctx += ["Según las fuentes citadas en el mapa: " + t for t in hechos.get(z, [])]
     ctx += _fmt_ctx(contexto.get(z))
     out = {"id": "p" + z, "categoria": "Pulso de la zona · AIS, últimas 24 horas", "titulo": nombre, "tipo": tipo,
-           "fuente": "AIS vía Open Waters (AISHub y aisstream.io) y SIWA (CC BY 4.0) · cálculo propio de Ysyry, día de referencia %s UTC" % fecha,
+           "fuente": "AIS vía Open Waters (AISHub y otras redes y estaciones) y SIWA (CC BY 4.0) · cálculo propio de Ysyry, día de referencia %s UTC" % fecha,
            "clase": "boya", "coord": "%.2f, %.2f" % BOYAS[z] + " (ubicación orientativa de la boya)", "foto": None,
            "ctx": ctx, "ctx_t": "Qué se observa en la zona",
            "ctx_f": "Mide huellas observables de buques que transmiten AIS, no la conducta de ningún actor: no dice qué hace un grupo criminal ni qué patrulla una fuerza. Un tramo sin datos puede ser un tramo sin cobertura."}

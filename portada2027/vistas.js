@@ -349,6 +349,7 @@ function pintar() {
   if (mapaActivo) { mapaActivo.vivo = false; mapaActivo = null; }
   cerrarFicha(); tip(); cerrarCajon();
   $('#vista').innerHTML = `<div class="vista">${v.html}</div>`;
+  creditoAis(r);
   document.body.classList.toggle('en-mapa', !!v.completo); $('footer').hidden = !!v.completo; $('#guia-b').hidden = !!v.completo && movil();
   document.title = RUTAS.find(x => x[0] === r)[1] + ' · Ysyry';
   $$('[data-r]').forEach(a => a.dataset.r === r ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
@@ -357,6 +358,12 @@ function pintar() {
   const fin = $$('#vista .env').pop(); if (fin && !v.completo) fin.insertAdjacentHTML('beforeend', seguir(r));
 }
 let vistaActual = null;
+/* AISHub pide el crédito con enlace, visible junto a los datos */
+function creditoAis(r) {
+  const lugar = {inicio: ['#h-nota', 'afterend'], mapa: ['#vista .mapa-v', 'beforeend'], embarcaciones: ['#vista .env', 'afterbegin'], fuerzas: ['#vista .env', 'afterbegin']}[r];
+  const el = lugar && $(lugar[0]);
+  if (el) el.insertAdjacentHTML(lugar[1], '<p class="cred-ais">Posiciones de buques · Data: <a href="https://www.aishub.net" target="_blank" rel="noopener">AISHub contributors</a> y otras redes, vía Open Waters AIS</p>');
+}
 function refrescar() { pintarContador(); LECTURAS = null; if (mapaActivo) mapaActivo.sucio = true; if (vistaActual && vistaActual.vivo) vistaActual.vivo(); }
 const enlace = r => `<a href="#/${r[0]}" data-r="${r[0]}">${r[1]}</a>`;
 $('#menu').innerHTML = RUTAS.map(enlace).join('');
