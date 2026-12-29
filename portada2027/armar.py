@@ -1,5 +1,6 @@
 """Arma sitio.html (un solo archivo). Uso: python -I -X utf8 armar.py   (sitio.json lo genera extraer.py)"""
 import base64, datetime as dt, json, os, re, sys
+from collections import Counter
 from pathlib import Path
 
 A = Path(__file__).resolve().parent
@@ -22,8 +23,13 @@ def leer(n):
     t = (A / n).read_text(encoding='utf-8')
     if not n.endswith('.js'):
         return t
-    return (t.replace('24/12/2026', _fin.strftime('%d/%m/%Y')).replace('24/12', _fin.strftime('%d/%m'))
-             .replace("'2026-09-26'", "'%s'" % (_fin - dt.timedelta(days=89)).isoformat()).replace('/2026', '/%d' % _fin.year))
+    if n == 'rio.js':  # el nivel del río tiene su propia fecha: la de sus lecturas, no la de la captura de buques
+        est = json.loads((W / 'sitio.json').read_text(encoding='utf-8'))['D']['est']
+        niv = dt.date.fromisoformat(max(Counter(e['serie'][-1][0] for e in est if e.get('serie')).items(), key=lambda x: x[1])[0])
+        t = (t.replace('<em id="ag-d">24/12/2026</em>', '<em id="ag-d">%s</em>' % niv.strftime('%d/%m/%Y'))
+              .replace('Lecturas hasta el 24/12/2026.', 'Lecturas hasta el %s.' % niv.strftime('%d/%m/%Y'))
+              .replace("'2026-09-26'", "'%s'" % (niv - dt.timedelta(days=89)).isoformat()))
+    return (t.replace('24/12/2026', _fin.strftime('%d/%m/%Y')).replace('24/12', _fin.strftime('%d/%m')).replace('/2026', '/%d' % _fin.year))
 h = h.replace('/*ESTILO*/', celeste(leer('estilo.css')) + leer('rio.css'))
 h = h.replace('__FUSK__', (F / 'fusk.txt').read_text(encoding='utf-8'))
 logo = (F / 'ysyry-logo-horizontal.svg').read_bytes().replace(b'#2C6E93', b'#667B89').replace(b'#2c6e93', b'#667B89')  # al manual
