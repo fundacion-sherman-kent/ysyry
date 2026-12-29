@@ -1,10 +1,10 @@
 {
- "obtenido": "2026-12-29T07:25:44Z",
+ "obtenido": "2026-12-29T17:25:53Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
    "ok": true,
-   "avisos_en_el_corredor": 2
+   "avisos_en_el_corredor": 4
   },
   {
    "nombre": "Meteorología de Paraguay",
@@ -14,7 +14,7 @@
   {
    "nombre": "SMN (Argentina)",
    "ok": true,
-   "avisos_en_el_corredor": 2
+   "avisos_en_el_corredor": 1
   },
   {
    "nombre": "GDACS",
@@ -41,6 +41,37 @@
   {
    "fuente": "INMET (Brasil)",
    "pais": "BRA",
+   "fenomeno": "Baixa Umidade",
+   "severidad": "Perigo Potencial",
+   "color": "#FFFE00",
+   "inicio": "2026-12-30 10:00",
+   "fin": "2026-12-30 21:00",
+   "lugares": [
+    "Corumbá",
+    "Ladário",
+    "Porto Murtinho",
+    "Cáceres"
+   ],
+   "riesgos": "Umidade relativa do ar variando entre 30% e 20%. Baixo risco de incêndios florestais e à saúde.",
+   "id": "inmet-29017"
+  },
+  {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo Potencial",
+   "color": "#FFFE00",
+   "inicio": "2026-12-31 00:00",
+   "fin": "2026-12-31 23:59",
+   "lugares": [
+    "Foz do Iguaçu"
+   ],
+   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+   "id": "inmet-29019"
+  },
+  {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
    "fenomeno": "Tempestade",
    "severidad": "Perigo Potencial",
    "color": "#FFFE00",
@@ -56,7 +87,7 @@
   {
    "fuente": "Dirección de Meteorología e Hidrología (Paraguay)",
    "pais": "PRY",
-   "fenomeno": "Fenómeno esperado: Lluvias con tormentas eléctricas moderadas a fuertes, ráfagas de vientos moderados a fuertes y la ocasional caída de granizos.",
+   "fenomeno": "Fenómeno esperado: Lluvias con tormentas eléctricas moderadas a fuertes, ráfagas de vientos moderados a fuertes.",
    "severidad": "",
    "color": "",
    "inicio": "",
@@ -70,30 +101,16 @@
   {
    "fuente": "Servicio Meteorológico Nacional (Argentina)",
    "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-29 03:23",
+   "inicio": "2026-12-29 14:08",
    "fin": "",
    "lugares": [
-    "FORMOSA: Formosa - Patino - Pirane.; ; CHACO: Gral Guemes - Ldor Gral S. Martin."
+    "CHACO: Libertad - San Fernando - Tapenaga.; ; SANTA FE: Gral Obligado.; ; CORRIENTES: Bella Vista - Corrientes - Empedrado - Mburucuya - Saladas - San Luis del Palmar."
    ],
    "riesgos": "",
-   "id": "smn-5521"
-  },
-  {
-   "fuente": "Servicio Meteorológico Nacional (Argentina)",
-   "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
-   "severidad": "",
-   "color": "",
-   "inicio": "2026-12-29 04:20",
-   "fin": "",
-   "lugares": [
-    "FORMOSA: Laishi - Pirane.; ; CHACO: Bermejo - Ldor Gral S. Martin."
-   ],
-   "riesgos": "",
-   "id": "smn-5522"
+   "id": "smn-5529"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
@@ -136,12 +153,12 @@
    "inicio": "",
    "fin": "",
    "lugares": [
-    "-16.99, -64.95"
+    "-21.53, -64.73"
    ],
    "riesgos": "",
    "id": "gdacs-&amp;eventid=1104324",
-   "lat": -16.9932247,
-   "lon": -64.947181
+   "lat": -21.5339671,
+   "lon": -64.7340625
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
