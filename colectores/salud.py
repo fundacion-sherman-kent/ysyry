@@ -38,7 +38,9 @@ def chequeos():
 
     def sitio():
         h = bajar(SITIO)
-        return ('id="latido"' in h and 'id="svg-mapa"' in h), "responde, %d KB" % (len(h) // 1024)
+        nueva = '<script id="datos" type="application/json">' in h and '"geo":{' in h     # diseño nuevo: datos y cartografía adentro
+        anterior = 'id="latido"' in h and 'id="svg-mapa"' in h                               # la página de respaldo, si el diseño nuevo no se arma
+        return (nueva or anterior), "responde, %d KB" % (len(h) // 1024)
 
     def ais():
         m = json.loads(bajar(RAW + "datos-ais/marcos.json"))
