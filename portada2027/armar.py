@@ -39,6 +39,7 @@ h = h.replace('/*APP*/', '\n'.join([(F / 'motor.js').read_text(encoding='utf-8')
 datos = json.loads((W / 'sitio.json').read_text(encoding='utf-8'))
 datos['edades'] = json.loads((W / 'edades.json').read_text(encoding='utf-8'))
 datos['geo'] = json.loads((W / 'geo.json').read_text(encoding='utf-8'))
+datos['verificados'] = json.loads((A / 'verificados.json').read_text(encoding='utf-8'))
 from reglas import limpiar, malvinas, depurar
 datos = limpiar(datos)
 datos.update(malvinas(datos['geo']['proy']))

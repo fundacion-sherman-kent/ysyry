@@ -1,0 +1,22 @@
+[
+ {
+  "fecha": "Diciembre de 2026",
+  "lugar": "Canindeyú, Paraguay",
+  "nivel": "corroborado",
+  "rotulo": "Dos fuentes",
+  "titulo": "Incautan 21 toneladas de marihuana a orillas del río Jejuí",
+  "texto": "La Secretaría Nacional Antidrogas (Senad) y la Fuerza de Tarea Conjunta incautaron 21.487 kilos de marihuana en el distrito de Yby Pytã, departamento de Canindeyú. La carga estaba a orillas del río Jejuí, afluente del río Paraguay.",
+  "no_verificado": "según Última Hora, la marihuana iba a salir en lanchones por el Jejuí hacia el río Paraguay.",
+  "no_sabemos": "No encontramos una publicación oficial del operativo. La incautación por sí sola no muestra que se haya usado la Hidrovía.",
+  "fuentes": [
+   [
+    "La Nación, 25/12",
+    "https://www.lanacion.com.py/pais/2026/12/25/canindeyu-senad-incauta-mas-de-21-toneladas-de-marihuana-y-desmantela-un-centro-de-acopio/"
+   ],
+   [
+    "Última Hora, 27/12",
+    "https://www.ultimahora.com/organizacion-de-macho-aprovecha-crecida-del-rio-jejui-para-transportar-marihuana-en-canindeyu"
+   ]
+  ]
+ }
+]
