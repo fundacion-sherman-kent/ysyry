@@ -1,10 +1,10 @@
 {
- "obtenido": "2026-12-30T06:51:46Z",
+ "obtenido": "2026-12-30T17:11:11Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
    "ok": true,
-   "avisos_en_el_corredor": 3
+   "avisos_en_el_corredor": 4
   },
   {
    "nombre": "Meteorología de Paraguay",
@@ -14,30 +14,15 @@
   {
    "nombre": "SMN (Argentina)",
    "ok": true,
-   "avisos_en_el_corredor": 4
+   "avisos_en_el_corredor": 0
   },
   {
    "nombre": "GDACS",
    "ok": true,
-   "avisos_en_el_corredor": 5
+   "avisos_en_el_corredor": 6
   }
  ],
  "avisos": [
-  {
-   "fuente": "INMET (Brasil)",
-   "pais": "BRA",
-   "fenomeno": "Tempestade",
-   "severidad": "Perigo Potencial",
-   "color": "#FFFE00",
-   "inicio": "2026-12-30 00:00",
-   "fin": "2026-12-30 23:59",
-   "lugares": [
-    "Foz do Iguaçu",
-    "Guaíra"
-   ],
-   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "id": "inmet-29009"
-  },
   {
    "fuente": "INMET (Brasil)",
    "pais": "BRA",
@@ -61,6 +46,22 @@
    "fenomeno": "Tempestade",
    "severidad": "Perigo Potencial",
    "color": "#FFFE00",
+   "inicio": "2026-12-30 09:00",
+   "fin": "2026-12-30 23:59",
+   "lugares": [
+    "Foz do Iguaçu",
+    "Ponta Porã",
+    "Guaíra"
+   ],
+   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+   "id": "inmet-29023"
+  },
+  {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo Potencial",
+   "color": "#FFFE00",
    "inicio": "2026-12-31 00:00",
    "fin": "2026-12-31 23:59",
    "lugares": [
@@ -70,9 +71,26 @@
    "id": "inmet-29019"
   },
   {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo Potencial",
+   "color": "#FFFE00",
+   "inicio": "2027-01-01 00:00",
+   "fin": "2027-01-01 23:59",
+   "lugares": [
+    "Porto Murtinho",
+    "Foz do Iguaçu",
+    "Ponta Porã",
+    "Guaíra"
+   ],
+   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+   "id": "inmet-29029"
+  },
+  {
    "fuente": "Dirección de Meteorología e Hidrología (Paraguay)",
    "pais": "PRY",
-   "fenomeno": "Fenómeno esperado: Lluvias intensas con tormentas eléctricas moderadas a fuertes, ráfagas de vientos moderadas a fuertes y la ocasional caida de granizo.",
+   "fenomeno": "Fenómeno esperado: Lluvias con tormentas eléctricas moderadas a fuertes, ráfagas de vientos moderadas a fuertes y la ocasional caída de granizos.",
    "severidad": "",
    "color": "",
    "inicio": "",
@@ -84,60 +102,20 @@
    "id": "dmh-vigente"
   },
   {
-   "fuente": "Servicio Meteorológico Nacional (Argentina)",
-   "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "fuente": "GDACS (ONU y Comisión Europea)",
+   "pais": "",
+   "fenomeno": "Green earthquake (Magnitude 6M, Depth:186.875km) in Argentina 30/12/2026 13:08 UTC, Few people affected in MMI IV.",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-30 03:37",
+   "inicio": "",
    "fin": "",
    "lugares": [
-    "SANTA FE: Iriondo - San Jeronimo - San Lorenzo.; ; ENTRE RIOS: Diamante - Victoria."
+    "-23.98, -66.74"
    ],
    "riesgos": "",
-   "id": "smn-5558"
-  },
-  {
-   "fuente": "Servicio Meteorológico Nacional (Argentina)",
-   "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "severidad": "",
-   "color": "",
-   "inicio": "2026-12-30 03:47",
-   "fin": "",
-   "lugares": [
-    "ENTRE RIOS: Gualeguay - Victoria."
-   ],
-   "riesgos": "",
-   "id": "smn-5560"
-  },
-  {
-   "fuente": "Servicio Meteorológico Nacional (Argentina)",
-   "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "severidad": "",
-   "color": "",
-   "inicio": "2026-12-30 03:41",
-   "fin": "",
-   "lugares": [
-    "ENTRE RIOS: Colon - Concordia - Federacion - Federal - La Paz - Parana - San Salvador - Villaguay."
-   ],
-   "riesgos": "",
-   "id": "smn-5559"
-  },
-  {
-   "fuente": "Servicio Meteorológico Nacional (Argentina)",
-   "pais": "ARG",
-   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "severidad": "",
-   "color": "",
-   "inicio": "2026-12-30 01:00",
-   "fin": "",
-   "lugares": [
-    "SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Cristobal - San Jeronimo - San Justo - San Martin.; ; ENTRE RIOS: Diamante - La Paz - Nogoya - Parana."
-   ],
-   "riesgos": "",
-   "id": "smn-5556"
+   "id": "gdacs-&amp;eventid=1585181",
+   "lat": -23.9806,
+   "lon": -66.7402
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
