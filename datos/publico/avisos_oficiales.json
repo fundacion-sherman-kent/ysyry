@@ -1,10 +1,10 @@
 {
- "obtenido": "2026-12-29T23:46:53Z",
+ "obtenido": "2026-12-30T06:51:46Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
    "ok": true,
-   "avisos_en_el_corredor": 4
+   "avisos_en_el_corredor": 3
   },
   {
    "nombre": "Meteorología de Paraguay",
@@ -14,7 +14,7 @@
   {
    "nombre": "SMN (Argentina)",
    "ok": true,
-   "avisos_en_el_corredor": 1
+   "avisos_en_el_corredor": 4
   },
   {
    "nombre": "GDACS",
@@ -29,14 +29,14 @@
    "fenomeno": "Tempestade",
    "severidad": "Perigo Potencial",
    "color": "#FFFE00",
-   "inicio": "2026-12-29 00:00",
-   "fin": "2026-12-29 23:59",
+   "inicio": "2026-12-30 00:00",
+   "fin": "2026-12-30 23:59",
    "lugares": [
     "Foz do Iguaçu",
     "Guaíra"
    ],
    "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "id": "inmet-29007"
+   "id": "inmet-29009"
   },
   {
    "fuente": "INMET (Brasil)",
@@ -70,24 +70,9 @@
    "id": "inmet-29019"
   },
   {
-   "fuente": "INMET (Brasil)",
-   "pais": "BRA",
-   "fenomeno": "Tempestade",
-   "severidad": "Perigo Potencial",
-   "color": "#FFFE00",
-   "inicio": "2026-12-30 00:00",
-   "fin": "2026-12-30 23:59",
-   "lugares": [
-    "Foz do Iguaçu",
-    "Guaíra"
-   ],
-   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "id": "inmet-29009"
-  },
-  {
    "fuente": "Dirección de Meteorología e Hidrología (Paraguay)",
    "pais": "PRY",
-   "fenomeno": "Fenómeno esperado: Lluvias con tormentas eléctricas moderadas a fuertes, ráfagas de vientos moderados a fuertes.",
+   "fenomeno": "Fenómeno esperado: Lluvias intensas con tormentas eléctricas moderadas a fuertes, ráfagas de vientos moderadas a fuertes y la ocasional caida de granizo.",
    "severidad": "",
    "color": "",
    "inicio": "",
@@ -101,16 +86,58 @@
   {
    "fuente": "Servicio Meteorológico Nacional (Argentina)",
    "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-30 03:37",
+   "fin": "",
+   "lugares": [
+    "SANTA FE: Iriondo - San Jeronimo - San Lorenzo.; ; ENTRE RIOS: Diamante - Victoria."
+   ],
+   "riesgos": "",
+   "id": "smn-5558"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
    "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
    "severidad": "",
    "color": "",
-   "inicio": "2026-12-29 19:33",
+   "inicio": "2026-12-30 03:47",
    "fin": "",
    "lugares": [
-    "CHACO: Gral Donovan - 1 de Mayo - 25 de Mayo - Bermejo - Ldor Gral S. Martin - Libertad - Pres de la Plaza - San Fernando - Sargento Cabral - Tapenaga.; ; CORRIENTES: Corrientes - Empedrado - San Cosme - San Luis del Palmar."
+    "ENTRE RIOS: Gualeguay - Victoria."
    ],
    "riesgos": "",
-   "id": "smn-5538"
+   "id": "smn-5560"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-30 03:41",
+   "fin": "",
+   "lugares": [
+    "ENTRE RIOS: Colon - Concordia - Federacion - Federal - La Paz - Parana - San Salvador - Villaguay."
+   ],
+   "riesgos": "",
+   "id": "smn-5559"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-30 01:00",
+   "fin": "",
+   "lugares": [
+    "SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Cristobal - San Jeronimo - San Justo - San Martin.; ; ENTRE RIOS: Diamante - La Paz - Nogoya - Parana."
+   ],
+   "riesgos": "",
+   "id": "smn-5556"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
