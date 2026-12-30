@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-30T13:59:57Z",
+ "obtenido": "2026-12-30T21:11:26Z",
  "fuente": {
   "nombre": "Servicio Meteorológico Nacional (Argentina), estado del tiempo presente",
   "url": "https://www.smn.gob.ar/",
@@ -9,42 +9,42 @@
   {
    "nombre": "La Plata",
    "fecha": "30-diciembre-2026",
-   "hora": "10:00",
+   "hora": "16:00",
    "direccion": "Sur",
-   "kmh": 22,
-   "estado": "Cubierto"
+   "kmh": 27,
+   "estado": "Nublado"
   },
   {
    "nombre": "Punta Indio B.A.",
    "fecha": "30-diciembre-2026",
-   "hora": "10:00",
-   "direccion": "Sur",
-   "kmh": 50,
-   "estado": "Cubierto con llovizna"
+   "hora": "16:00",
+   "direccion": "Sudoeste",
+   "kmh": 48,
+   "estado": "Nublado"
   },
   {
    "nombre": "San Fernando",
    "fecha": "30-diciembre-2026",
-   "hora": "10:00",
+   "hora": "16:00",
    "direccion": "Sur",
    "kmh": 25,
-   "estado": "Cubierto con lluvia en la hora anterior"
+   "estado": "Cubierto"
   },
   {
    "nombre": "Aeroparque Buenos Aires",
    "fecha": "30-diciembre-2026",
-   "hora": "10:00",
+   "hora": "16:00",
    "direccion": "Sur",
-   "kmh": 16,
-   "estado": "Cubierto con lluvia en la hora anterior"
+   "kmh": 20,
+   "estado": "Nublado"
   },
   {
    "nombre": "Buenos Aires",
    "fecha": "30-diciembre-2026",
-   "hora": "10:00",
+   "hora": "16:00",
    "direccion": "Sur",
-   "kmh": 16,
-   "estado": "Nublado"
+   "kmh": 20,
+   "estado": "Cubierto"
   }
  ]
 }
