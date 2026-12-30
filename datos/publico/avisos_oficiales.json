@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-30T17:11:11Z",
+ "obtenido": "2026-12-30T23:49:04Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
@@ -14,7 +14,7 @@
   {
    "nombre": "SMN (Argentina)",
    "ok": true,
-   "avisos_en_el_corredor": 0
+   "avisos_en_el_corredor": 2
   },
   {
    "nombre": "GDACS",
@@ -90,7 +90,7 @@
   {
    "fuente": "Dirección de Meteorología e Hidrología (Paraguay)",
    "pais": "PRY",
-   "fenomeno": "Fenómeno esperado: Lluvias con tormentas eléctricas moderadas a fuertes, ráfagas de vientos moderadas a fuertes y la ocasional caída de granizos.",
+   "fenomeno": "Fenómeno esperado: Lluvias intensas con tormentas eléctricas moderadas a fuertes, ráfagas de vientos fuertes a muy fuertes y la ocasional caída de granizos.",
    "severidad": "",
    "color": "",
    "inicio": "",
@@ -100,6 +100,34 @@
    ],
    "riesgos": "",
    "id": "dmh-vigente"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO N° 5577 por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-30 20:40",
+   "fin": "",
+   "lugares": [
+    "FORMOSA: Patino - Pilagas - Pilcomayo."
+   ],
+   "riesgos": "",
+   "id": "smn-5577"
+  },
+  {
+   "fuente": "Servicio Meteorológico Nacional (Argentina)",
+   "pais": "ARG",
+   "fenomeno": "AVISO A CORTO PLAZO N° 5576 por ocurrencia de TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS",
+   "severidad": "",
+   "color": "",
+   "inicio": "2026-12-30 19:25",
+   "fin": "",
+   "lugares": [
+    "MISIONES: El Dorado - Gral Manuel Belgrano - Iguazu - San Pedro."
+   ],
+   "riesgos": "",
+   "id": "smn-5576"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
