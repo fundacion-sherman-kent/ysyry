@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-31T17:22:13Z",
+ "obtenido": "2026-12-31T23:45:46Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
@@ -19,7 +19,7 @@
   {
    "nombre": "GDACS",
    "ok": true,
-   "avisos_en_el_corredor": 6
+   "avisos_en_el_corredor": 3
   }
  ],
  "avisos": [
@@ -93,38 +93,6 @@
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
    "pais": "",
-   "fenomeno": "Green flood alert in Chile",
-   "severidad": "",
-   "color": "",
-   "inicio": "",
-   "fin": "",
-   "lugares": [
-    "-22.09, -70.20"
-   ],
-   "riesgos": "",
-   "id": "gdacs-&amp;eventid=1104333",
-   "lat": -22.0887189,
-   "lon": -70.1960657
-  },
-  {
-   "fuente": "GDACS (ONU y Comisión Europea)",
-   "pais": "",
-   "fenomeno": "Green flood alert in Uruguay",
-   "severidad": "",
-   "color": "",
-   "inicio": "",
-   "fin": "",
-   "lugares": [
-    "-33.49, -57.79"
-   ],
-   "riesgos": "",
-   "id": "gdacs-&amp;eventid=1104334",
-   "lat": -33.4921266,
-   "lon": -57.7893105
-  },
-  {
-   "fuente": "GDACS (ONU y Comisión Europea)",
-   "pais": "",
    "fenomeno": "Green flood alert in Bolivia",
    "severidad": "",
    "color": "",
@@ -153,22 +121,6 @@
    "id": "gdacs-&amp;eventid=1104305",
    "lat": -31.3954586,
    "lon": -58.0041179
-  },
-  {
-   "fuente": "GDACS (ONU y Comisión Europea)",
-   "pais": "",
-   "fenomeno": "Green flood alert in Brazil",
-   "severidad": "",
-   "color": "",
-   "inicio": "",
-   "fin": "",
-   "lugares": [
-    "-30.25, -54.92"
-   ],
-   "riesgos": "",
-   "id": "gdacs-&amp;eventid=1104216",
-   "lat": -30.2527151,
-   "lon": -54.9179382
   }
  ],
  "no_consultadas": [
