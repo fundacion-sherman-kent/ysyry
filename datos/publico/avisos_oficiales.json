@@ -1,15 +1,15 @@
 {
- "obtenido": "2026-12-31T06:53:36Z",
+ "obtenido": "2026-12-31T17:22:13Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
    "ok": true,
-   "avisos_en_el_corredor": 2
+   "avisos_en_el_corredor": 3
   },
   {
    "nombre": "Meteorología de Paraguay",
    "ok": true,
-   "avisos_en_el_corredor": 1
+   "avisos_en_el_corredor": 0
   },
   {
    "nombre": "SMN (Argentina)",
@@ -29,13 +29,15 @@
    "fenomeno": "Tempestade",
    "severidad": "Perigo Potencial",
    "color": "#FFFE00",
-   "inicio": "2026-12-31 00:00",
+   "inicio": "2026-12-31 09:05",
    "fin": "2026-12-31 23:59",
    "lugares": [
-    "Foz do Iguaçu"
+    "Foz do Iguaçu",
+    "Ponta Porã",
+    "Guaíra"
    ],
    "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "id": "inmet-29019"
+   "id": "inmet-29031"
   },
   {
    "fuente": "INMET (Brasil)",
@@ -46,27 +48,31 @@
    "inicio": "2027-01-01 00:00",
    "fin": "2027-01-01 23:59",
    "lugares": [
+    "Foz do Iguaçu",
+    "Guaíra"
+   ],
+   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+   "id": "inmet-29032"
+  },
+  {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo Potencial",
+   "color": "#FFFE00",
+   "inicio": "2027-01-02 00:00",
+   "fin": "2027-01-02 23:59",
+   "lugares": [
+    "Corumbá",
+    "Ladário",
     "Porto Murtinho",
+    "Cáceres",
     "Foz do Iguaçu",
     "Ponta Porã",
     "Guaíra"
    ],
    "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "id": "inmet-29029"
-  },
-  {
-   "fuente": "Dirección de Meteorología e Hidrología (Paraguay)",
-   "pais": "PRY",
-   "fenomeno": "Fenómeno esperado: Lluvias intensas con tormentas eléctricas moderadas a fuertes, ráfagas de vientos moderadas a fuertes.",
-   "severidad": "",
-   "color": "",
-   "inicio": "",
-   "fin": "",
-   "lugares": [
-    "Paraguay"
-   ],
-   "riesgos": "",
-   "id": "dmh-vigente"
+   "id": "inmet-29033"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
@@ -141,12 +147,12 @@
    "inicio": "",
    "fin": "",
    "lugares": [
-    "-31.40, -58.02"
+    "-31.40, -58.00"
    ],
    "riesgos": "",
    "id": "gdacs-&amp;eventid=1104305",
-   "lat": -31.3972539,
-   "lon": -58.0173305
+   "lat": -31.3954586,
+   "lon": -58.0041179
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
