@@ -419,6 +419,47 @@ const APRENDE = aprender({
   metodo: ['de donde salen los datos', 'descargar datos', 'fuentes y limites']
 });
 
+/* IA propia, apagada de entrada (decisión de la dirección): la enciende cada persona; quien ya la encendió la tiene al volver */
+const IA = window.GuiaFUSKIA({ejemplos: {
+  inicio: ['lo principal de hoy', 'resumen del dia', 'volver al comienzo'],
+  mapa: ['ver el mapa', 'mostrame el rio en el mapa', 'donde queda', 'show me the map'],
+  embarcaciones: ['que barcos hay', 'buques navegando', 'embarcaciones ahora', 'aviones y puertos', 'navios no rio', 'ships on the river'],
+  fuerzas: ['prefectura y armada', 'unidades del estado', 'quien controla el rio', 'puestos de control'],
+  seguridad: ['narcotrafico', 'contrabando', 'decomisos e incautaciones', 'crimen organizado', 'delitos recientes', 'drug smuggling'],
+  frontera: ['triple frontera', 'represa de itaipu', 'ciudad del este', 'pasos fronterizos'],
+  flujos: ['rutas de la droga', 'por donde pasa la mercaderia ilegal', 'trafico ilicito por el rio'],
+  rio: ['altura del rio', 'bajante y crecida', 'se puede navegar con este calado', 'inundaciones en los puertos'],
+  actores: ['grupos criminales', 'quien es quien', 'que organizaciones operan'],
+  prospectiva: ['que puede pasar', 'pronostico', 'probabilidades', 'que viene en los proximos meses'],
+  metodo: ['de donde salen los datos', 'descargar datos', 'como saben eso', 'fuentes y limites'],
+  otro: ['recetas de cocina', 'resultados de futbol', 'precio del dolar', 'contar algo gracioso', 'una pelicula para ver']
+}});
+const MEMORIA = window.GuiaFUSKMemoria('Guía de Ysyry');
+let bajando = false;
+function pintarIA(texto, boton) { const f = $('#guia-ia'); f.hidden = false; $('span', f).textContent = texto; const b = $('button', f); b.hidden = !boton; b.textContent = boton || ''; }
+function estadoIA() {
+  if (!IA.puede()) return;
+  if (IA.lista()) return pintarIA('IA propia encendida: corre en su equipo.', 'Apagar');
+  if (['cargando', 'cargando2', 'fallo'].includes(IA.antes())) return pintarIA('La IA no terminó de cargar en este equipo. La guía responde igual.', 'Probar de nuevo');
+  pintarIA('IA propia: entiende mejor. Descarga única de unos 165 MB; conviene wifi.', 'Encender');
+}
+function encenderIA() {
+  const primera = IA.antes() !== 'si';
+  const aviso = p => { if (bajando) pintarIA((primera ? 'Encendiendo la IA propia: descarga única de unos 165 MB…' : 'Encendiendo la IA propia…') + (p ? ` ${p} %` : '') + (primera ? ' Con datos del teléfono, toque Apagar.' : ''), 'Apagar'); };
+  bajando = true; aviso();
+  IA.encender(aviso).then(() => { bajando = false; estadoIA(); }, () => { bajando = false; pintarIA('No se pudo encender en este equipo. La guía responde igual.', 'Probar de nuevo'); });
+}
+$('#guia-ia button').onclick = () => { if (IA.lista() || bajando) { bajando = false; IA.apagar(); estadoIA(); } else encenderIA(); };
+const seccion = k => RUTAS.find(x => x[0] === k);
+/* lo que la persona elija queda anotado en su equipo para ese mismo pedido */
+const opciones = (q, claves) => claves.map(seccion).filter(Boolean).map(r => [r[1], () => { MEMORIA.anotar(q, r[0]); ir(r[0]); }]);
+function corregible(d, q, orden) {
+  if (!d) return;
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.style.marginTop = '8px'; b.textContent = 'No era lo que buscaba';
+  b.onclick = () => { b.remove(); MEMORIA.anotar(q, null); decir('¿Qué buscaba? Elija y la próxima vez le muestro eso primero.', opciones(q, orden ? orden.slice(0, 5).map(x => x.k) : RUTAS.slice(1).map(r => r[0]))); };
+  d.appendChild(b);
+}
+
 /* ---------- búsqueda y guía ---------- */
 function buscarTodo(q) {
   const n = norm(q).trim(); if (n.length < 2) return [];
@@ -446,7 +487,7 @@ const AJUSTE = {
   'cada cuanto actualiza': 'Las posiciones de buques y aeronaves se renuevan cada 5 minutos aproximadamente. El resto de la página se rehace cada hora y cada fuente tiene su propia cadencia, que figura en “Método”.',
   'buques embarcaciones ais': '__BUQUES__'
 };
-function responder(q) {
+function responder(q, orden) {
   if (/ecosistema|femonoe|plataforma|fundacion|\bsiwa\b/.test(norm(q)) && !/flujo/.test(norm(q))) return decir('Ysyry es una de las tres plataformas de la Fundación Sherman Kent. SIWA registra la situación de los países de América Latina y el Caribe; FEMÓNOE anuncia alertas con probabilidad y fecha. Arriba de todo está la línea para pasar de una a otra.', [['Ver los cinco Estados', () => { ir('inicio'); setTimeout(() => $('#eco-paises').scrollIntoView({behavior: 'smooth'}), 250); }], ['SIWA ↗', () => window.open(SIWA, '_blank', 'noopener')], ['FEMÓNOE ↗', () => window.open(FEMONOE, '_blank', 'noopener')]]);
   if (/correo|mail|suscri|boletin|newsletter|avisenme|avisame/.test(norm(q))) return decir('Puede dejar su correo y recibir el boletín de la Fundación.' + formBoletin());
   const directa = /zonas? gris/.test(norm(q)) ? 'zonas grises' : /(sin se[nñ]al|rio gris|tramo gris)/.test(norm(q)) ? 'sin senal rio gris' : '';
@@ -459,6 +500,11 @@ function responder(q) {
   res.forEach(r => ac.push([r.t, r.abrir]));
   const ajuste = mejor && Object.keys(AJUSTE).find(a => mejor.k.startsWith(a));
   const texto = ajuste === 'buques embarcaciones ais' ? `Las posiciones las transmiten los propios buques por AIS y las recopilan redes colaborativas. Ahora hay ${nf(recientes().length)} con posición de las últimas 2 h (${corte()}); las que no transmiten desde hace más quedan aparte, como última posición conocida. Los buques sin AIS o fuera de cobertura no aparecen.` : ajuste ? AJUSTE[ajuste] : mejor && mejor.r;
+  if (!mejor && !res.length && orden) {          /* cortes medidos en PROTEO: falta medirlos con pedidos de Ysyry */
+    const [a] = orden, r = a && a.puntos >= .89 && seccion(a.k);
+    if (r) return decir(esc(`Creo que busca la sección «${r[1]}»: ${r[3]}.`), [[r[1], () => ir(r[0])]]);
+    if (a && a.puntos >= .86) return decir('¿Cuál de estas busca?', opciones(q, orden.slice(0, 3).map(x => x.k)));
+  }
   if (!mejor && !res.length) {
     const s = APRENDE(q), r = s.puntos >= .35 && RUTAS.find(x => x[0] === s.k);
     if (r) return decir(esc(`Creo que busca la sección «${r[1]}»: ${r[3]}.`), [[r[1], () => ir(r[0])]]);
@@ -470,11 +516,20 @@ function decir(html, acciones = []) {
   d.innerHTML = html + (acciones.length ? '<div class="chips">' + acciones.map((a, i) => `<button type="button" class="chip" data-i="${i}">${esc(a[0])}</button>`).join('') + '</div>' : '');
   $$('button[data-i]', d).forEach(b => b.onclick = () => { if (movil()) guiaAbrir(false); acciones[+b.dataset.i][1](); });
   $('#hilo').appendChild(d); $('#hilo').scrollTop = d.offsetTop - 70;
+  return d;
 }
-function preguntar(q) { const d = document.createElement('div'); d.className = 'yo'; d.textContent = q; $('#hilo').appendChild(d); responder(q); }
+async function preguntar(q) {
+  const d = document.createElement('div'); d.className = 'yo'; d.textContent = q; $('#hilo').appendChild(d);
+  const antes = seccion(MEMORIA.recordado(q));
+  let orden = null;
+  if (!antes && IA.lista()) try { orden = await IA.ordenar(q); } catch { /* responde con las reglas */ }
+  const m = antes ? decir(esc(`Según lo que eligió antes en este equipo: «${antes[1]}».`), [[antes[1], () => ir(antes[0])]]) : responder(q, orden);
+  corregible(m || $('#hilo').lastElementChild, q, orden);
+}
 function guiaAbrir(v) {
   $('#guia').classList.toggle('abierto', v); $('#guia-b').setAttribute('aria-expanded', v);
   if (v && !$('#hilo').children.length) decir('Puedo llevarlo a cualquier parte del sitio, responder cómo leerlo o buscar un nombre.', [['▶ Recorrido guiado', () => recorrido(0)], ...['¿Qué es Ysyry?', '¿Cómo leo el mapa?', '¿Por qué no veo buques en el Río Paraguay?', '¿Qué es un indicio?', '¿Hay alertas publicadas?'].map(p => [p, () => { guiaAbrir(true); preguntar(p); }])]);
+  if (v && !bajando) { estadoIA(); if (IA.puede() && !IA.lista() && IA.antes() === 'si') encenderIA(); }
   if (v && !movil()) $('#guia-q').focus();
 }
 $('#guia-b').onclick = () => guiaAbrir(!$('#guia').classList.contains('abierto'));

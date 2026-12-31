@@ -42,7 +42,8 @@
 <aside class="ficha" id="ficha" aria-label="Ficha" aria-live="polite"><button class="cerrar" aria-label="Cerrar ficha">×</button><div class="foto" id="f-foto"></div><div class="cue" id="f-cue"></div></aside>
 <button class="guia-b" id="guia-b" aria-expanded="false"></button>
 <section class="guia" id="guia" aria-label="Guía de navegación">
- <header><div><b>Guía de Ysyry</b><small>Respuestas escritas de antemano y búsqueda. No es un modelo de IA.</small></div><button id="guia-x" aria-label="Cerrar guía" style="color:#fff;font-size:22px">×</button></header>
+ <header><div><b>Guía de Ysyry</b><small>Respuestas escritas de antemano y búsqueda. La IA opcional entiende el pedido; no redacta.</small></div><button id="guia-x" aria-label="Cerrar guía" style="color:#fff;font-size:22px">×</button></header>
+ <div class="guia-ia" id="guia-ia" role="status" hidden><span></span><button type="button" class="chip"></button></div>
  <div class="hilo" id="hilo"></div>
  <form id="guia-f"><input id="guia-q" placeholder="Pregunte o busque un buque, puerto, escala…" autocomplete="off"><button class="btn">Enviar</button></form>
 </section>

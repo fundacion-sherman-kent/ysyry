@@ -403,3 +403,5 @@ html[data-tema=oscuro] body .hero h1 ~ p{color:#C6C6C5}
 footer .boletin input[type=email]{background:#fff;color:#00121E}
 footer .boletin .chip{background:#667B89;color:#00121E;border-color:#667B89;font-weight:700}
 .guia .el .boletin{padding:0;border:0}.guia .el .boletin-nota{margin-top:6px}
+/* IA de la guía */
+.guia-ia{display:flex;align-items:center;gap:8px;padding:7px 14px;border-bottom:1px solid var(--linea);font-size:11.5px;color:var(--suave)}.guia-ia[hidden],.guia-ia button[hidden]{display:none}.guia-ia span{flex:1}

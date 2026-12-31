@@ -35,7 +35,7 @@ h = h.replace('__FUSK__', (F / 'fusk.txt').read_text(encoding='utf-8'))
 logo = (F / 'ysyry-logo-horizontal.svg').read_bytes().replace(b'#2C6E93', b'#667B89').replace(b'#2c6e93', b'#667B89')  # al manual
 h = h.replace('__YSYRY__', 'data:image/svg+xml;base64,' + base64.b64encode(logo).decode())
 vistas = leer('vistas.js').replace('\r\n', '\n').replace('\npintar();', '\n' + leer('escena3d.js') + '\npintar();')
-h = h.replace('/*APP*/', '\n'.join([(F / 'motor.js').read_text(encoding='utf-8'), celeste(leer('app.js')), celeste(leer('vivo.js')), celeste(leer('mapa.js')), leer('eco.js'), leer('rio.js'), celeste(vistas)]))
+h = h.replace('/*APP*/', '\n'.join([(F / 'motor.js').read_text(encoding='utf-8'), celeste(leer('app.js')), celeste(leer('vivo.js')), celeste(leer('mapa.js')), leer('eco.js'), leer('rio.js'), leer('guia-ia.js'), celeste(vistas)]))
 datos = json.loads((W / 'sitio.json').read_text(encoding='utf-8'))
 datos['edades'] = json.loads((W / 'edades.json').read_text(encoding='utf-8'))
 datos['geo'] = json.loads((W / 'geo.json').read_text(encoding='utf-8'))
