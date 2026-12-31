@@ -396,3 +396,10 @@ html body .eco a[aria-current],html body .eco .pf[aria-current],html body .eco .
 
 /* bajada legible sobre el azul */
 html[data-tema=oscuro] body .hero h1 ~ p{color:#C6C6C5}
+/* boletín */
+.boletin{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px;max-width:440px}
+.boletin input[type=email]{flex:1;min-width:0;border:1px solid var(--linea);background:var(--carta);color:inherit;border-radius:10px;padding:9px 12px}
+.boletin-nota{font-size:12px;margin:0;max-width:520px}
+footer .boletin input[type=email]{background:#fff;color:#00121E}
+footer .boletin .chip{background:#667B89;color:#00121E;border-color:#667B89;font-weight:700}
+.guia .el .boletin{padding:0;border:0}.guia .el .boletin-nota{margin-top:6px}

@@ -1,4 +1,9 @@
 /* Vistas, navegación, guía y recorrido. */
+/* ---------- boletín de la Fundación ----------
+   Mismo formulario de alta que usa fundacionkent.org: el correo va directo a la Fundación y el sitio confirma en otra pestaña. */
+const BOLETIN = 'https://fundacionkent.org/wp-admin/admin-ajax.php?action=tnp&na=s';
+const formBoletin = () => `<form class="boletin" method="post" action="${esc(BOLETIN)}" target="_blank" rel="noopener"><input type="hidden" name="nlang" value=""><input type="email" name="ne" required placeholder="Su correo" aria-label="Su correo para el boletín"><button type="submit" class="chip">Recibir el boletín</button></form><p class="boletin-nota">Al enviar, su correo queda en la lista del boletín de la Fundación. Puede darse de baja desde cualquier envío. Todavía no hay avisos automáticos de cambios de Ysyry. <a href="https://fundacionkent.org/politica-de-privacidad/" target="_blank" rel="noopener">Política de privacidad</a>.</p>`;
+
 const RUTAS = [
   ['inicio', 'Inicio', 'inicio', 'Lo principal de hoy'],
   ['mapa', 'Mapa', 'mapa', 'Todas las capas del corredor y las últimas capturas, hora por hora'],
@@ -372,7 +377,7 @@ $('#cajon').innerHTML = RUTAS.map(r => `<a href="#/${r[0]}" data-r="${r[0]}">${i
 $('#bajo').innerHTML = ['inicio', 'mapa', 'embarcaciones', 'seguridad'].map(k => { const r = RUTAS.find(x => x[0] === k); return `<a href="#/${k}" data-r="${k}">${ico(r[2])}${k === 'embarcaciones' ? 'Buques' : r[1]}</a>`; }).join('') + `<button id="bajo-mas">${ico('menu')}Más</button>`;
 $('#buscar-b').innerHTML = ico('buscar'); $('#abrir-menu').innerHTML = ico('menu');
 $('#guia-b').innerHTML = ico('guia') + '<span>Guía</span>';
-$('#pie').innerHTML = S.pie.replace('Ríos: Natural Earth', 'Ríos: Natural Earth; Paraná entre Corrientes e Itaipú, © colaboradores de OpenStreetMap (ODbL)') + `<div class="pie-eco">${[['SIWA', SIWA], ['FEMÓNOE', FEMONOE], ['Plataformas', FUSK_WEB + 'plataformas/'], ...INSTITUCION.map(([n, r]) => [n, FUSK_WEB + r])].map(([n, h]) => fuera(h, n)).join('')}</div>` + '<div>Embarcaciones y aeronaves: capa en vivo cuando está disponible. Lo demás: último armado de la página, 24/12/2026.</div>';
+$('#pie').innerHTML = S.pie.replace('Ríos: Natural Earth', 'Ríos: Natural Earth; Paraná entre Corrientes e Itaipú, © colaboradores de OpenStreetMap (ODbL)') + `<div class="pie-eco">${[['SIWA', SIWA], ['FEMÓNOE', FEMONOE], ['Plataformas', FUSK_WEB + 'plataformas/'], ...INSTITUCION.map(([n, r]) => [n, FUSK_WEB + r])].map(([n, h]) => fuera(h, n)).join('')}</div>` + '<div><b>Boletín de la Fundación</b>' + formBoletin() + '</div><div>Embarcaciones y aeronaves: capa en vivo cuando está disponible. Lo demás: último armado de la página, 24/12/2026.</div>';
 const cajon = v => { $('#cajon').classList.toggle('abierto', v); $('#velo').classList.toggle('abierto', v); };
 const cerrarCajon = () => cajon(false);
 $('#abrir-menu').onclick = $('#bajo-mas').onclick = () => cajon(true);
@@ -385,6 +390,34 @@ pintarContador();
 $('#tema').onclick = () => tema(document.documentElement.dataset.tema === 'oscuro' ? '' : 'oscuro');
 $('#ficha .cerrar').onclick = cerrarFicha;
 document.addEventListener('keydown', e => { if (e.key === 'Escape') { cerrarFicha(); cerrarCajon(); guiaAbrir(false); $('#ruta').classList.remove('abierto'); } });
+
+/* reconocedor propio (pieza común de la Guía FUSK): entiende pedidos con errores; solo elige entre lo que ya existe */
+const aprender = ejemplos => {
+  const limpio = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9ñ]+/g, ' ').trim();
+  const trozos = t => { const c = {}; limpio(t).split(' ').filter(Boolean).forEach(p => { const q = `^${p}$`; c['p:' + p] = (c['p:' + p] || 0) + 2; for (let n = 3; n <= 4; n++) for (let i = 0; i + n <= q.length; i++) { const g = q.slice(i, i + n); c[g] = (c[g] || 0) + 1; } }); return c; };
+  const casos = Object.entries(ejemplos).flatMap(([k, l]) => l.map(t => ({k, v: trozos(t)}))), en = {};
+  casos.forEach(c => Object.keys(c.v).forEach(g => en[g] = (en[g] || 0) + 1));
+  const pesar = v => { let s = 0; const r = {}; for (const g in v) { const w = v[g] * Math.log(1 + casos.length / (1 + (en[g] || 0))); r[g] = w; s += w * w; } const n = Math.sqrt(s) || 1; for (const g in r) r[g] /= n; return r; };
+  casos.forEach(c => c.v = pesar(c.v));
+  return texto => {
+    const q = pesar(trozos(texto)), mejor = {};
+    casos.forEach(c => { let s = 0; for (const g in q) if (c.v[g]) s += q[g] * c.v[g]; if (s > (mejor[c.k] || 0)) mejor[c.k] = s; });
+    const [k, puntos] = Object.entries(mejor).sort((a, b) => b[1] - a[1])[0] || [null, 0];
+    return {k, puntos};
+  };
+};
+const APRENDE = aprender({
+  mapa: ['ver el mapa', 'donde queda', 'mostrame el rio en el mapa'],
+  embarcaciones: ['que barcos hay', 'buques navegando', 'embarcaciones ahora', 'aviones y puertos', 'navios no rio', 'ships on the river'],
+  fuerzas: ['prefectura y armada', 'unidades del estado', 'patrulleros', 'puestos de control'],
+  seguridad: ['narcotrafico', 'contrabando', 'decomisos e incautaciones', 'crimen organizado', 'que paso ultimamente', 'drug smuggling'],
+  frontera: ['triple frontera', 'represa de itaipu', 'ciudad del este', 'pasos fronterizos'],
+  flujos: ['rutas de la droga', 'trafico ilicito por el rio'],
+  rio: ['altura del rio', 'bajante y crecida', 'calado para navegar', 'nivel del agua'],
+  actores: ['grupos criminales', 'quien es quien', 'organizaciones que operan'],
+  prospectiva: ['que puede pasar', 'pronostico', 'probabilidades', 'alertas anticipadas'],
+  metodo: ['de donde salen los datos', 'descargar datos', 'fuentes y limites']
+});
 
 /* ---------- búsqueda y guía ---------- */
 function buscarTodo(q) {
@@ -415,6 +448,7 @@ const AJUSTE = {
 };
 function responder(q) {
   if (/ecosistema|femonoe|plataforma|fundacion|\bsiwa\b/.test(norm(q)) && !/flujo/.test(norm(q))) return decir('Ysyry es una de las tres plataformas de la Fundación Sherman Kent. SIWA registra la situación de los países de América Latina y el Caribe; FEMÓNOE anuncia alertas con probabilidad y fecha. Arriba de todo está la línea para pasar de una a otra.', [['Ver los cinco Estados', () => { ir('inicio'); setTimeout(() => $('#eco-paises').scrollIntoView({behavior: 'smooth'}), 250); }], ['SIWA ↗', () => window.open(SIWA, '_blank', 'noopener')], ['FEMÓNOE ↗', () => window.open(FEMONOE, '_blank', 'noopener')]]);
+  if (/correo|mail|suscri|boletin|newsletter|avisenme|avisame/.test(norm(q))) return decir('Puede dejar su correo y recibir el boletín de la Fundación.' + formBoletin());
   const directa = /zonas? gris/.test(norm(q)) ? 'zonas grises' : /(sin se[nñ]al|rio gris|tramo gris)/.test(norm(q)) ? 'sin senal rio gris' : '';
   if (directa) return decir(esc(AJUSTE[directa]), [['Ver zonas grises en el mapa', () => { destino = {x: 500, y: 520, z: 1, capa: 'grises'}; ir('mapa'); }]]);
   const palabras = norm(q).split(/[^a-z0-9ñ]+/).filter(w => w.length > 2 && !['que', 'como', 'los', 'las', 'del', 'una', 'por', 'para', 'con', 'hay', 'veo'].includes(w));
@@ -425,12 +459,16 @@ function responder(q) {
   res.forEach(r => ac.push([r.t, r.abrir]));
   const ajuste = mejor && Object.keys(AJUSTE).find(a => mejor.k.startsWith(a));
   const texto = ajuste === 'buques embarcaciones ais' ? `Las posiciones las transmiten los propios buques por AIS y las recopilan redes colaborativas. Ahora hay ${nf(recientes().length)} con posición de las últimas 2 h (${corte()}); las que no transmiten desde hace más quedan aparte, como última posición conocida. Los buques sin AIS o fuera de cobertura no aparecen.` : ajuste ? AJUSTE[ajuste] : mejor && mejor.r;
+  if (!mejor && !res.length) {
+    const s = APRENDE(q), r = s.puntos >= .35 && RUTAS.find(x => x[0] === s.k);
+    if (r) return decir(esc(`Creo que busca la sección «${r[1]}»: ${r[3]}.`), [[r[1], () => ir(r[0])]]);
+  }
   decir(mejor ? esc(texto) : res.length ? 'Encontré esto en el mapa y las fichas:' : 'No encuentro una respuesta escrita ni un nombre que coincida. Pruebe con otras palabras o elija una sección.', ac.length ? ac : RUTAS.slice(1, 7).map(r => [r[1], () => ir(r[0])]));
 }
 function decir(html, acciones = []) {
   const d = document.createElement('div'); d.className = 'el';
   d.innerHTML = html + (acciones.length ? '<div class="chips">' + acciones.map((a, i) => `<button type="button" class="chip" data-i="${i}">${esc(a[0])}</button>`).join('') + '</div>' : '');
-  $$('button', d).forEach(b => b.onclick = () => { if (movil()) guiaAbrir(false); acciones[+b.dataset.i][1](); });
+  $$('button[data-i]', d).forEach(b => b.onclick = () => { if (movil()) guiaAbrir(false); acciones[+b.dataset.i][1](); });
   $('#hilo').appendChild(d); $('#hilo').scrollTop = d.offsetTop - 70;
 }
 function preguntar(q) { const d = document.createElement('div'); d.className = 'yo'; d.textContent = q; $('#hilo').appendChild(d); responder(q); }
