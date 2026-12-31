@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-30T21:15:39Z",
+ "obtenido": "2026-12-31T06:03:51Z",
  "dias": 14,
  "fuentes": [
   {
@@ -7,14 +7,14 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 0,
+   "candidatos": 3,
    "fallos_seguidos": 0
   },
   {
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 24,
+   "items": 22,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 10,
+   "candidatos": 7,
    "fallos_seguidos": 0
   },
   {
@@ -62,8 +62,8 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 89,
-   "candidatos": 0,
+   "items": 95,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -95,7 +95,7 @@
    "url": "https://www.elnacional.com.py/feed/",
    "ok": true,
    "items": 65,
-   "candidatos": 3,
+   "candidatos": 2,
    "fallos_seguidos": 0
   },
   {
@@ -103,7 +103,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/category/pais/?outputType=xml",
    "ok": true,
    "items": 57,
-   "candidatos": 11,
+   "candidatos": 10,
    "fallos_seguidos": 0
   },
   {
@@ -174,7 +174,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 307,
+   "items": 345,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -199,7 +199,7 @@
    "url": "https://www.campograndenews.com.br/rss",
    "ok": true,
    "items": 20,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -247,7 +247,7 @@
    "url": "https://www.diarioepoca.com/rss",
    "ok": true,
    "items": 30,
-   "candidatos": 2,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -271,7 +271,7 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 2,
+   "candidatos": 3,
    "fallos_seguidos": 0
   },
   {
@@ -287,7 +287,7 @@
    "url": "https://acritica.net/feed/",
    "ok": true,
    "items": 10,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
@@ -295,21 +295,199 @@
    "url": "https://www.douradosnews.com.br/rss",
    "ok": true,
    "items": 30,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "pantanalnews.com.br",
    "url": "https://pantanalnews.com.br/feed/",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 10,
    "candidatos": 0,
-   "error": "HTTP Error 415: Unsupported Media Type",
-   "fallos_seguidos": 1
+   "fallos_seguidos": 0
   }
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
  "eventos": [
+  {
+   "titulo": "Mais um policial acusado de desviar drogas troca prisão por tornozeleira",
+   "url": "https://www.campograndenews.com.br/brasil/cidades/mais-um-policial-acusado-de-desviar-drogas-troca-prisao-por-tornozeleira",
+   "dominio": "campograndenews.com.br",
+   "clase": "prensa",
+   "fecha": "2026-12-31",
+   "tipos": [
+    [
+     "decomiso",
+     "Decomiso o incautación"
+    ]
+   ],
+   "lugares": [
+    "Mato Grosso do Sul (ubicación imprecisa)"
+   ],
+   "ubicacion": [
+    -20.8,
+    -54.9
+   ],
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": false,
+   "imprecisa": true,
+   "medios": [
+    {
+     "dominio": "campograndenews.com.br",
+     "clase": "prensa",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/mais-um-policial-acusado-de-desviar-drogas-troca-prisao-por-tornozeleira"
+    }
+   ],
+   "id": "e94c35ac0f",
+   "verificado": true
+  },
+  {
+   "titulo": "Villa Oliva, la población evacuada contra reloj ante la crecida del río Paraguay",
+   "url": "https://www.abc.com.py/internacionales/2026/12/30/villa-oliva-la-poblacion-evacuada-contra-reloj-ante-la-crecida-del-rio-paraguay/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-31",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, crecida y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/internacionales/2026/12/30/villa-oliva-la-poblacion-evacuada-contra-reloj-ante-la-crecida-del-rio-paraguay/"
+    }
+   ],
+   "id": "1b4b52b174",
+   "verificado": true
+  },
+  {
+   "titulo": "2026: el año en que el río superó su récord histórico",
+   "url": "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/31/2026-el-ano-en-que-el-rio-supero-su-record-historico/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-31",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, crecida y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/31/2026-el-ano-en-que-el-rio-supero-su-record-historico/"
+    }
+   ],
+   "id": "942e447f38",
+   "verificado": true
+  },
+  {
+   "titulo": "Refuerzan dragado en el río Paraná",
+   "url": "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/31/refuerzan-dragado-en-el-rio-parana/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-31",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, crecida y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/31/refuerzan-dragado-en-el-rio-parana/"
+    }
+   ],
+   "id": "281fc18caf",
+   "verificado": true
+  },
+  {
+   "titulo": "Las impactantes imágenes de la crecida del Río de la Plata: superó los tres metros y provocó inundaciones",
+   "url": "https://www.lanacion.com.ar/sociedad/las-impactantes-imagenes-de-la-crecida-del-rio-de-la-plata-supero-los-tres-metros-y-provoco-nid30122026/",
+   "dominio": "lanacion.com.ar",
+   "clase": "prensa",
+   "fecha": "2026-12-31",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, crecida y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.ar",
+     "clase": "prensa",
+     "url": "https://www.lanacion.com.ar/sociedad/las-impactantes-imagenes-de-la-crecida-del-rio-de-la-plata-supero-los-tres-metros-y-provoco-nid30122026/"
+    }
+   ],
+   "id": "bf3ec15785",
+   "verificado": true
+  },
+  {
+   "titulo": "Emergencia hídrica: crece el debate en torno a la Fiesta del Chamamé",
+   "url": "https://www.diarioepoca.com/1398766-emergencia-hidrica-crece-el-debate-en-torno-a-la-fiesta-del-chamame",
+   "dominio": "diarioepoca.com",
+   "clase": "prensa",
+   "fecha": "2026-12-31",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, crecida y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "diarioepoca.com",
+     "clase": "prensa",
+     "url": "https://www.diarioepoca.com/1398766-emergencia-hidrica-crece-el-debate-en-torno-a-la-fiesta-del-chamame"
+    }
+   ],
+   "id": "d8108be53e",
+   "verificado": false
+  },
   {
    "titulo": "Una mujer intentó cruzar con 13 kilos de cocaína por el puente San Roque González de Santa Cruz",
    "url": "https://www.primeraedicion.com.ar/nota/101173376/una-mujer-intento-cruzar-con-13-kilos-de-cocaina-por-el-puente-san-roque-gonzalez-de-santa-cruz/",
@@ -760,6 +938,108 @@
    "verificado": true
   },
   {
+   "titulo": "Nivel del río Paraná baja 17 cm en Ayolas, pero sigue por encima de la cota de inundación",
+   "url": "https://www.abc.com.py/clima/2026/12/30/nivel-del-rio-parana-baja-17-cm-en-ayolas-pero-sigue-por-encima-de-la-cota-de-inundacion/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-30",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, crecida y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Ayolas"
+   ],
+   "ubicacion": [
+    -27.39,
+    -56.84
+   ],
+   "zona": "z4",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/clima/2026/12/30/nivel-del-rio-parana-baja-17-cm-en-ayolas-pero-sigue-por-encima-de-la-cota-de-inundacion/"
+    }
+   ],
+   "id": "1aa99f56e5",
+   "verificado": true
+  },
+  {
+   "titulo": "Ministro aclara que el Ejecutivo no retirará compulsivamente a los niños de Alberdi",
+   "url": "http://www.lanacion.com.py/politica/2026/12/30/ministro-aclara-que-el-ejecutivo-no-retirara-compulsivamente-a-los-ninos-de-alberdi/",
+   "dominio": "lanacion.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-30",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, crecida y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Alberdi"
+   ],
+   "ubicacion": [
+    -26.2,
+    -58.14
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "lanacion.com.py",
+     "clase": "prensa",
+     "url": "http://www.lanacion.com.py/politica/2026/12/30/ministro-aclara-que-el-ejecutivo-no-retirara-compulsivamente-a-los-ninos-de-alberdi/"
+    }
+   ],
+   "id": "90b50ab600",
+   "verificado": true
+  },
+  {
+   "titulo": "Concepción: bajante del río Paraguay y arroyos permiten a algunos volver a sus casas",
+   "url": "https://www.abc.com.py/clima/2026/12/30/concepcion-bajante-del-rio-paraguay-y-arroyos-permiten-a-algunos-volver-a-sus-casas/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-30",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, crecida y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Concepción"
+   ],
+   "ubicacion": [
+    -23.4,
+    -57.43
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/clima/2026/12/30/concepcion-bajante-del-rio-paraguay-y-arroyos-permiten-a-algunos-volver-a-sus-casas/"
+    }
+   ],
+   "id": "7f8ff812b4",
+   "verificado": true
+  },
+  {
    "titulo": "Fuerzas Armadas despliegan operativo de evacuación en Villa Oliva tras crecida del río Paraguay",
    "url": "http://www.lanacion.com.py/pais/2026/12/30/fuerzas-armadas-despliegan-operativo-de-evacuacion-en-villa-oliva-tras-crecida-del-rio-paraguay/",
    "dominio": "lanacion.com.py",
@@ -833,10 +1113,6 @@
    "clase": "prensa",
    "fecha": "2026-12-30",
    "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, crecida y navegabilidad"
-    ],
     [
      "estado",
      "Operativo de una fuerza del Estado"
@@ -1078,35 +1354,6 @@
    "verificado": true
   },
   {
-   "titulo": "Inundación golpea a Villa Oliva y obliga a familias a abandonar sus hogares",
-   "url": "https://elnacional.com.py/nacionales/inundacion-golpea-villa-oliva-obliga-familias-abandonar-sus-hogares-n117542",
-   "dominio": "elnacional.com.py",
-   "clase": "prensa",
-   "fecha": "2026-12-30",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, crecida y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "elnacional.com.py",
-     "clase": "prensa",
-     "url": "https://elnacional.com.py/nacionales/inundacion-golpea-villa-oliva-obliga-familias-abandonar-sus-hogares-n117542"
-    }
-   ],
-   "id": "7e877e7f73",
-   "verificado": true
-  },
-  {
    "titulo": "Llevaron asistencia y recreación a familias evacuadas y sus mascotas",
    "url": "https://www.diarioepoca.com/1398725-llevaron-asistencia-y-recreacion-a-familias-evacuadas-y-sus-mascotas",
    "dominio": "diarioepoca.com",
@@ -1134,6 +1381,64 @@
    ],
    "id": "15e3915677",
    "verificado": false
+  },
+  {
+   "titulo": "Río Paraguay se mantiene en 9,33 metros, pero subió 3 cm en 24 horas",
+   "url": "https://www.abc.com.py/clima/2026/12/30/rio-paraguay-se-mantiene-en-933-metros-pero-subio-3-cm-en-24-horas/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-30",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, crecida y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/clima/2026/12/30/rio-paraguay-se-mantiene-en-933-metros-pero-subio-3-cm-en-24-horas/"
+    }
+   ],
+   "id": "58ed412021",
+   "verificado": true
+  },
+  {
+   "titulo": "Inundación golpea a Villa Oliva y obliga a familias a abandonar sus hogares",
+   "url": "https://elnacional.com.py/nacionales/inundacion-golpea-villa-oliva-obliga-familias-abandonar-sus-hogares-n117542",
+   "dominio": "elnacional.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-30",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, crecida y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "elnacional.com.py",
+     "clase": "prensa",
+     "url": "https://elnacional.com.py/nacionales/inundacion-golpea-villa-oliva-obliga-familias-abandonar-sus-hogares-n117542"
+    }
+   ],
+   "id": "7e877e7f73",
+   "verificado": true
   },
   {
    "titulo": "Descubrieron 460 kilos de marihuana ocultos en el piso de un camión en el puente Posadas-Encarnación",
@@ -6513,305 +6818,72 @@
    ],
    "id": "0ff29940c3",
    "verificado": true
-  },
-  {
-   "titulo": "Continúan las tareas de asistencia a la comunidad afectada por las inundaciones",
-   "url": "https://www.diarioepoca.com/1398321-continuan-las-tareas-de-asistencia-a-la-comunidad-afectada-por-las-inundaciones",
-   "dominio": "diarioepoca.com",
-   "clase": "prensa",
-   "fecha": "2026-12-23",
-   "tipos": [
-    [
-     "estado",
-     "Operativo de una fuerza del Estado"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 4,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "diarioepoca.com",
-     "clase": "prensa",
-     "url": "https://www.diarioepoca.com/1398321-continuan-las-tareas-de-asistencia-a-la-comunidad-afectada-por-las-inundaciones"
-    }
-   ],
-   "id": "283bd742dc",
-   "verificado": false
-  },
-  {
-   "titulo": "El agua no da tregua en el Litoral: las evacuaciones siguen en aumento y las familias reclaman ayuda",
-   "url": "https://www.infobae.com/sociedad/2026/12/23/el-agua-no-da-tregua-en-el-litoral-las-evacuaciones-siguen-en-aumento-y-las-familias-reclaman-ayuda/",
-   "dominio": "infobae.com",
-   "clase": "prensa",
-   "fecha": "2026-12-23",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, crecida y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "infobae.com",
-     "clase": "prensa",
-     "url": "https://www.infobae.com/sociedad/2026/12/23/el-agua-no-da-tregua-en-el-litoral-las-evacuaciones-siguen-en-aumento-y-las-familias-reclaman-ayuda/"
-    }
-   ],
-   "id": "373796706e",
-   "verificado": true
-  },
-  {
-   "titulo": "Crecida del río Paraguay: preparan predio del MUVH frente a la Expo para reubicar a damnificados",
-   "url": "https://www.abc.com.py/nacionales/2026/12/23/crecida-del-rio-paraguay-preparan-predio-del-muvh-frente-a-la-expo-para-reubicar-a-damnificados/",
-   "dominio": "abc.com.py",
-   "clase": "prensa",
-   "fecha": "2026-12-23",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, crecida y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "abc.com.py",
-     "clase": "prensa",
-     "url": "https://www.abc.com.py/nacionales/2026/12/23/crecida-del-rio-paraguay-preparan-predio-del-muvh-frente-a-la-expo-para-reubicar-a-damnificados/"
-    }
-   ],
-   "id": "8d0170d3ba",
-   "verificado": true
-  },
-  {
-   "titulo": "Vecinos de Paso de la Patria organizaron una olla popular para asistir a familias afectadas",
-   "url": "https://www.diarioepoca.com/1398297-vecinos-de-paso-de-la-patria-organizaron-una-olla-popular-para-asistir-a-familias-afectadas",
-   "dominio": "diarioepoca.com",
-   "clase": "prensa",
-   "fecha": "2026-12-23",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, crecida y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "diarioepoca.com",
-     "clase": "prensa",
-     "url": "https://www.diarioepoca.com/1398297-vecinos-de-paso-de-la-patria-organizaron-una-olla-popular-para-asistir-a-familias-afectadas"
-    }
-   ],
-   "id": "fc42175058",
-   "verificado": false
-  },
-  {
-   "titulo": "Gobierno garantiza agua y luz en zonas afectadas por la crecida del río Paraguay",
-   "url": "https://www.abc.com.py/nacionales/2026/12/23/gobierno-garantiza-agua-y-luz-en-zonas-afectadas-por-la-crecida-del-rio-paraguay/",
-   "dominio": "abc.com.py",
-   "clase": "prensa",
-   "fecha": "2026-12-23",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, crecida y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "abc.com.py",
-     "clase": "prensa",
-     "url": "https://www.abc.com.py/nacionales/2026/12/23/gobierno-garantiza-agua-y-luz-en-zonas-afectadas-por-la-crecida-del-rio-paraguay/"
-    }
-   ],
-   "id": "c4722048ef",
-   "verificado": true
-  },
-  {
-   "titulo": "Congreso evacúa y cierra su estacionamiento subterráneo por avance del río",
-   "url": "https://elnacional.com.py/politica/congreso-evacua-cierra-su-estacionamiento-subterraneo-avance-rio-n117215",
-   "dominio": "elnacional.com.py",
-   "clase": "prensa",
-   "fecha": "2026-12-23",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, crecida y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "elnacional.com.py",
-     "clase": "prensa",
-     "url": "https://elnacional.com.py/politica/congreso-evacua-cierra-su-estacionamiento-subterraneo-avance-rio-n117215"
-    }
-   ],
-   "id": "ec9e42f8f7",
-   "verificado": true
-  },
-  {
-   "titulo": "Crecida del río Paraguay inunda el estacionamiento del Congreso y activa medidas de contingencia",
-   "url": "https://www.npy.com.py/noticias/nacionales/crecida-del-rio-paraguay-inunda-el-estacionamiento-del-congreso-y-activa-medidas-de-contingencia",
-   "dominio": "npy.com.py",
-   "clase": "prensa",
-   "fecha": "2026-12-23",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, crecida y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "npy.com.py",
-     "clase": "prensa",
-     "url": "https://www.npy.com.py/noticias/nacionales/crecida-del-rio-paraguay-inunda-el-estacionamiento-del-congreso-y-activa-medidas-de-contingencia"
-    }
-   ],
-   "id": "568440a256",
-   "verificado": true
-  },
-  {
-   "titulo": "Río Paraguay, casi con 9 metros: inundación ya alcanza a estacionamiento del Congreso",
-   "url": "https://www.abc.com.py/clima/2026/12/23/rio-paraguay-casi-con-9-metros-inundacion-ya-alcanza-a-estacionamiento-del-congreso/",
-   "dominio": "abc.com.py",
-   "clase": "prensa",
-   "fecha": "2026-12-23",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, crecida y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "abc.com.py",
-     "clase": "prensa",
-     "url": "https://www.abc.com.py/clima/2026/12/23/rio-paraguay-casi-con-9-metros-inundacion-ya-alcanza-a-estacionamiento-del-congreso/"
-    }
-   ],
-   "id": "e2f8305923",
-   "verificado": true
-  },
-  {
-   "titulo": "Essap anuncia que crecida del río podría afectar la captación de agua en cinco ciudades",
-   "url": "http://www.lanacion.com.py/pais/2026/12/23/essap-anuncia-que-crecida-del-rio-podria-afecta-la-captacion-de-agua-en-cinco-ciudades/",
-   "dominio": "lanacion.com.py",
-   "clase": "prensa",
-   "fecha": "2026-12-23",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, crecida y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "lanacion.com.py",
-     "clase": "prensa",
-     "url": "http://www.lanacion.com.py/pais/2026/12/23/essap-anuncia-que-crecida-del-rio-podria-afecta-la-captacion-de-agua-en-cinco-ciudades/"
-    }
-   ],
-   "id": "d780e884b7",
-   "verificado": true
-  },
-  {
-   "titulo": "Empedrado: el río llegó a los 6,65 metros y está a 35 centímetros del nivel de evacuación",
-   "url": "https://www.diarioepoca.com/1398325-empedrado-el-rio-llego-a-los-665-metros-y-esta-a-35-centimetros-del-nivel-de-evacuacion",
-   "dominio": "diarioepoca.com",
-   "clase": "prensa",
-   "fecha": "2026-12-23",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, crecida y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "diarioepoca.com",
-     "clase": "prensa",
-     "url": "https://www.diarioepoca.com/1398325-empedrado-el-rio-llego-a-los-665-metros-y-esta-a-35-centimetros-del-nivel-de-evacuacion"
-    }
-   ],
-   "id": "1ec2a4adfe",
-   "verificado": false
   }
  ],
  "sin_tipo": [
   {
-   "titulo": "Descenso del río Paraguay causa alivio en Villa del Rosario",
-   "url": "https://www.abc.com.py/clima/2026/12/30/descenso-del-rio-paraguay-causa-alivio-en-villa-del-rosario/",
+   "titulo": "Inundaciones en San Pedro: llegan dos camiones con víveres desde Ciudad del Este",
+   "url": "https://www.abc.com.py/nacionales/2026/12/30/inundaciones-en-san-pedro-llegan-dos-camiones-con-viveres-desde-ciudad-del-este/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-31",
+   "lugares": [
+    "Ciudad del Este"
+   ]
+  },
+  {
+   "titulo": "Inundaciones: 1.351 evacuados en Alberdi y el agua sigue subiendo",
+   "url": "https://www.abc.com.py/nacionales/2026/12/30/inundaciones-1351-evacuados-en-alberdi-y-el-agua-sigue-subiendo/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-31",
+   "lugares": [
+    "Alberdi"
+   ]
+  },
+  {
+   "titulo": "Cafym: 75 % de los puertos podría quedar inoperativo",
+   "url": "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/31/cafym-75-de-los-puertos-podria-quedar-inoperativo/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-31",
+   "lugares": [
+    "Villeta"
+   ]
+  },
+  {
+   "titulo": "Trasladaron a Santa Fe al joven prófugo por un doble homicidio que fue capturado en Posadas",
+   "url": "https://www.primeraedicion.com.ar/nota/101173436/trasladaron-a-santa-fe-al-joven-profugo-por-un-doble-homicidio-que-fue-capturado-en-posadas/",
+   "dominio": "primeraedicion.com.ar",
+   "fecha": "2026-12-31",
+   "lugares": [
+    "Santa Fe",
+    "Posadas"
+   ]
+  },
+  {
+   "titulo": "\"Camau\" anticipó un febrero de intensas negociaciones en el Senado",
+   "url": "https://www.diarioepoca.com/1398759-camau-anticipo-un-febrero-de-intensas-negociaciones-en-el-senado",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-31",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "Noche Blanca: Encarnación despedirá el 2026 y dará la bienvenida al Año Nuevo a orillas del río Paraná",
+   "url": "https://www.abc.com.py/viajes/2026/12/30/noche-blanca-encarnacion-despedira-el-2026-y-dara-la-bienvenida-al-ano-nuevo-a-orillas-del-rio-parana/",
    "dominio": "abc.com.py",
    "fecha": "2026-12-30",
-   "lugares": []
+   "lugares": [
+    "Encarnación"
+   ]
+  },
+  {
+   "titulo": "Un joven y un adolescente están imputados por asalto y supuesto robo de más de G. 50 millones",
+   "url": "http://www.lanacion.com.py/pais/2026/12/30/un-joven-y-un-adolescente-estan-imputados-por-asalto-y-supuesto-robo-de-mas-de-g-50-millones/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-30",
+   "lugares": [
+    "Ciudad del Este"
+   ]
   },
   {
    "titulo": "Diócesis CDE: colecta solidaria logró 140 toneladas de alimentos para tres regiones del país",
@@ -6852,25 +6924,18 @@
    ]
   },
   {
-   "titulo": "Alberdi y Villafranca: animales sueltos por inundaciones ponen en riesgo a conductores",
-   "url": "http://www.lanacion.com.py/pais/2026/12/30/alberdi-y-villafranca-animales-sueltos-por-inundaciones-ponen-en-riesgo-a-conductores/",
-   "dominio": "lanacion.com.py",
+   "titulo": "Autoridades advierten con recurrir a la Justicia si no evacúan a menores de Alberdi",
+   "url": "https://elnacional.com.py/politica/autoridades-advierten-recurrir-justicia-evacuan-menores-alberdi-n117505",
+   "dominio": "elnacional.com.py",
    "fecha": "2026-12-30",
    "lugares": [
     "Alberdi"
    ]
   },
   {
-   "titulo": "Accidente fatal en el puerto de Colonia: un hombre murió tras el vuelco de un remolcador que asistía a un Buquebus",
-   "url": "https://www.clarin.com/sociedad/accidente-fatal-puerto-colonia-hombre-murio-vuelco-remolcador-asistia-buquebus_0_BoyhsQqhto.html",
-   "dominio": "clarin.com",
-   "fecha": "2026-12-30",
-   "lugares": []
-  },
-  {
-   "titulo": "Autoridades advierten con recurrir a la Justicia si no evacúan a menores de Alberdi",
-   "url": "https://elnacional.com.py/politica/autoridades-advierten-recurrir-justicia-evacuan-menores-alberdi-n117505",
-   "dominio": "elnacional.com.py",
+   "titulo": "Alberdi y Villafranca: animales sueltos por inundaciones ponen en riesgo a conductores",
+   "url": "http://www.lanacion.com.py/pais/2026/12/30/alberdi-y-villafranca-animales-sueltos-por-inundaciones-ponen-en-riesgo-a-conductores/",
+   "dominio": "lanacion.com.py",
    "fecha": "2026-12-30",
    "lugares": [
     "Alberdi"
@@ -6889,6 +6954,75 @@
    "titulo": "Programación confirmada para la serie Río de la Plata",
    "url": "https://ladiaria.com.uy/deporte/articulo/2026/12/programacion-confirmada-para-la-serie-rio-de-la-plata/",
    "dominio": "ladiaria.com.uy",
+   "fecha": "2026-12-30",
+   "lugares": []
+  },
+  {
+   "titulo": "Polícia Rodoviária alerta para bloqueios nas estradas de MS antes da virada",
+   "url": "https://correiodoestado.com.br/cidades/2026/12/30/policia-rodoviaria-alerta-para-bloqueios-nas-estradas-de-ms-antes-da-virada.html",
+   "dominio": "correiodoestado.com.br",
+   "fecha": "2026-12-30",
+   "lugares": [
+    "Dourados"
+   ]
+  },
+  {
+   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-30",
+   "lugares": [
+    "Itaipú",
+    "Santa Terezinha de Itaipu"
+   ]
+  },
+  {
+   "titulo": "APICC Lanza campaña solidaria para asistir a las familias afectadas",
+   "url": "https://www.diarioepoca.com/1398751-apicc-lanza-campana-solidaria-para-asistir-a-las-familias-afectadas",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-30",
+   "lugares": [
+    "Corrientes"
+   ]
+  },
+  {
+   "titulo": "Descenso del río Paraguay causa alivio en Villa del Rosario",
+   "url": "https://www.abc.com.py/clima/2026/12/30/descenso-del-rio-paraguay-causa-alivio-en-villa-del-rosario/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-30",
+   "lugares": []
+  },
+  {
+   "titulo": "Inundaciones en Asunción fuerzan a sacar diésel de Vialidad ante riesgo ambiental",
+   "url": "https://www.abc.com.py/nacionales/2026/12/30/inundaciones-en-asuncion-fuerzan-a-sacar-diesel-de-vialidad-ante-riesgo-ambiental/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-30",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Motorista escapa do cárcere e denuncia roubo de caminhão; dois são presos",
+   "url": "https://www.douradosnews.com.br/policia/2026/12/30/motorista-escapa-do-carcere-e-denuncia-roubo-de-caminhao-dois-sao-presos.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-30",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Dupla é presa com skunk escondido em pneus de veículo que trafegava e alta velocidade",
+   "url": "https://www.douradosnews.com.br/2026/12/30/dupla-e-presa-com-skunk-escondido-em-pneus-de-veiculo-que-trafegava-e-alta-velocidade.html",
+   "dominio": "douradosnews.com.br",
+   "fecha": "2026-12-30",
+   "lugares": [
+    "Ponta Porã"
+   ]
+  },
+  {
+   "titulo": "Accidente fatal en el puerto de Colonia: un hombre murió tras el vuelco de un remolcador que asistía a un Buquebus",
+   "url": "https://www.clarin.com/sociedad/accidente-fatal-puerto-colonia-hombre-murio-vuelco-remolcador-asistia-buquebus_0_BoyhsQqhto.html",
+   "dominio": "clarin.com",
    "fecha": "2026-12-30",
    "lugares": []
   },
@@ -6912,30 +7046,11 @@
    ]
   },
   {
-   "titulo": "Polícia Rodoviária alerta para bloqueios nas estradas de MS antes da virada",
-   "url": "https://correiodoestado.com.br/cidades/2026/12/30/policia-rodoviaria-alerta-para-bloqueios-nas-estradas-de-ms-antes-da-virada.html",
-   "dominio": "correiodoestado.com.br",
-   "fecha": "2026-12-30",
-   "lugares": [
-    "Dourados"
-   ]
-  },
-  {
    "titulo": "Rio Paraguai enfrenta extremos entre cheia histórica e recuperação insuficiente",
    "url": "https://www.pontaporainforma.com.br/rio-paraguai-enfrenta-extremos/",
    "dominio": "pontaporainforma.com.br",
    "fecha": "2026-12-30",
    "lugares": []
-  },
-  {
-   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-30",
-   "lugares": [
-    "Itaipú",
-    "Santa Terezinha de Itaipu"
-   ]
   },
   {
    "titulo": "Yacyretá continúa con los trabajos de remoción de vegetación acuática en las costas de Posadas",
@@ -6975,15 +7090,6 @@
    ]
   },
   {
-   "titulo": "Inundaciones en Asunción fuerzan a sacar diésel de Vialidad ante riesgo ambiental",
-   "url": "https://www.abc.com.py/nacionales/2026/12/30/inundaciones-en-asuncion-fuerzan-a-sacar-diesel-de-vialidad-ante-riesgo-ambiental/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-30",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
    "titulo": "Defensa costera: quieren que Itaipú y Yacyretá financien las obras contra inundaciones",
    "url": "https://www.abc.com.py/nacionales/2026/12/30/defensa-costera-quieren-que-itaipu-y-yacyreta-financien-las-obras-contra-inundaciones/",
    "dominio": "abc.com.py",
@@ -6991,15 +7097,6 @@
    "lugares": [
     "Itaipú",
     "Yacyretá"
-   ]
-  },
-  {
-   "titulo": "Dupla é presa com skunk escondido em pneus de veículo que trafegava e alta velocidade",
-   "url": "https://www.douradosnews.com.br/2026/12/30/dupla-e-presa-com-skunk-escondido-em-pneus-de-veiculo-que-trafegava-e-alta-velocidade.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-30",
-   "lugares": [
-    "Ponta Porã"
    ]
   },
   {
@@ -7800,85 +7897,6 @@
    "lugares": [
     "Alberdi",
     "Formosa"
-   ]
-  },
-  {
-   "titulo": "Cierran tramo de la ruta Villeta-Ypané por inundación de la calzada",
-   "url": "https://elnacional.com.py/nacionales/cierran-tramo-ruta-villeta-ypane-inundacion-calzada-n117415",
-   "dominio": "elnacional.com.py",
-   "fecha": "2026-12-28",
-   "lugares": [
-    "Villeta"
-   ]
-  },
-  {
-   "titulo": "Homem é acusado de estuprar, agredir e manter companheira em cárcere",
-   "url": "https://www.campograndenews.com.br/cidades/interior/homem-e-acusado-de-estuprar-agredir-e-manter-companheira-em-carcere",
-   "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-28",
-   "lugares": [
-    "Dourados"
-   ]
-  },
-  {
-   "titulo": "Bombeiros buscam rapaz que desapareceu no Rio Paraná durante tempestade",
-   "url": "https://www.campograndenews.com.br/cidades/interior/bombeiros-buscam-rapaz-que-desapareceu-no-rio-parana-durante-tempestade",
-   "dominio": "campograndenews.com.br",
-   "fecha": "2026-12-28",
-   "lugares": []
-  },
-  {
-   "titulo": "En la última semana, 170.000 personas y 1400 camiones cruzaron el puente internacional San Roque González",
-   "url": "https://www.misionesopina.com.ar/en-la-ultima-semana-170-000-personas-y-1400-camiones-cruzaron-el-puente-internacional-san-roque-gonzalez/",
-   "dominio": "misionesopina.com.ar",
-   "fecha": "2026-12-28",
-   "lugares": [
-    "Clorinda",
-    "Formosa",
-    "Encarnación"
-   ]
-  },
-  {
-   "titulo": "Restringen la circulación en un sector de avenida Vera, cerca del puerto",
-   "url": "https://www.diarioepoca.com/1398561-restringen-la-circulacion-en-un-sector-de-avenida-vera-cerca-del-puerto",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-12-28",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "DiDi asegura que dejó de cobrar comisión a choferes en Corrientes",
-   "url": "https://www.diarioepoca.com/1398551-didi-asegura-que-dejo-de-cobrar-comision-a-choferes-en-corrientes",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-12-28",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Milagro en Punta San Sebastián: \"El cardumen nos da trabajo\"",
-   "url": "https://www.diarioepoca.com/1398550-milagro-en-punta-san-sebastian-el-cardumen-nos-da-trabajo",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-12-28",
-   "lugares": []
-  },
-  {
-   "titulo": "Inundación en la ciudad: hay mil autoevacuados y un barrio sin luz",
-   "url": "https://www.diarioepoca.com/1398548-inundacion-en-la-ciudad-hay-mil-autoevacuados-y-un-barrio-sin-luz",
-   "dominio": "diarioepoca.com",
-   "fecha": "2026-12-28",
-   "lugares": [
-    "Corrientes"
-   ]
-  },
-  {
-   "titulo": "Semana começa com restrições em 34 trechos de rodovias em MS",
-   "url": "https://www.douradosnews.com.br/noticias/cidades/2026/12/28/semana-comeca-com-restricoes-em-34-trechos-de-rodovias-em-ms.html",
-   "dominio": "douradosnews.com.br",
-   "fecha": "2026-12-28",
-   "lugares": [
-    "Dourados"
    ]
   }
  ]
