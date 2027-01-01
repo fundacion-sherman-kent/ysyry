@@ -1,5 +1,5 @@
 {
- "obtenido": "2027-01-01T17:37:50Z",
+ "obtenido": "2027-01-01T23:52:25Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
@@ -9,7 +9,7 @@
   {
    "nombre": "Meteorología de Paraguay",
    "ok": true,
-   "avisos_en_el_corredor": 0
+   "avisos_en_el_corredor": 1
   },
   {
    "nombre": "SMN (Argentina)",
@@ -19,7 +19,7 @@
   {
    "nombre": "GDACS",
    "ok": true,
-   "avisos_en_el_corredor": 3
+   "avisos_en_el_corredor": 2
   }
  ],
  "avisos": [
@@ -91,6 +91,20 @@
    "id": "inmet-29040"
   },
   {
+   "fuente": "Dirección de Meteorología e Hidrología (Paraguay)",
+   "pais": "PRY",
+   "fenomeno": "Fenómeno esperado: Lluvias con tormentas eléctricas moderadas a fuertes, ráfagas de vientos moderadas a fuertes y la probabilidad de caída de granizos.",
+   "severidad": "",
+   "color": "",
+   "inicio": "",
+   "fin": "",
+   "lugares": [
+    "Paraguay"
+   ],
+   "riesgos": "",
+   "id": "dmh-vigente"
+  },
+  {
    "fuente": "GDACS (ONU y Comisión Europea)",
    "pais": "",
    "fenomeno": "Green earthquake (Magnitude 6M, Depth:186.875km) in Argentina 30/12/2026 13:08 UTC, Few people affected in MMI IV.",
@@ -105,22 +119,6 @@
    "id": "gdacs-&amp;eventid=1585181",
    "lat": -23.9806,
    "lon": -66.7402
-  },
-  {
-   "fuente": "GDACS (ONU y Comisión Europea)",
-   "pais": "",
-   "fenomeno": "Green flood alert in Bolivia",
-   "severidad": "",
-   "color": "",
-   "inicio": "",
-   "fin": "",
-   "lugares": [
-    "-21.53, -64.73"
-   ],
-   "riesgos": "",
-   "id": "gdacs-&amp;eventid=1104324",
-   "lat": -21.5339671,
-   "lon": -64.7340625
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
