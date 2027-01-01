@@ -1,5 +1,5 @@
 {
- "obtenido": "2026-12-31T21:20:36Z",
+ "obtenido": "2027-01-01T06:38:56Z",
  "dias": 14,
  "fuentes": [
   {
@@ -14,7 +14,7 @@
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 21,
+   "items": 18,
    "candidatos": 1,
    "fallos_seguidos": 0
   },
@@ -23,7 +23,7 @@
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 8,
+   "candidatos": 7,
    "fallos_seguidos": 0
   },
   {
@@ -62,8 +62,8 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 82,
-   "candidatos": 2,
+   "items": 83,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -102,8 +102,8 @@
    "dominio": "lanacion.com.py",
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/category/pais/?outputType=xml",
    "ok": true,
-   "items": 57,
-   "candidatos": 10,
+   "items": 55,
+   "candidatos": 8,
    "fallos_seguidos": 0
   },
   {
@@ -239,7 +239,7 @@
    "url": "https://www.primeraedicion.com.ar/feed/",
    "ok": true,
    "items": 20,
-   "candidatos": 2,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -254,7 +254,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 31,
+   "items": 27,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -271,7 +271,7 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/nacionales/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 4,
+   "candidatos": 3,
    "fallos_seguidos": 0
   },
   {
@@ -618,6 +618,40 @@
     }
    ],
    "id": "dd01ab2c71",
+   "verificado": true
+  },
+  {
+   "titulo": "Río Paraguay marca nuevo récord histórico de 9,40 metros en Asunción",
+   "url": "https://www.abc.com.py/clima/2026/12/31/rio-paraguay-marca-nuevo-record-historico-de-940-metros-en-asuncion/",
+   "dominio": "abc.com.py",
+   "clase": "prensa",
+   "fecha": "2026-12-31",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, crecida y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Asunción"
+   ],
+   "ubicacion": [
+    -25.28,
+    -57.63
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "abc.com.py",
+     "clase": "prensa",
+     "url": "https://www.abc.com.py/clima/2026/12/31/rio-paraguay-marca-nuevo-record-historico-de-940-metros-en-asuncion/"
+    }
+   ],
+   "id": "e2f05e2268",
    "verificado": true
   },
   {
@@ -6771,38 +6805,19 @@
    ],
    "id": "053b6891f4",
    "verificado": true
-  },
-  {
-   "titulo": "Más de 800 efectivos custodiarán festejos de Navidad y Año Nuevo",
-   "url": "https://www.diarioepoca.com/1398353-mas-de-800-efectivos-custodiaran-festejos-de-navidad-y-ano-nuevo",
-   "dominio": "diarioepoca.com",
-   "clase": "prensa",
-   "fecha": "2026-12-24",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, crecida y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "diarioepoca.com",
-     "clase": "prensa",
-     "url": "https://www.diarioepoca.com/1398353-mas-de-800-efectivos-custodiaran-festejos-de-navidad-y-ano-nuevo"
-    }
-   ],
-   "id": "a323b0e5de",
-   "verificado": false
   }
  ],
  "sin_tipo": [
+  {
+   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2027-01-01",
+   "lugares": [
+    "Itaipú",
+    "Santa Terezinha de Itaipu"
+   ]
+  },
   {
    "titulo": "Cota del río Paraná sigue bajando, pero Ayolas continúa bajo alerta",
    "url": "https://www.abc.com.py/clima/2026/12/31/cota-del-rio-parana-sigue-bajando-pero-ayolas-continua-bajo-alerta/",
@@ -6837,24 +6852,6 @@
    "fecha": "2026-12-31",
    "lugares": [
     "Asunción"
-   ]
-  },
-  {
-   "titulo": "DNIT confirma horarios de atención en Aduana de Encarnación para Año Nuevo",
-   "url": "https://www.abc.com.py/economia/2026/12/31/dnit-confirma-horarios-de-atencion-en-aduana-de-encarnacion-para-ano-nuevo/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-31",
-   "lugares": [
-    "Encarnación"
-   ]
-  },
-  {
-   "titulo": "Salud cierra Hospital de Alberdi y traslada servicios a buques de la Armada",
-   "url": "https://www.abc.com.py/nacionales/2026/12/31/salud-cierra-hospital-de-alberdi-y-traslada-servicios-a-buques-de-la-armada/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-31",
-   "lugares": [
-    "Alberdi"
    ]
   },
   {
@@ -6940,8 +6937,24 @@
    ]
   },
   {
-   "titulo": "VÍDEO: temporal derruba forro de rodoviária, arranca cobertura da Aduana e deixa mais de 90 mil imóveis sem luz em Foz do Iguaçu",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/31/video-temporal-forro-cobertura-foz-do-iguacu.ghtml",
+   "titulo": "Reservatórios atingem maior volume desde 2015 e MS entra em alerta para cheias",
+   "url": "https://www.campograndenews.com.br/meio-ambiente/reservatorios-atingem-maior-volume-desde-2015-e-ms-entra-em-alerta-para-cheias",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-31",
+   "lugares": []
+  },
+  {
+   "titulo": "Grupo que planejava ataque contra rivais é preso com armas pelo Bope em Ladário",
+   "url": "https://www.campograndenews.com.br/cidades/interior/grupo-que-planejava-ataque-contra-rivais-e-preso-com-armas-pelo-bope-em-ladario",
+   "dominio": "campograndenews.com.br",
+   "fecha": "2026-12-31",
+   "lugares": [
+    "Ladário"
+   ]
+  },
+  {
+   "titulo": "Temporal que deixou estragos em Foz do Iguaçu é classificado como 'downburst', com ventos de cerca de 120 km/h",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/31/temporal-foz-do-iguacu-downburst-ventos-120-kmh.ghtml",
    "dominio": "g1.globo.com",
    "fecha": "2026-12-31",
    "lugares": [
@@ -6949,13 +6962,21 @@
    ]
   },
   {
-   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+   "titulo": "Após tempestades e ventos de 86 km/h, Foz do Iguaçu decreta situação de emergência",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/31/situacao-de-emergencia-foz-do-iguacu.ghtml",
    "dominio": "g1.globo.com",
    "fecha": "2026-12-31",
    "lugares": [
-    "Itaipú",
-    "Santa Terezinha de Itaipu"
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Inundaciones: Corrientes tiene más del 31% de la superficie provincial bajo agua",
+   "url": "https://www.misionesopina.com.ar/inundaciones-corrientes-tiene-mas-del-31-de-la-superficie-provincial-bajo-agua/",
+   "dominio": "misionesopina.com.ar",
+   "fecha": "2026-12-31",
+   "lugares": [
+    "Corrientes"
    ]
   },
   {
@@ -7016,12 +7037,21 @@
    ]
   },
   {
-   "titulo": "APICC lanzó una campaña solidaria para asistir a familias afectadas",
-   "url": "https://www.diarioepoca.com/1398777-apicc-lanzo-una-campana-solidaria-para-asistir-a-familias-afectadas",
-   "dominio": "diarioepoca.com",
+   "titulo": "DNIT confirma horarios de atención en Aduana de Encarnación para Año Nuevo",
+   "url": "https://www.abc.com.py/economia/2026/12/31/dnit-confirma-horarios-de-atencion-en-aduana-de-encarnacion-para-ano-nuevo/",
+   "dominio": "abc.com.py",
    "fecha": "2026-12-31",
    "lugares": [
-    "Corrientes"
+    "Encarnación"
+   ]
+  },
+  {
+   "titulo": "Salud cierra Hospital de Alberdi y traslada servicios a buques de la Armada",
+   "url": "https://www.abc.com.py/nacionales/2026/12/31/salud-cierra-hospital-de-alberdi-y-traslada-servicios-a-buques-de-la-armada/",
+   "dominio": "abc.com.py",
+   "fecha": "2026-12-31",
+   "lugares": [
+    "Alberdi"
    ]
   },
   {
@@ -7056,6 +7086,34 @@
    "fecha": "2026-12-31",
    "lugares": [
     "Alberdi"
+   ]
+  },
+  {
+   "titulo": "VÍDEO: temporal derruba forro de rodoviária, arranca cobertura da Aduana e deixa mais de 90 mil imóveis sem luz em Foz do Iguaçu",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/31/video-temporal-forro-cobertura-foz-do-iguacu.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-31",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-31",
+   "lugares": [
+    "Itaipú",
+    "Santa Terezinha de Itaipu"
+   ]
+  },
+  {
+   "titulo": "APICC lanzó una campaña solidaria para asistir a familias afectadas",
+   "url": "https://www.diarioepoca.com/1398777-apicc-lanzo-una-campana-solidaria-para-asistir-a-familias-afectadas",
+   "dominio": "diarioepoca.com",
+   "fecha": "2026-12-31",
+   "lugares": [
+    "Corrientes"
    ]
   },
   {
@@ -7821,64 +7879,6 @@
    "fecha": "2026-12-28",
    "lugares": [
     "Villeta"
-   ]
-  },
-  {
-   "titulo": "B° Obrero: reclaman otro transformador ante instalación de aires en viviendas de damnificados",
-   "url": "https://elnacional.com.py/nacionales/b-obrero-reclaman-otro-transformador-instalacion-aires-viviendas-damnificados-n117453",
-   "dominio": "elnacional.com.py",
-   "fecha": "2026-12-28",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Ever Villalba plantea una ley de defensa costera para proteger ciudades ribereñas",
-   "url": "https://elnacional.com.py/politica/ever-villalba-plantea-una-ley-defensa-costera-proteger-ciudades-riberenas-n117430",
-   "dominio": "elnacional.com.py",
-   "fecha": "2026-12-28",
-   "lugares": [
-    "Alberdi",
-    "Paso de Patria"
-   ]
-  },
-  {
-   "titulo": "Implementan cambios viales en Asunción por el avance de las inundaciones",
-   "url": "https://www.npy.com.py/noticias/nacionales/implementan-cambios-viales-en-asuncion-por-el-avance-de-las-inundaciones",
-   "dominio": "npy.com.py",
-   "fecha": "2026-12-28",
-   "lugares": [
-    "Asunción"
-   ]
-  },
-  {
-   "titulo": "Justiça de MS exige endereço de ribeirinhos e favorece bilionários",
-   "url": "https://correiodoestado.com.br/cidades/2026/12/28/juiz-exige-endereco-de-ribeinhos-pantaneiros-e-favorece-bilionarios.html",
-   "dominio": "correiodoestado.com.br",
-   "fecha": "2026-12-28",
-   "lugares": [
-    "Porto Esperança",
-    "Corumbá"
-   ]
-  },
-  {
-   "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-28",
-   "lugares": [
-    "Itaipú",
-    "Santa Terezinha de Itaipu"
-   ]
-  },
-  {
-   "titulo": "El Duty Free Shop proyecta su apertura en Posadas para el primer trimestre de 2027",
-   "url": "https://www.misionesopina.com.ar/el-duty-free-shop-proyecta-su-apertura-en-posadas-para-el-primer-trimestre-de-2027/",
-   "dominio": "misionesopina.com.ar",
-   "fecha": "2026-12-28",
-   "lugares": [
-    "Encarnación",
-    "Posadas"
    ]
   }
  ]
