@@ -1,5 +1,5 @@
 {
- "obtenido": "2027-01-01T06:28:50Z",
+ "obtenido": "2027-01-01T17:15:41Z",
  "fuente": {
   "nombre": "Servicio Meteorológico Nacional (Argentina), estado del tiempo presente",
   "url": "https://www.smn.gob.ar/",
@@ -9,8 +9,8 @@
   {
    "nombre": "La Plata",
    "fecha": "01-enero-2027",
-   "hora": "03:00",
-   "direccion": "Norte",
+   "hora": "07:00",
+   "direccion": "Oeste",
    "kmh": 3,
    "estado": "Despejado"
   },
@@ -25,15 +25,15 @@
   {
    "nombre": "San Fernando",
    "fecha": "01-enero-2027",
-   "hora": "03:00",
-   "direccion": "Norte",
+   "hora": "08:00",
+   "direccion": "Noroeste",
    "kmh": 5,
    "estado": "Despejado"
   },
   {
    "nombre": "Aeroparque Buenos Aires",
    "fecha": "01-enero-2027",
-   "hora": "03:00",
+   "hora": "08:00",
    "direccion": "Noroeste",
    "kmh": 9,
    "estado": "Despejado"
@@ -41,9 +41,9 @@
   {
    "nombre": "Buenos Aires",
    "fecha": "01-enero-2027",
-   "hora": "03:00",
-   "direccion": "Noroeste",
-   "kmh": 5,
+   "hora": "08:00",
+   "direccion": "Oeste",
+   "kmh": 1,
    "estado": "Despejado"
   }
  ]
