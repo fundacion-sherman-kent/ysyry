@@ -1,5 +1,5 @@
 {
- "obtenido": "2027-01-01T17:17:51Z",
+ "obtenido": "2027-01-01T23:30:11Z",
  "dias": 14,
  "fuentes": [
   {
@@ -7,14 +7,14 @@
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 100,
-   "candidatos": 1,
+   "candidatos": 0,
    "fallos_seguidos": 0
   },
   {
    "dominio": "abc.com.py",
    "url": "https://www.abc.com.py/arc/outboundfeeds/rss/category/policiales/?outputType=xml",
    "ok": true,
-   "items": 16,
+   "items": 13,
    "candidatos": 1,
    "fallos_seguidos": 0
   },
@@ -62,7 +62,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/",
    "ok": true,
-   "items": 80,
+   "items": 79,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -102,8 +102,8 @@
    "dominio": "lanacion.com.py",
    "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/category/pais/?outputType=xml",
    "ok": true,
-   "items": 48,
-   "candidatos": 5,
+   "items": 46,
+   "candidatos": 4,
    "fallos_seguidos": 0
   },
   {
@@ -159,7 +159,7 @@
    "url": "https://www.pagina12.com.ar/arc/outboundfeeds/rss/?outputType=xml",
    "ok": true,
    "items": 25,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -174,7 +174,7 @@
    "dominio": "ladiaria.com.uy",
    "url": "https://ladiaria.com.uy/feeds/articulos/",
    "ok": true,
-   "items": 314,
+   "items": 324,
    "candidatos": 1,
    "fallos_seguidos": 0
   },
@@ -239,7 +239,7 @@
    "url": "https://www.primeraedicion.com.ar/feed/",
    "ok": true,
    "items": 20,
-   "candidatos": 0,
+   "candidatos": 1,
    "fallos_seguidos": 0
   },
   {
@@ -254,7 +254,7 @@
    "dominio": "lanacion.com.ar",
    "url": "https://www.lanacion.com.ar/arcio/rss/category/seguridad/",
    "ok": true,
-   "items": 25,
+   "items": 19,
    "candidatos": 0,
    "fallos_seguidos": 0
   },
@@ -301,10 +301,11 @@
   {
    "dominio": "pantanalnews.com.br",
    "url": "https://pantanalnews.com.br/feed/",
-   "ok": true,
-   "items": 10,
+   "ok": false,
+   "items": 0,
    "candidatos": 0,
-   "fallos_seguidos": 0
+   "error": "HTTP Error 415: Unsupported Media Type",
+   "fallos_seguidos": 1
   }
  ],
  "aviso": "Candidatos detectados por reglas (palabras clave, lugares y cantidades) sobre titulares: no los verificó una persona y no son hechos confirmados.",
@@ -480,6 +481,74 @@
    "verificado": true
   },
   {
+   "titulo": "La impactante crecida del río Paraná pone en alerta roja a las costas de Corrientes",
+   "url": "https://www.pagina12.com.ar/2027/01/01/la-impactante-crecida-del-rio-parana-pone-en-alerta-roja-a-las-costas-de-corrientes/",
+   "dominio": "pagina12.com.ar",
+   "clase": "prensa",
+   "fecha": "2027-01-01",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, crecida y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Corrientes"
+   ],
+   "ubicacion": [
+    -27.47,
+    -58.83
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "pagina12.com.ar",
+     "clase": "prensa",
+     "url": "https://www.pagina12.com.ar/2027/01/01/la-impactante-crecida-del-rio-parana-pone-en-alerta-roja-a-las-costas-de-corrientes/"
+    }
+   ],
+   "id": "b2fb58cdb6",
+   "verificado": true
+  },
+  {
+   "titulo": "La Justicia paraguaya ordenó evacuar a unas 4.800 personas de Alberdi ante la crecida del río",
+   "url": "https://www.primeraedicion.com.ar/nota/101173676/la-justicia-paraguaya-ordeno-evacuar-a-unas-4-800-personas-de-alberdi-ante-la-crecida-del-rio/",
+   "dominio": "primeraedicion.com.ar",
+   "clase": "prensa",
+   "fecha": "2027-01-01",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, crecida y navegabilidad"
+    ]
+   ],
+   "lugares": [
+    "Alberdi"
+   ],
+   "ubicacion": [
+    -26.2,
+    -58.14
+   ],
+   "zona": "z5",
+   "cantidad": null,
+   "puntaje": 5,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "primeraedicion.com.ar",
+     "clase": "prensa",
+     "url": "https://www.primeraedicion.com.ar/nota/101173676/la-justicia-paraguaya-ordeno-evacuar-a-unas-4-800-personas-de-alberdi-ante-la-crecida-del-rio/"
+    }
+   ],
+   "id": "0db4db0a14",
+   "verificado": true
+  },
+  {
    "titulo": "Alentadora bajante del río Paraguay en la zona norte al comenzar el 2027",
    "url": "https://www.abc.com.py/clima/2027/01/01/alentadora-bajante-del-rio-paraguay-en-la-zona-norte-al-comenzar-el-2027/",
    "dominio": "abc.com.py",
@@ -538,35 +607,6 @@
    "verificado": true
   },
   {
-   "titulo": "Empresario se quiebra al hablar de las inundaciones y cuestiona el gasto político",
-   "url": "https://elnacional.com.py/economia/empresario-quiebra-hablar-inundaciones-cuestiona-gasto-politico-n117588",
-   "dominio": "elnacional.com.py",
-   "clase": "prensa",
-   "fecha": "2027-01-01",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, crecida y navegabilidad"
-    ]
-   ],
-   "lugares": [],
-   "ubicacion": null,
-   "zona": "general",
-   "cantidad": null,
-   "puntaje": 3,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "elnacional.com.py",
-     "clase": "prensa",
-     "url": "https://elnacional.com.py/economia/empresario-quiebra-hablar-inundaciones-cuestiona-gasto-politico-n117588"
-    }
-   ],
-   "id": "f1ca500a6d",
-   "verificado": true
-  },
-  {
    "titulo": "Secuestraron un espinel y seis peces durante un operativo en Itatí",
    "url": "https://www.diarioepoca.com/1398819-secuestraron-un-espinel-y-seis-peces-durante-un-operativo-en-itati",
    "dominio": "diarioepoca.com",
@@ -594,6 +634,35 @@
    ],
    "id": "8ac3e4b3af",
    "verificado": false
+  },
+  {
+   "titulo": "Empresario se quiebra al hablar de las inundaciones y cuestiona el gasto político",
+   "url": "https://elnacional.com.py/economia/empresario-quiebra-hablar-inundaciones-cuestiona-gasto-politico-n117588",
+   "dominio": "elnacional.com.py",
+   "clase": "prensa",
+   "fecha": "2027-01-01",
+   "tipos": [
+    [
+     "navegabilidad",
+     "Bajante, crecida y navegabilidad"
+    ]
+   ],
+   "lugares": [],
+   "ubicacion": null,
+   "zona": "general",
+   "cantidad": null,
+   "puntaje": 3,
+   "rio": true,
+   "imprecisa": false,
+   "medios": [
+    {
+     "dominio": "elnacional.com.py",
+     "clase": "prensa",
+     "url": "https://elnacional.com.py/economia/empresario-quiebra-hablar-inundaciones-cuestiona-gasto-politico-n117588"
+    }
+   ],
+   "id": "f1ca500a6d",
+   "verificado": true
   },
   {
    "titulo": "Capitán Bado: incautan camioneta “mau” y municiones durante allanamiento a centro de logística narco",
@@ -6742,74 +6811,6 @@
    ],
    "id": "bafba9c077",
    "verificado": true
-  },
-  {
-   "titulo": "El río Paraguay llegó a la avenida Colón y amenaza con igualar la marca de 1983",
-   "url": "https://elnacional.com.py/nacionales/el-rio-paraguay-llego-avenida-colon-amenaza-igualar-marca-1983-n117255",
-   "dominio": "elnacional.com.py",
-   "clase": "prensa",
-   "fecha": "2026-12-24",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, crecida y navegabilidad"
-    ]
-   ],
-   "lugares": [
-    "Asunción"
-   ],
-   "ubicacion": [
-    -25.28,
-    -57.63
-   ],
-   "zona": "z5",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "elnacional.com.py",
-     "clase": "prensa",
-     "url": "https://elnacional.com.py/nacionales/el-rio-paraguay-llego-avenida-colon-amenaza-igualar-marca-1983-n117255"
-    }
-   ],
-   "id": "a7c16c2db0",
-   "verificado": true
-  },
-  {
-   "titulo": "La crecida del río Paraná golpea a Corrientes y Chaco ante la falta de auxilio",
-   "url": "https://www.pagina12.com.ar/2026/12/24/la-crecida-del-rio-parana-golpea-a-corrientes-y-chaco-ante-la-falta-de-auxilio/",
-   "dominio": "pagina12.com.ar",
-   "clase": "prensa",
-   "fecha": "2026-12-24",
-   "tipos": [
-    [
-     "navegabilidad",
-     "Bajante, crecida y navegabilidad"
-    ]
-   ],
-   "lugares": [
-    "Corrientes"
-   ],
-   "ubicacion": [
-    -27.47,
-    -58.83
-   ],
-   "zona": "z5",
-   "cantidad": null,
-   "puntaje": 5,
-   "rio": true,
-   "imprecisa": false,
-   "medios": [
-    {
-     "dominio": "pagina12.com.ar",
-     "clase": "prensa",
-     "url": "https://www.pagina12.com.ar/2026/12/24/la-crecida-del-rio-parana-golpea-a-corrientes-y-chaco-ante-la-falta-de-auxilio/"
-    }
-   ],
-   "id": "565ffe9e7e",
-   "verificado": true
   }
  ],
  "sin_tipo": [
@@ -6820,6 +6821,33 @@
    "fecha": "2027-01-01",
    "lugares": [
     "Alberdi"
+   ]
+  },
+  {
+   "titulo": "Riesgo sanitario por inundación: investigan cinco casos sospechosos de leptospirosis en zonas afectadas",
+   "url": "http://www.lanacion.com.py/pais/2027/01/01/riesgo-sanitario-por-inundacion-investigan-cinco-casos-sospechosos-de-leptospirosis-en-zonas-afectadas/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2027-01-01",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Funcionarios del Indert se despliegan hacia el Ñeembucú para colaborar con la evacuación",
+   "url": "http://www.lanacion.com.py/politica/2027/01/01/funcionarios-del-indert-se-despliegan-hacia-el-neembucu-para-colaborar-con-la-evacuacion/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2027-01-01",
+   "lugares": [
+    "Asunción"
+   ]
+  },
+  {
+   "titulo": "Año concluyó con 480 casas anegadas y 1.900 personas afectadas por la inundación en CDE",
+   "url": "http://www.lanacion.com.py/pais/2027/01/01/ano-concluyo-con-480-casas-anegadas-y-1900-personas-afectadas-por-la-inundacion-en-cde/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2027-01-01",
+   "lugares": [
+    "Ciudad del Este"
    ]
   },
   {
@@ -6849,6 +6877,15 @@
    "lugares": []
   },
   {
+   "titulo": "Mulher é atingida por tiro na mão enquanto filmava fogos de artifício no Ano Novo, no Paraná",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2027/01/01/mulher-atingida-tiro-fogos-de-artificio.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2027-01-01",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
    "titulo": "Previsão do tempo hoje para Santa Terezinha de Itaipu (PR): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
    "url": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-santa-terezinha-de-itaipu-pr-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
    "dominio": "g1.globo.com",
@@ -6866,6 +6903,22 @@
    "lugares": [
     "Posadas"
    ]
+  },
+  {
+   "titulo": "Camioneros recibieron el año nuevo en la fila para cruzar hacia Encarnación",
+   "url": "https://www.diarioepoca.com/1398828-camioneros-recibieron-el-ano-nuevo-en-la-fila-para-cruzar-hacia-encarnacion",
+   "dominio": "diarioepoca.com",
+   "fecha": "2027-01-01",
+   "lugares": [
+    "Encarnación"
+   ]
+  },
+  {
+   "titulo": "Hallaron muerto a un peón rural tras encontrar restos de un animal faenado",
+   "url": "https://www.diarioepoca.com/1398826-hallaron-muerto-a-un-peon-rural-tras-encontrar-restos-de-un-animal-faenado",
+   "dominio": "diarioepoca.com",
+   "fecha": "2027-01-01",
+   "lugares": []
   },
   {
    "titulo": "El río Paraná bajó dos centímetros en Paso de la Patria",
@@ -6949,33 +7002,6 @@
    ]
   },
   {
-   "titulo": "Hospital de Alberdi funcionará en buques de la Armada ante el avance de las aguas",
-   "url": "https://elnacional.com.py/nacionales/hospital-alberdi-funcionara-buques-armada-avance-aguas-n117567",
-   "dominio": "elnacional.com.py",
-   "fecha": "2026-12-31",
-   "lugares": [
-    "Alberdi"
-   ]
-  },
-  {
-   "titulo": "Temporal que deixou estragos em Foz do Iguaçu é classificado como 'downburst', com ventos de cerca de 120 km/h",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/31/temporal-foz-do-iguacu-downburst-ventos-120-kmh.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-31",
-   "lugares": [
-    "Foz do Iguaçu"
-   ]
-  },
-  {
-   "titulo": "Após tempestades e ventos de 86 km/h, Foz do Iguaçu decreta situação de emergência",
-   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/31/situacao-de-emergencia-foz-do-iguacu.ghtml",
-   "dominio": "g1.globo.com",
-   "fecha": "2026-12-31",
-   "lugares": [
-    "Foz do Iguaçu"
-   ]
-  },
-  {
    "titulo": "Inundaciones: Corrientes tiene más del 31% de la superficie provincial bajo agua",
    "url": "https://www.misionesopina.com.ar/inundaciones-corrientes-tiene-mas-del-31-de-la-superficie-provincial-bajo-agua/",
    "dominio": "misionesopina.com.ar",
@@ -7045,6 +7071,33 @@
    "fecha": "2026-12-31",
    "lugares": [
     "Alberdi"
+   ]
+  },
+  {
+   "titulo": "Hospital de Alberdi funcionará en buques de la Armada ante el avance de las aguas",
+   "url": "https://elnacional.com.py/nacionales/hospital-alberdi-funcionara-buques-armada-avance-aguas-n117567",
+   "dominio": "elnacional.com.py",
+   "fecha": "2026-12-31",
+   "lugares": [
+    "Alberdi"
+   ]
+  },
+  {
+   "titulo": "Temporal que deixou estragos em Foz do Iguaçu é classificado como 'downburst', com ventos de cerca de 120 km/h",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/31/temporal-foz-do-iguacu-downburst-ventos-120-kmh.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-31",
+   "lugares": [
+    "Foz do Iguaçu"
+   ]
+  },
+  {
+   "titulo": "Após tempestades e ventos de 86 km/h, Foz do Iguaçu decreta situação de emergência",
+   "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/31/situacao-de-emergencia-foz-do-iguacu.ghtml",
+   "dominio": "g1.globo.com",
+   "fecha": "2026-12-31",
+   "lugares": [
+    "Foz do Iguaçu"
    ]
   },
   {
@@ -7264,15 +7317,6 @@
    ]
   },
   {
-   "titulo": "Diócesis CDE: colecta solidaria logró 140 toneladas de alimentos para tres regiones del país",
-   "url": "http://www.lanacion.com.py/pais/2026/12/30/diocesis-cde-colecta-solidaria-logro-140-toneladas-de-alimentos-para-tres-regiones-del-pais/",
-   "dominio": "lanacion.com.py",
-   "fecha": "2026-12-30",
-   "lugares": [
-    "Ciudad del Este"
-   ]
-  },
-  {
    "titulo": "Alberdi declara Alerta Roja: Gobierno advierte que padres que no evacúen a sus hijos podrían ser denunciados",
    "url": "https://www.npy.com.py/noticias/nacionales/alberdi-declara-alerta-roja-gobierno-advierte-que-padres-que-no-evacuen-a-sus-hijos-podrian-ser-denunciados",
    "dominio": "npy.com.py",
@@ -7287,6 +7331,15 @@
    "dominio": "ladiaria.com.uy",
    "fecha": "2026-12-30",
    "lugares": []
+  },
+  {
+   "titulo": "Diócesis CDE: colecta solidaria logró 140 toneladas de alimentos para tres regiones del país",
+   "url": "http://www.lanacion.com.py/pais/2026/12/30/diocesis-cde-colecta-solidaria-logro-140-toneladas-de-alimentos-para-tres-regiones-del-pais/",
+   "dominio": "lanacion.com.py",
+   "fecha": "2026-12-30",
+   "lugares": [
+    "Ciudad del Este"
+   ]
   },
   {
    "titulo": "Encarnación activa campaña para asistir a familias afectadas por las inundaciones del país",
@@ -7834,56 +7887,6 @@
    "fecha": "2026-12-29",
    "lugares": [
     "Dourados"
-   ]
-  },
-  {
-   "titulo": "Vínculo Itaipú-Ueno no es investigado por la Justicia",
-   "url": "https://www.abc.com.py/edicion-impresa/editorial/2026/12/29/vinculo-itaipu-ueno-no-es-investigado-por-la-justicia/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-29",
-   "lugares": [
-    "Itaipú"
-   ]
-  },
-  {
-   "titulo": "AUDIO: Remolcador chocó contra el Puente Remanso y una de sus barcazas se hundió",
-   "url": "https://www.abc.com.py/730am/periodisticamente/2026/12/28/audio-remolcador-choco-contra-el-puente-remanso-y-una-de-sus-barcazas-se-hundio/",
-   "dominio": "abc.com.py",
-   "fecha": "2026-12-29",
-   "lugares": []
-  },
-  {
-   "titulo": "Identificaron al adolescente que murió ahogado en Posadas: el otro joven habría logrado salir del río",
-   "url": "https://www.primeraedicion.com.ar/nota/101172868/identificaron-al-adolescente-que-murio-ahogado-en-posadas-el-otro-joven-habria-logrado-salir-del-rio/",
-   "dominio": "primeraedicion.com.ar",
-   "fecha": "2026-12-29",
-   "lugares": [
-    "Posadas"
-   ]
-  },
-  {
-   "titulo": "Bombeiros do Brasil resgatam 30 ilhados em Concepción, no Paraguai",
-   "url": "https://acritica.net/meio-ambiente/bombeiros-brasileiros-resgatam-30-ilhados-concepcion-paraguai/",
-   "dominio": "acritica.net",
-   "fecha": "2026-12-29",
-   "lugares": []
-  },
-  {
-   "titulo": "JORNADA DE SOCIALIZACIÓN Y CAPACITACIÓN DEL MECIP EN LA TERMINAL PORTUARIA DE VILLETA",
-   "url": "https://annp.gov.py/?p=24490",
-   "dominio": "annp.gov.py",
-   "fecha": "2026-12-28",
-   "lugares": [
-    "Villeta"
-   ]
-  },
-  {
-   "titulo": "Sole Núñez rechaza ausencia municipal en Cateura y apunta a gestiones anteriores",
-   "url": "https://elnacional.com.py/politica/sole-nunez-rechaza-ausencia-municipal-cateura-apunta-gestiones-anteriores-n117450",
-   "dominio": "elnacional.com.py",
-   "fecha": "2026-12-28",
-   "lugares": [
-    "Asunción"
    ]
   }
  ]
