@@ -3234,3 +3234,5 @@
 {"id": 30, "estacion": "Santa Fe", "fecha": "2026-12-31", "nivel_m": 6.07}
 {"id": 85, "estacion": "Buenos Aires", "fecha": "2026-12-31", "nivel_m": 2.042}
 {"id": 1699, "estacion": "Nueva Palmira", "fecha": "2026-12-31", "nivel_m": 2.696}
+{"id": 85, "estacion": "Buenos Aires", "fecha": "2027-01-01", "nivel_m": 1.301}
+{"id": 1699, "estacion": "Nueva Palmira", "fecha": "2027-01-01", "nivel_m": 2.277}
