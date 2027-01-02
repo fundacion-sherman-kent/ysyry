@@ -52,7 +52,7 @@ function objVivo(r) {
   const base = porMMSI[String(r.i)];                          // la foto y la identidad sólo se heredan si coincide la señal (MMSI)
   const mov = r.v == null ? 'velocidad sin dato' : r.v < .5 ? 'sin movimiento' : 'rumbo ' + (r.c == null ? 'sin dato' : Math.round(r.c) + '°') + ', ' + nf(r.v, 1) + ' nudos';
   return {k: base ? base.k : 'vivo:' + r.i, n: r.n || '(sin nombre transmitido)', x: r.x, y: r.y, r: r.c, e: r.u ? 1 : 0, h: LIVE, vivo: true, visto: r.s, foto: (base && base.foto) || (r.u ? genericaFuerza(r.n || '') : genericaTipo(r.t)),
-    fuente: 'AIS vía Open Waters (AISHub y otras redes y estaciones), capa en vivo del sitio · fuente única · identidad tal como la transmite el propio buque',
+    fuente: 'AIS del sistema SIMON (AGP), capa en vivo del sitio · fuente única · identidad tal como la transmite el propio buque',
     id: {imo: r.m, m: r.i, cs: r.cs, largo: r.l, calado: r.q},
     p: {bandera: pais(r.b || 'sin dato'), tipo: r.u ? 'embarcación del Estado' : r.t, tipoAis: r.t, mov, destino: r.d && !/^0+$/.test(r.d) ? r.d : '', vel: r.v,
       lista: base ? base.p.lista.filter(x => /sancion|Fuerza probable/.test(x)) : []}};

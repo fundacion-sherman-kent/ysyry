@@ -23,6 +23,7 @@ ZONAS = [
 BOYAS = {"z1": (-34.00, -58.60), "z2": (-32.75, -60.70), "z3": (-30.75, -59.60), "z4": (-26.00, -54.70), "z5": (-23.20, -57.45)}
 DIAS_PARA_COMPARAR = 7
 MAX_DIAS = 120
+CAMBIO_FUENTE = "2027-01-02"    # primer día entero con SIMON: lo anterior tiene otra cobertura y no se compara
 
 
 def latlon(x, y):
@@ -118,7 +119,7 @@ def spark_svg(serie, estado=None, ancho=110, alto=26):
 
 
 def comparar(hist, z, fecha, mediana):
-    previos = [v["mediana"] for f, v in hist["zonas"].get(z, {}).items() if f < fecha and v.get("capturas_con_datos")]
+    previos = [v["mediana"] for f, v in hist["zonas"].get(z, {}).items() if CAMBIO_FUENTE <= f < fecha and v.get("capturas_con_datos")]
     if len(previos) < DIAS_PARA_COMPARAR:
         return "Sin base de comparación: %d de %d días de historia" % (len(previos), DIAS_PARA_COMPARAR)
     prom = statistics.mean(previos)
@@ -201,7 +202,7 @@ def info_zona(z, calc, hist, fecha, hechos, contexto):
     ctx += ["Según las fuentes citadas en el mapa: " + t for t in hechos.get(z, [])]
     ctx += _fmt_ctx(contexto.get(z))
     out = {"id": "p" + z, "categoria": "Pulso de la zona · AIS, últimas 24 horas", "titulo": nombre, "tipo": tipo,
-           "fuente": "AIS vía Open Waters (AISHub y otras redes y estaciones) y SIWA (CC BY 4.0) · cálculo propio de Ysyry, día de referencia %s UTC" % fecha,
+           "fuente": "AIS del sistema SIMON (AGP) y SIWA (CC BY 4.0) · cálculo propio de Ysyry, día de referencia %s UTC" % fecha,
            "clase": "boya", "coord": "%.2f, %.2f" % BOYAS[z] + " (ubicación orientativa de la boya)", "foto": None,
            "ctx": ctx, "ctx_t": "Qué se observa en la zona",
            "ctx_f": "Mide huellas observables de buques que transmiten AIS, no la conducta de ningún actor: no dice qué hace un grupo criminal ni qué patrulla una fuerza. Un tramo sin datos puede ser un tramo sin cobertura."}

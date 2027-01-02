@@ -38,6 +38,7 @@ const PREFIJOS = [[/^GC[\s\-\d]/, 'Prefectura Naval Argentina', 'por el prefijo 
 const unidadDe = n => (X.unidades || []).find(u => u.n === n) || PREFIJOS.filter(p => p[0].test(n)).map(p => ({n, fz: p[1], por: p[2]}))[0];
 
 const horaTxt = i => S.horas[i].slice(11, 16) + ' UTC';
+const DIA = fecha(S.horas[S.horas.length - 1]);   // día de la última captura, para no escribirlo a mano
 
 /* ---------- fotos ---------- */
 const srcFoto = f => f ? (S.fotos[f.s] || f.s) : '';

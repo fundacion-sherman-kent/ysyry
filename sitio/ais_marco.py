@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Suma la captura horaria de AIS al historial que usa el sitio.
 
-Consulta Open Waters AIS (todas sus fuentes: AISHub y otras redes y estaciones; decisión de la dirección,
-2/10/2026) en los mismos cinco tramos que el colector, arma un cuadro con una posición por MMSI y
+Consulta el sistema SIMON de la AGP (ver colectores/ais_vivo.py) en los mismos cinco tramos que el colector, arma un cuadro con una posición por MMSI y
 lo agrega a marcos.json, conservando los últimos CUADROS. Si ya hay un cuadro de esta misma hora, lo
 reemplaza. Si ningún tramo responde, NO toca el archivo y sale con error: mejor que el sitio siga
 mostrando la última captura buena, con su fecha, a que muestre una vacía.
@@ -48,6 +47,8 @@ def capturar():
 def main():
     ruta = Path(sys.argv[1])
     cuadros = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else []
+    # Del 1/1/2027 en adelante sólo valen las capturas de SIMON: las anteriores de ese día repetían posiciones viejas.
+    cuadros = [c for c in cuadros if c["hora"] < "2027-01-01" or (c["puntos"] and c["puntos"][0].get("fuente") == ais_vivo.FUENTE)]
     ok, puntos = capturar()
     if ok == 0 or not puntos:
         print("Ningún tramo respondió: se conserva el historial sin cambios.")

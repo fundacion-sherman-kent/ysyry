@@ -91,8 +91,8 @@ function lecturas() {
 
 function fichaCiego(c) {
   const m = c.l[c.l.length >> 1];
-  ficha({sinFoto: true, icono: 'barco', categoria: 'Zona gris · río sin señal de buques', titulo: `${c.r}: ${nf(c.km)} km sin señal`, datos: [['Límite', c.entre ? c.entre.replace('|', 'y') : 'dentro de un mismo país'], ['Capturas revisadas', G.capturas + ' (24/12)']],
-    html: `<p style="font-size:13.5px">En las capturas revisadas del 24/12 no hubo ninguna posición AIS de las 2 h previas a menos de 20 km de este tramo. <b>No significa que no se navegue</b>: puede faltar antena receptora o haber embarcaciones que no transmiten.</p>` + alrededor(m[0], m[1], 30),
+  ficha({sinFoto: true, icono: 'barco', categoria: 'Zona gris · río sin señal de buques', titulo: `${c.r}: ${nf(c.km)} km sin señal`, datos: [['Límite', c.entre ? c.entre.replace('|', 'y') : 'dentro de un mismo país'], ['Capturas revisadas', G.capturas + ' (' + DIA + ')']],
+    html: `<p style="font-size:13.5px">En las capturas revisadas del ${DIA} no hubo ninguna posición AIS de las 2 h previas a menos de 20 km de este tramo. <b>No significa que no se navegue</b>: puede faltar antena receptora o haber embarcaciones que no transmiten.</p>` + alrededor(m[0], m[1], 30),
     fuente: 'Cálculo de Ysyry sobre las capturas AIS del sitio (una sola red de recolección)', ctx: ['Qué no se sabe: qué navega, cuánto y quién.'], acciones: [['Ver en el mapa', () => irMapa({x: m[0], y: m[1], z: 4, capa: 'grises'})]]});
 }
 function fichaPuerto(q) {

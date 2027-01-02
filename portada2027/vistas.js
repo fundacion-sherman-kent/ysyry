@@ -30,8 +30,8 @@ const NIVEL = {fuerte: 'Fuerte', corroborado: 'Corroborado', fuente: 'Fuente ún
 const cuentaPor = (l, f) => Object.entries(l.reduce((a, x) => { const k = f(x); if (k) a[k] = (a[k] || 0) + 1; return a; }, {})).sort((a, b) => b[1] - a[1]);
 
 /* ---------- INICIO ---------- */
-const cifrasInicio = () => [[nf(recientes().length), `embarcaciones con posición de las últimas 2 h (${corte()})`], [nf(estadosEnCaptura()), 'del Estado, con la fuerza inferida por el nombre'], [nf(S.marcos.length), 'capturas horarias de AIS del 24/12; el AIS no cubre el río alto'], [nf(S.amarres.length), 'puertos, muelles y amarraderos en OpenStreetMap']].map(c => `<div><b class="num">${esc(c[0])}</b><small>${esc(c[1])}</small></div>`).join('');
-const notaInicio = () => `${VIVO ? 'Posiciones en vivo, ' + hhmm(VIVO.hora) : 'Posiciones de la captura de las ' + horaTxt(ULTIMA) + ' del 24/12'}. Toque un punto para ver su ficha.`;
+const cifrasInicio = () => [[nf(recientes().length), `embarcaciones con posición de las últimas 2 h (${corte()})`], [nf(estadosEnCaptura()), 'del Estado, con la fuerza inferida por el nombre'], [nf(S.marcos.length), 'capturas horarias de AIS del ' + DIA + '; el AIS no cubre el río alto'], [nf(S.amarres.length), 'puertos, muelles y amarraderos en OpenStreetMap']].map(c => `<div><b class="num">${esc(c[0])}</b><small>${esc(c[1])}</small></div>`).join('');
+const notaInicio = () => `${VIVO ? 'Posiciones en vivo, ' + hhmm(VIVO.hora) : 'Posiciones de la captura de las ' + horaTxt(ULTIMA) + ' del ' + DIA + ''}. Toque un punto para ver su ficha.`;
 const VISTAS = {};
 VISTAS.inicio = () => ({
   html: portadaRio() + bloqueAgua() + bloquePuntos() + `<div class="hero"><canvas id="h-mapa" aria-label="Mapa del corredor"></canvas><svg class="malv" viewBox="-14 -6 92 162" role="img" aria-label="Ubicación del corredor en la Argentina, con las Islas Malvinas"><path d="${S.argentina}"/><rect x="${S.corredor[0]}" y="${S.corredor[1]}" width="${S.corredor[2]}" height="${S.corredor[3]}" fill="none" stroke="#FB6500" stroke-width="2"/><text x="32" y="142">Argentina</text><text x="32" y="153">con Malvinas</text></svg><div class="in">
@@ -45,7 +45,7 @@ VISTAS.inicio = () => ({
   ${bloqueItaipu()}
   ${sec('Fuerzas que se ven en el río', 'Primero las que transmitieron en las últimas 2 h; las demás muestran cuándo se las vio por última vez. No ver una unidad no significa que el Estado no esté.', `<div id="h-fuerzas"></div><p style="margin-top:12px"><a href="#/fuerzas">Ver todas las fuerzas y puestos →</a></p>`)}
   ${sec('Lo último', 'Hechos detectados en titulares de prensa y organismos, sin verificar.', `<ul class="linea-t">${S.ultimo.map(u => `<li><button data-ev="${u.i}"><span class="f">${esc(u.f)}</span><span class="t">${esc(u.tipo)}</span><span><b>${esc(u.x)}</b><small>${esc(u.l)}${u.cant ? ' · ' + esc(u.cant) : ''}</small></span><span class="ev ev-fuente">${esc(u.e)}</span></button></li>`).join('')}</ul>`)}
-  ${sec('Pulso por zona · últimas capturas', 'Buques con posición de las 2 h previas a cada captura del 24/12, tramo por tramo. Un tramo vacío puede ser un tramo sin cobertura.', `<div class="rej auto">${S.zonas.map((z, i) => { const p = S.pulso[z.id], sin = !p.capturas_con_datos; return `<div class="carta"><div class="miga" style="color:var(--suave)">Zona ${i + 1}</div><h3>${esc(z.nombre)}</h3><div style="font-size:58px;line-height:1.05;letter-spacing:-.04em;font-weight:700;color:var(--serie)" class="num">${sin ? '—' : nf(p.mediana, p.mediana % 1 ? 1 : 0)}</div><p class="sub">${sin ? 'sin datos en estas capturas' : 'buques por captura (mediana) · ' + p.en_movimiento + ' en movimiento'}</p>${sin ? '' : columnas(p.serie, p.horas, {alto: 64, cada: 4, unidad: 'buques'})}<button class="chip" data-zona="${i}">Ver en el mapa →</button></div>`; }).join('')}</div>`)}
+  ${sec('Pulso por zona · últimas capturas', 'Buques con posición de las 2 h previas a cada captura del ' + DIA + ', tramo por tramo. Un tramo vacío puede ser un tramo sin cobertura.', `<div class="rej auto">${S.zonas.map((z, i) => { const p = S.pulso[z.id], sin = !p.capturas_con_datos; return `<div class="carta"><div class="miga" style="color:var(--suave)">Zona ${i + 1}</div><h3>${esc(z.nombre)}</h3><div style="font-size:58px;line-height:1.05;letter-spacing:-.04em;font-weight:700;color:var(--serie)" class="num">${sin ? '—' : nf(p.mediana, p.mediana % 1 ? 1 : 0)}</div><p class="sub">${sin ? 'sin datos en estas capturas' : 'buques por captura (mediana) · ' + p.en_movimiento + ' en movimiento'}</p>${sin ? '' : columnas(p.serie, p.horas, {alto: 64, cada: 4, unidad: 'buques'})}<button class="chip" data-zona="${i}">Ver en el mapa →</button></div>`; }).join('')}</div>`)}
   ${bloquePaises()}
   ${sec('Todo el sitio', '', `<div class="rej auto explora">${RUTAS.slice(1).map(r => `<a href="#/${r[0]}"><div class="carta">${ico(r[2])}<h3>${r[1]}</h3><p>${r[3]}.</p></div></a>`).join('')}</div>`)}
   </div>`,
@@ -62,19 +62,17 @@ VISTAS.inicio = () => ({
 });
 
 /* ---------- MAPA ---------- */
-/* Mapa de VesselFinder con su código oficial de inserción. Sólo se carga si la persona lo pide: hasta entonces no hay pedidos a terceros. */
-function abrirVF() {
+/* Visor oficial de la AGP (SIMON), el mismo que el organismo inserta en su página. Sólo se carga si la persona lo pide. */
+function abrirOficial() {
   const caja = document.createElement('div'); caja.className = 'vf-caja';
-  caja.innerHTML = `<div class="vf-nota"><p><b>Barcos en vivo, mapa de VesselFinder.</b> Desde el 1/1/2027 Ysyry no recibe posiciones propias y no guarda ni analiza las de este mapa. Casi no cubre el río Paraguay: un tramo sin barcos no significa que no haya tráfico. Los barcos pueden tardar en aparecer; si no se ven, acerque el mapa con el botón +.</p><button type="button" class="chip">Volver al mapa de Ysyry</button></div><iframe title="Mapa de barcos en vivo de VesselFinder"></iframe>`;
+  caja.innerHTML = `<div class="vf-nota"><p><b>Visor oficial en vivo: sistema SIMON, Administración General de Puertos.</b> Muestra más que el mapa de Ysyry y se actualiza solo; puede tardar hasta un minuto en cargar.</p><button type="button" class="chip">Volver al mapa de Ysyry</button></div><iframe title="Visor oficial de buques en vivo, AGP" src="https://simon.crux-marine.com/public"></iframe>`;
   $('#vista .mapa-v').appendChild(caja);
   caja.querySelector('button').onclick = () => caja.remove();
-  const f = caja.querySelector('iframe'), alto = Math.max(280, f.clientHeight - 4);
-  f.srcdoc = `<!doctype html><body style="margin:0;overflow:hidden"><script>var width="100%",height="${alto}",latitude="-33.40",longitude="-59.40",zoom="${movil() ? 7 : 8}",names=false;<\/script><script src="https://www.vesselfinder.com/aismap.js"><\/script></body>`;
 }
 VISTAS.mapa = () => ({
   completo: true,
   html: `<div class="mapa-v"><canvas id="m" aria-label="Mapa interactivo del corredor"></canvas>
-   <button type="button" id="vf-abrir" class="chip vf-boton">Barcos en vivo (VesselFinder)</button>
+   <button type="button" id="vf-abrir" class="chip vf-boton">Visor oficial en vivo (AGP)</button>
    <button id="m-plegar" class="vidrio">☰ Capas y búsqueda</button>
    <div class="m-izq vidrio" id="m-izq"><h2>Mapa del corredor</h2>
      <h4>Buscar en el mapa</h4><input id="m-q" placeholder="Buque, puerto, escala…" autocomplete="off"><div class="m-res" id="m-res"></div>
@@ -96,15 +94,15 @@ VISTAS.mapa = () => ({
    <div class="tiempo vidrio"><button id="play" class="chip" style="color:#fff;background:#FB6500;border:0">▶</button><input type="range" id="hora" min="0" max="${ultimaH()}" value="${ultimaH()}" aria-label="Hora de la captura"><b id="hora-t" class="num"></b></div>
   </div>`,
   init() {
-    $('#vf-abrir').onclick = abrirVF;
+    $('#vf-abrir').onclick = abrirOficial;
     const M = mapaActivo = new Mapa($('#m'), {margenIzq: 290, margenDer: 270, margenInf: 72, caja: [330, 130, 700, 922], alCambiar: l => { $('#m-vista').innerHTML = l.map(([t, n, c]) => `<button data-v="${c}" aria-pressed="${M.capas.has(c)}" class="${n ? '' : 'cero'}" title="Mostrar u ocultar"><b class="num">${nf(n)}</b><span>${t}</span></button>`).join(''); $$('#m-vista button').forEach(b => b.onclick = () => { const c = b.dataset.v; M.capas.has(c) ? M.capas.delete(c) : M.capas.add(c); marcarCapas(); M.sucio = true; }); }});
     const contar = () => {
-      $('#m-cap').textContent = M.hora > ULTIMA ? 'En vivo, ' + hhmm(VIVO.hora) + ': posiciones de las últimas 2 h.' : 'Captura de las ' + horaTxt(M.hora) + ', 24/12: posiciones de las 2 h previas.';
+      $('#m-cap').textContent = M.hora > ULTIMA ? 'En vivo, ' + hhmm(VIVO.hora) + ': posiciones de las últimas 2 h.' : 'Captura de las ' + horaTxt(M.hora) + ', ' + DIA + ': posiciones de las 2 h previas.';
       $('#m-av').textContent = AIRE && M.hora > ULTIMA ? '' : 'Sin capa aérea para esta hora.';
       $('#hora').max = ultimaH(); $('#hora').value = M.hora; $('#hora-t').textContent = horaDe(M.hora); M.sucio = true;
     };
     const tramos = () => {
-      $('#m-t-tramo').innerHTML = lecturas().map((l, i) => `<button class="tramo" data-tr="${i}"><b>${esc(l.z.nombre)}</b><small>${esc(l.z.desc)}</small><span class="tr-g"><span><i class="num">${l.buques}</i>buques</span><span><i class="num">${l.estado}</i>del Estado</span><span><i class="num">${l.hechos}</i>hechos</span><span><i class="num">${l.puestos}</i>puestos</span><span><i class="num">${l.pasos}</i>pasos</span><span><i class="num">${l.pistas}</i>pistas</span></span>${l.ciego ? `<em>${nf(l.ciego)} km de río sin señal reciente (capturas del 24/12)</em>` : ''}${l.ultimos.map(h => `<span class="tr-h">${esc(h.f.slice(8) + '/' + h.f.slice(5, 7))} · ${esc(h.n)}</span>`).join('')}</button>`).join('') + '<p class="m-nota">Recuento a menos de 200 km del río. Los hechos son titulares sin verificar y no son una tasa.</p>';
+      $('#m-t-tramo').innerHTML = lecturas().map((l, i) => `<button class="tramo" data-tr="${i}"><b>${esc(l.z.nombre)}</b><small>${esc(l.z.desc)}</small><span class="tr-g"><span><i class="num">${l.buques}</i>buques</span><span><i class="num">${l.estado}</i>del Estado</span><span><i class="num">${l.hechos}</i>hechos</span><span><i class="num">${l.puestos}</i>puestos</span><span><i class="num">${l.pasos}</i>pasos</span><span><i class="num">${l.pistas}</i>pistas</span></span>${l.ciego ? `<em>${nf(l.ciego)} km de río sin señal reciente (capturas del ${DIA})</em>` : ''}${l.ultimos.map(h => `<span class="tr-h">${esc(h.f.slice(8) + '/' + h.f.slice(5, 7))} · ${esc(h.n)}</span>`).join('')}</button>`).join('') + '<p class="m-nota">Recuento a menos de 200 km del río. Los hechos son titulares sin verificar y no son una tasa.</p>';
       $$('[data-tr]').forEach(b => b.onclick = () => { M.sel = null; M.encuadrar([[430, 780, 580, 900], [380, 710, 470, 790], [390, 525, 540, 720], [490, 400, 690, 535], [460, 150, 620, 480]][+b.dataset.tr]); $('#m-der').classList.remove('abierto'); });
     };
     this.vivo = () => { contar(); tramos(); };
@@ -134,7 +132,7 @@ VISTAS.mapa = () => ({
 /* ---------- EMBARCACIONES ---------- */
 const kpisEmb = () => kpi(nf(recientes().length), 'con posición de las últimas 2 h', corte()) + kpi(nf(catalogo().filter(b => !reciente(b)).length), 'con posición vieja, aparte', 'última posición conocida') + kpi(nf(estadosEnCaptura()), 'del Estado con posición reciente', 'fuerza inferida por el nombre') + kpi(nf(S.amarres.length), 'puertos, muelles y amarraderos', 'OpenStreetMap, fuente única');
 const barrasEmb = () => { const l = catalogo().filter(reciente); return `<div class="carta"><h3>Por tipo declarado</h3>${barras(cuentaPor(l, b => b.p.tipo))}</div><div class="carta"><h3>Por bandera (las 8 primeras)</h3>${barras(cuentaPor(l, b => b.p.bandera).slice(0, 8))}</div>
-      <div class="carta"><h3>En cada captura del 24/12</h3><p class="sub">Embarcaciones con posición de las 2 h previas.</p>${columnas(S.marcos.map((m, i) => recientes(i).length), S.horas.map(h => h.slice(11, 13) + ' h'), {alto: 130, cada: 2, unidad: 'embarcaciones'})}</div>`; };
+      <div class="carta"><h3>En cada captura del ${DIA}</h3><p class="sub">Embarcaciones con posición de las 2 h previas.</p>${columnas(S.marcos.map((m, i) => recientes(i).length), S.horas.map(h => h.slice(11, 13) + ' h'), {alto: 130, cada: 2, unidad: 'embarcaciones'})}</div>`; };
 const notaAire = () => AIRE ? `En vivo, ${hhmm(AIRE.hora)}: aeronaves livianas, militares y helicópteros, con la misma regla del sitio. No se publica matrícula ni operador. Las fotos son del modelo, no de la aeronave.` : `Sin capa aérea en vivo en este momento. Los aviones de línea y de carga quedan afuera.`;
 VISTAS.embarcaciones = () => {
   const porAm = cuentaPor(S.amarres, a => ETIQ_AM[a[0]]);
@@ -176,7 +174,7 @@ VISTAS.fuerzas = () => {
     html: cab('fuerzas') + `<div class="env">
     <div class="rej r4" id="u-kpi">${kpisFz()}</div>
     ${sec('Embarcaciones del Estado', 'La fuerza se infiere del nombre que transmite cada una y puede ser incorrecta. Primero las que transmitieron en las últimas 2 h; las demás muestran cuándo se las vio por última vez. Las que apagan el AIS o no lo tienen no aparecen: no ver una unidad no significa que el Estado no esté.', `<div id="fu"></div>
-       <div class="carta" style="margin-top:14px"><h3>Unidades con posición reciente en cada captura del 24/12</h3>${columnas(S.marcos.map((m, i) => recientes(i).filter(x => x[4]).length), S.horas.map(h => h.slice(11, 13) + ' h'), {alto: 90, unidad: 'unidades', color: '#FB6500', ancho: movil() ? 320 : 1160})}</div>`)}
+       <div class="carta" style="margin-top:14px"><h3>Unidades con posición reciente en cada captura del ${DIA}</h3>${columnas(S.marcos.map((m, i) => recientes(i).filter(x => x[4]).length), S.horas.map(h => h.slice(11, 13) + ' h'), {alto: 90, unidad: 'unidades', color: '#FB6500', ancho: movil() ? 320 : 1160})}</div>`)}
     ${sec('Puestos en tierra', 'Policía, prefectura o marina, gendarmería, ejército y aduana que figuran en el mapa colaborativo a lo largo del corredor.', `<div class="rej r2"><div class="mini"><canvas id="mf"></canvas><div class="zoom"><button class="vidrio" data-z="1.6">+</button><button class="vidrio" data-z=".62">−</button></div></div>
        <div class="carta"><h3>Por país y clase</h3>${porPais.map(([p, l]) => `<div style="margin:10px 0"><div style="display:flex;justify-content:space-between;font-size:13px;font-weight:700"><span>${pais(p)}</span><span class="num">${l.length}</span></div><div class="apil" style="width:${l.length / Math.max(...porPais.map(x => x[1].length)) * 100}%">${clases.map(k => { const n = l.filter(q => q.k === k).length; return n ? `<i style="flex:${n};background:${COL[k] || '#667B89'}" data-tip="${pais(p)} · ${POSTE[k] || 'Otra'}: ${n}"></i>` : ''; }).join('')}</div></div>`).join('')}<div class="leyenda">${clases.map(k => `<span><i style="background:${COL[k] || '#667B89'}"></i>${POSTE[k] || 'Otra'}</span>`).join('')}</div></div></div>
        <div class="campo" style="margin-top:14px"><input id="pq" placeholder="Buscar puesto o localidad"><select id="pp"><option value="">Todos los países</option>${porPais.map(x => `<option value="${x[0]}">${pais(x[0])}</option>`).join('')}</select></div><div id="pl" class="rej auto"></div>`)}
@@ -345,7 +343,7 @@ VISTAS.prospectiva = () => ({
 VISTAS.metodo = () => ({
   html: cab('metodo') + `<div class="env">
   ${sec('Fuentes en vivo y qué tan frescas están', S.fuentes_sub + ' Las antigüedades son las del momento en que se armó la página.', tabla(['Fuente', 'Cadencia prevista', 'Última lectura', 'Estado', 'Nota'], S.fuentes.map(f => [f[0].h, f[1].h, f[2].h, `<span class="estado-f${/al día/i.test(f[3].t) ? '' : ' mal'}">${esc(f[3].t)}</span>`, f[4].h])))}
-  ${sec('Qué es en vivo y qué se rehace cada hora', '', `<div class="carta prosa"><p><b>En vivo:</b> embarcaciones y aeronaves livianas, militares y helicópteros. Se leen de la capa en vivo, que se renueva cada 5 minutos aproximadamente. Si tiene más de 45 minutos, no se presenta como viva.</p><p><b>Posiciones viejas:</b> lo que no transmite desde hace más de 2 horas no se cuenta ni se dibuja como actual. Queda en una capa aparte, apagada, y cada ficha dice cuándo se lo vio.</p><p><b>No es en vivo:</b> hechos, indicios, avisos, focos de calor, nivel del río, sanciones, comercio y el historial hora por hora: la página se rehace cada hora y estos datos son los del último armado, del 24/12.</p><p><b>Límite:</b> sólo aparece lo que emite señal y algún receptor recibe. Que no haya nada dibujado no prueba que no haya nada.</p></div>`)}
+  ${sec('Qué es en vivo y qué se rehace cada hora', '', `<div class="carta prosa"><p><b>En vivo:</b> embarcaciones y aeronaves livianas, militares y helicópteros. Se leen de la capa en vivo, que se renueva cada 5 minutos aproximadamente. Si tiene más de 45 minutos, no se presenta como viva.</p><p><b>Posiciones viejas:</b> lo que no transmite desde hace más de 2 horas no se cuenta ni se dibuja como actual. Queda en una capa aparte, apagada, y cada ficha dice cuándo se lo vio.</p><p><b>No es en vivo:</b> hechos, indicios, avisos, focos de calor, nivel del río, sanciones, comercio y el historial hora por hora: la página se rehace cada hora y estos datos son los del último armado, del ${DIA}.</p><p><b>Límite:</b> sólo aparece lo que emite señal y algún receptor recibe. Que no haya nada dibujado no prueba que no haya nada.</p></div>`)}
   ${sec('Método y límites', '', `<div class="carta prosa">${S.metodo}</div>`)}
   ${sec('Datos abiertos', 'Licencia CC BY 4.0, citando a Ysyry.', `<div class="acciones"><a class="btn" target="_blank" rel="noopener" href="https://ysyry.fundacionkent.org/sitio/datos/indicios.json">Libro de indicios (JSON)</a><a class="btn linea" target="_blank" rel="noopener" href="https://ysyry.fundacionkent.org/sitio/feed.xml">Canal Atom</a><a class="btn linea" target="_blank" rel="noopener" href="https://ysyry.fundacionkent.org/cifras.json">Cifras (JSON)</a></div>`)}</div>`
 });
@@ -375,11 +373,11 @@ function pintar() {
   const fin = $$('#vista .env').pop(); if (fin && !v.completo) fin.insertAdjacentHTML('beforeend', seguir(r));
 }
 let vistaActual = null;
-/* AISHub pide el crédito con enlace, visible junto a los datos */
+/* crédito de la fuente, visible junto a los datos */
 function creditoAis(r) {
   const lugar = {inicio: ['#h-nota', 'afterend'], mapa: ['#vista .mapa-v', 'beforeend'], embarcaciones: ['#vista .env', 'afterbegin'], fuerzas: ['#vista .env', 'afterbegin']}[r];
   const el = lugar && $(lugar[0]);
-  if (el) el.insertAdjacentHTML(lugar[1], '<p class="cred-ais">Posiciones de buques · Data: <a href="https://www.aishub.net" target="_blank" rel="noopener">AISHub contributors</a> y otras redes, vía Open Waters AIS</p>');
+  if (el) el.insertAdjacentHTML(lugar[1], '<p class="cred-ais">Posiciones de buques · <a href="https://simon.crux-marine.com/public" target="_blank" rel="noopener">SIMON (GEOCRUX), Administración General de Puertos</a></p>');
 }
 function refrescar() { pintarContador(); LECTURAS = null; if (mapaActivo) mapaActivo.sucio = true; if (vistaActual && vistaActual.vivo) vistaActual.vivo(); }
 const enlace = r => `<a href="#/${r[0]}" data-r="${r[0]}">${r[1]}</a>`;
@@ -388,7 +386,7 @@ $('#cajon').innerHTML = RUTAS.map(r => `<a href="#/${r[0]}" data-r="${r[0]}">${i
 $('#bajo').innerHTML = ['inicio', 'mapa', 'embarcaciones', 'seguridad'].map(k => { const r = RUTAS.find(x => x[0] === k); return `<a href="#/${k}" data-r="${k}">${ico(r[2])}${k === 'embarcaciones' ? 'Buques' : r[1]}</a>`; }).join('') + `<button id="bajo-mas">${ico('menu')}Más</button>`;
 $('#buscar-b').innerHTML = ico('buscar'); $('#abrir-menu').innerHTML = ico('menu');
 $('#guia-b').innerHTML = ico('guia') + '<span>Guía</span>';
-$('#pie').innerHTML = S.pie.replace('Ríos: Natural Earth', 'Ríos: Natural Earth; Paraná entre Corrientes e Itaipú, © colaboradores de OpenStreetMap (ODbL)') + `<div class="pie-eco">${[['SIWA', SIWA], ['FEMÓNOE', FEMONOE], ['Plataformas', FUSK_WEB + 'plataformas/'], ...INSTITUCION.map(([n, r]) => [n, FUSK_WEB + r])].map(([n, h]) => fuera(h, n)).join('')}</div>` + '<div><b>Boletín de la Fundación</b>' + formBoletin() + '</div><div>Embarcaciones y aeronaves: capa en vivo cuando está disponible. Lo demás: último armado de la página, 24/12/2026.</div>';
+$('#pie').innerHTML = S.pie.replace('Ríos: Natural Earth', 'Ríos: Natural Earth; Paraná entre Corrientes e Itaipú, © colaboradores de OpenStreetMap (ODbL)') + `<div class="pie-eco">${[['SIWA', SIWA], ['FEMÓNOE', FEMONOE], ['Plataformas', FUSK_WEB + 'plataformas/'], ...INSTITUCION.map(([n, r]) => [n, FUSK_WEB + r])].map(([n, h]) => fuera(h, n)).join('')}</div>` + '<div><b>Boletín de la Fundación</b>' + formBoletin() + '</div><div>Embarcaciones y aeronaves: capa en vivo cuando está disponible. Lo demás: último armado de la página, ' + DIA + '/2026.</div>';
 const cajon = v => { $('#cajon').classList.toggle('abierto', v); $('#velo').classList.toggle('abierto', v); };
 const cerrarCajon = () => cajon(false);
 $('#abrir-menu').onclick = $('#bajo-mas').onclick = () => cajon(true);
@@ -551,7 +549,7 @@ $('#guia-f').onsubmit = e => { e.preventDefault(); const q = $('#guia-q').value.
 /* ---------- recorrido guiado ---------- */
 const PASOS = [
   ['inicio', 'El corredor hoy', 'Las cifras principales y lo último detectado. Cada número lleva a su detalle.'],
-  ['mapa', 'El mapa', 'Elija una vista o encienda capas. Con la barra de abajo se recorren las capturas del 24/12, hora por hora; el último paso es la capa en vivo.'],
+  ['mapa', 'El mapa', 'Elija una vista o encienda capas. Con la barra de abajo se recorren las capturas del ' + DIA + ', hora por hora; el último paso es la capa en vivo.'],
   ['embarcaciones', 'Las fichas', 'Cada buque y aeronave tiene su ficha, con imagen cuando la hay y su fuente.'],
   ['fuerzas', 'Las fuerzas del Estado', 'Qué unidades transmiten y dónde hay puestos en tierra.'],
   ['seguridad', 'Seguridad', 'Hechos detectados y libro de indicios, con el nivel de evidencia de cada uno.'],

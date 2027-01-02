@@ -468,7 +468,7 @@ for i, m in enumerate(marcos):
         buque_info.append({"id": bid,
                             "categoria": "Embarcación del Estado, captura AIS" if estado else "Embarcación, captura AIS",
                             "titulo": nombre, "tipo": tipo_txt,
-                            "fuente": "AIS vía Open Waters (AISHub y otras redes y estaciones) · captura del %s, no es tiempo real · identidad tal como la transmite el propio buque"
+                            "fuente": "AIS del sistema SIMON (AGP) · captura del %s, no es tiempo real · identidad tal como la transmite el propio buque"
                                       % (m["hora"][:16].replace("T", " ") + " UTC"),
                             "clase": "estado" if estado else "buque", "coord": None, "foto": foto_buque(p)})
     oculto = "" if i == marco_inicial else ' style="display:none"'
@@ -807,7 +807,7 @@ let vivoDatos = null;
     if (b.l) l.push("eslora " + b.l + " m");
     l.push("posición vista hace " + textoHace(haceMin(b.s)));
     return {id: "vv" + b.i, categoria: (b.u ? "Embarcación del Estado" : "Embarcación") + " · AIS en vivo", titulo: b.n || "(sin nombre transmitido)", tipo: l.join(" · "),
-      fuente: "AIS vía Open Waters (AISHub y otras redes y estaciones), captura de " + fechaHora(d.hora_utc) + " · fuente única. La ficha completa (foto, verificación por IMO) está en la captura horaria",
+      fuente: "AIS del sistema SIMON (AGP), captura de " + fechaHora(d.hora_utc) + " · fuente única. La ficha completa (foto, verificación por IMO) está en la captura horaria",
       clase: "buque", coord: b.la.toFixed(4) + ", " + b.lo.toFixed(4), foto: null};
   }
   function el(nombre, atributos){ const e = document.createElementNS(NS, nombre); for (const k in atributos) e.setAttribute(k, atributos[k]); return e; }
@@ -1409,7 +1409,7 @@ __prospectiva__
   <h2>Método y límites</h2>
   <p class="sub">Qué es cada cosa del mapa, de dónde sale y qué no dice.</p>
   <ul>
-    <li><b>Embarcaciones.</b> Posiciones que transmiten los propios buques por AIS, recopiladas por redes colaborativas (AISHub y otras redes y estaciones, a través de Open Waters AIS), una captura por hora. La identidad es la que transmite cada buque. <b>Límite:</b> el AIS no cubre el río alto (Alto Paraguay y el tramo Asunción–Corrientes no devolvieron datos), y lo que no transmite AIS no aparece: un mapa sin buques en un tramo no significa que no haya tráfico.</li>
+    <li><b>Embarcaciones.</b> Posiciones que transmiten los propios buques por AIS, tomadas del sistema SIMON (GEOCRUX) de la <a href="https://www.argentina.gob.ar/administracion-general-de-puertos-se/navegable-troncal/servicio-de-informacion-ais-costero-y" target="_blank" rel="noopener">Administración General de Puertos</a> de Argentina, una captura por hora. Hasta el 31/12/2026 la fuente fue otra (redes colaborativas, vía Open Waters AIS) y la cobertura no es la misma: las cifras de antes y después no se comparan. La identidad es la que transmite cada buque. <b>Límite:</b> esta fuente no devolvió posiciones en el Alto Paraguay (Cáceres–Corumbá), y lo que no transmite AIS no aparece: un mapa sin buques en un tramo no significa que no haya tráfico.</li>
     <li><b>Triángulo azul — embarcación del Estado.</b> Se marca cuando el propio buque transmite el tipo militar (35) o de fuerzas del orden (55), o por el prefijo de su nombre (ARA, GC). La fuerza que aparece en la ficha está <b>inferida</b> del nombre, no transmitida. Hoy sólo se detectan unidades argentinas; no es que no existan otras, sino que no las vemos.</li>
     <li><b>Fotos.</b> Tres niveles, y cada ficha dice cuál es: foto verificada por el número IMO del buque; coincidencia por nombre, sólo cuando el buque no transmite IMO; o imagen ilustrativa de su tipo, que <b>no es una foto de ese buque</b>. Autor y licencia en cada una.</li>
     <li><b>Cauce de los ríos.</b> Del Paraná bajo, el Delta y el Uruguay se dibuja la superficie de agua con OpenStreetMap (© colaboradores, ODbL, simplificada: no es cartografía náutica y no sirve para navegar). Aguas arriba de Rosario, y donde la consulta falló, el río es una línea con una franja de ancho aproximado. Las posiciones AIS no se corrigen nunca: si un buque aparece fuera del agua dibujada, es el dibujo el que es aproximado.</li>
@@ -1428,7 +1428,7 @@ __prospectiva__
 
 <footer>
   <span><a href="https://fundacionkent.org/?utm_source=ysyry&amp;utm_medium=referral&amp;utm_campaign=marca&amp;utm_content=pie" target="_blank" rel="noopener">Fundación Sherman Kent</a> · <a href="https://fundacionkent.org/articulos/?utm_source=ysyry&amp;utm_medium=referral&amp;utm_campaign=informes&amp;utm_content=pie" target="_blank" rel="noopener">Análisis sobre América Latina y el Caribe</a> · <a href="https://fundacionkent.org/membresias/?utm_source=ysyry&amp;utm_medium=referral&amp;utm_campaign=membresias&amp;utm_content=pie" target="_blank" rel="noopener">Membresías</a> · código GPL-3.0 · datos propios CC BY 4.0 · los datos derivados de OpenStreetMap (rutas y geocodificación) se rigen por la ODbL</span>
-  <span>Data: <a href="https://www.aishub.net" target="_blank" rel="noopener">AISHub contributors</a> · <a href="https://openwaters.io/ais/" target="_blank" rel="noopener">Open Waters AIS</a>, base de receptores voluntarios (ODbL 1.0) · Data delivered by <a href="https://www.barentswatch.no" target="_blank" rel="noopener">BarentsWatch</a>, AIS de la Administración Costera de Noruega (NLOD 2.0) · Las posiciones de AIS no están cubiertas por la CC BY 4.0: conservan las condiciones de cada fuente · Límites: geoBoundaries (CC BY 4.0) · Ríos: Natural Earth · Rutas y geocodificación: © colaboradores de OpenStreetMap (ODbL)</span>
+  <span>Posiciones de buques: <a href="https://simon.crux-marine.com/public" target="_blank" rel="noopener">SIMON (GEOCRUX), Administración General de Puertos</a> · Las posiciones de AIS no están cubiertas por la CC BY 4.0: conservan las condiciones de cada fuente · Límites: geoBoundaries (CC BY 4.0) · Ríos: Natural Earth · Rutas y geocodificación: © colaboradores de OpenStreetMap (ODbL)</span>
   <span>Satélite: NASA GIBS (NASA ESDIS), GOES-East de NOAA, VIIRS NOAA-20 · Fotos: Wikipedia y Wikimedia Commons, con autor y licencia en cada ficha · Comercio: Bolsa de Comercio de Rosario</span>
 </footer>
 </div>
