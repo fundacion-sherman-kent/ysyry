@@ -62,9 +62,19 @@ VISTAS.inicio = () => ({
 });
 
 /* ---------- MAPA ---------- */
+/* Mapa de VesselFinder con su código oficial de inserción. Sólo se carga si la persona lo pide: hasta entonces no hay pedidos a terceros. */
+function abrirVF() {
+  const caja = document.createElement('div'); caja.className = 'vf-caja';
+  caja.innerHTML = `<div class="vf-nota"><p><b>Barcos en vivo, mapa de VesselFinder.</b> Desde el 1/1/2027 Ysyry no recibe posiciones propias y no guarda ni analiza las de este mapa. Casi no cubre el río Paraguay: un tramo sin barcos no significa que no haya tráfico. Los barcos pueden tardar en aparecer; si no se ven, acerque el mapa con el botón +.</p><button type="button" class="chip">Volver al mapa de Ysyry</button></div><iframe title="Mapa de barcos en vivo de VesselFinder"></iframe>`;
+  $('#vista .mapa-v').appendChild(caja);
+  caja.querySelector('button').onclick = () => caja.remove();
+  const f = caja.querySelector('iframe'), alto = Math.max(280, f.clientHeight - 4);
+  f.srcdoc = `<!doctype html><body style="margin:0;overflow:hidden"><script>var width="100%",height="${alto}",latitude="-33.40",longitude="-59.40",zoom="${movil() ? 7 : 8}",names=false;<\/script><script src="https://www.vesselfinder.com/aismap.js"><\/script></body>`;
+}
 VISTAS.mapa = () => ({
   completo: true,
   html: `<div class="mapa-v"><canvas id="m" aria-label="Mapa interactivo del corredor"></canvas>
+   <button type="button" id="vf-abrir" class="chip vf-boton">Barcos en vivo (VesselFinder)</button>
    <button id="m-plegar" class="vidrio">☰ Capas y búsqueda</button>
    <div class="m-izq vidrio" id="m-izq"><h2>Mapa del corredor</h2>
      <h4>Buscar en el mapa</h4><input id="m-q" placeholder="Buque, puerto, escala…" autocomplete="off"><div class="m-res" id="m-res"></div>
@@ -86,6 +96,7 @@ VISTAS.mapa = () => ({
    <div class="tiempo vidrio"><button id="play" class="chip" style="color:#fff;background:#FB6500;border:0">▶</button><input type="range" id="hora" min="0" max="${ultimaH()}" value="${ultimaH()}" aria-label="Hora de la captura"><b id="hora-t" class="num"></b></div>
   </div>`,
   init() {
+    $('#vf-abrir').onclick = abrirVF;
     const M = mapaActivo = new Mapa($('#m'), {margenIzq: 290, margenDer: 270, margenInf: 72, caja: [330, 130, 700, 922], alCambiar: l => { $('#m-vista').innerHTML = l.map(([t, n, c]) => `<button data-v="${c}" aria-pressed="${M.capas.has(c)}" class="${n ? '' : 'cero'}" title="Mostrar u ocultar"><b class="num">${nf(n)}</b><span>${t}</span></button>`).join(''); $$('#m-vista button').forEach(b => b.onclick = () => { const c = b.dataset.v; M.capas.has(c) ? M.capas.delete(c) : M.capas.add(c); marcarCapas(); M.sucio = true; }); }});
     const contar = () => {
       $('#m-cap').textContent = M.hora > ULTIMA ? 'En vivo, ' + hhmm(VIVO.hora) + ': posiciones de las últimas 2 h.' : 'Captura de las ' + horaTxt(M.hora) + ', 24/12: posiciones de las 2 h previas.';
