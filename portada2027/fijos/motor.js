@@ -192,8 +192,8 @@ function tramar(paises, paso, minimo = 12) {
 
 /* ---------- guion de escenas: pestañas, recorrido solo y barra de avance ---------- */
 function Guion(barra, escenas, ir, {quieto = false} = {}) {
-  barra.classList.add('e-tabs'); barra.setAttribute('role', 'tablist');
-  barra.innerHTML = escenas.map(([k, n]) => `<button type="button" role="tab" data-e="${k}">${n}<i></i></button>`).join('') + '<button type="button" class="e-solo"></button>';
+  barra.classList.add('e-tabs');
+  barra.innerHTML = '<span role="tablist" aria-label="Escenas" style="display:contents">' + escenas.map(([k, n]) => `<button type="button" role="tab" data-e="${k}">${n}<i></i></button>`).join('') + '</span><button type="button" class="e-solo"></button>';
   const boton = barra.querySelector('.e-solo');
   const G = {actual: '', solo: !quieto, desde: null};
   const rotulo = () => { boton.textContent = G.solo ? '❚❚ Pausar' : '▶ Recorrer'; barra.classList.toggle('solo', G.solo); };
