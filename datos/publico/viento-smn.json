@@ -1,5 +1,5 @@
 {
- "obtenido": "2027-01-02T05:50:23Z",
+ "obtenido": "2027-01-02T13:27:46Z",
  "fuente": {
   "nombre": "Servicio Meteorológico Nacional (Argentina), estado del tiempo presente",
   "url": "https://www.smn.gob.ar/",
@@ -9,41 +9,41 @@
   {
    "nombre": "La Plata",
    "fecha": "02-enero-2027",
-   "hora": "02:00",
-   "direccion": "Este",
-   "kmh": 3,
-   "estado": "Despejado"
+   "hora": "09:00",
+   "direccion": "Norte",
+   "kmh": 7,
+   "estado": "Algo nublado"
   },
   {
    "nombre": "Punta Indio B.A.",
-   "fecha": "01-enero-2027",
-   "hora": "15:00",
-   "direccion": "Oeste",
+   "fecha": "02-enero-2027",
+   "hora": "09:00",
+   "direccion": "Noreste",
    "kmh": 11,
-   "estado": "Nublado"
+   "estado": "Despejado"
   },
   {
    "nombre": "San Fernando",
    "fecha": "02-enero-2027",
-   "hora": "02:00",
-   "direccion": "Este",
-   "kmh": 24,
+   "hora": "09:00",
+   "direccion": "Noreste",
+   "kmh": 13,
    "estado": "Algo nublado"
   },
   {
    "nombre": "Aeroparque Buenos Aires",
    "fecha": "02-enero-2027",
-   "hora": "02:00",
-   "direccion": "Este",
-   "kmh": 27,
-   "estado": "Parcialmente nublado"
+   "hora": "09:00",
+   "direccion": "Noreste",
+   "kmh": 14,
+   "estado": "Algo nublado"
   },
   {
    "nombre": "Buenos Aires",
    "fecha": "02-enero-2027",
-   "hora": "02:00",
-   "direccion": "Este",
-   "kmh": 13,
+   "hora": "09:00",
+   "direccion": "Norte",
+   "kmh": 14,
    "estado": "Algo nublado"
   }
  ]
