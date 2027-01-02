@@ -1,10 +1,10 @@
 {
- "obtenido": "2027-01-02T06:49:42Z",
+ "obtenido": "2027-01-02T16:26:14Z",
  "fuentes": [
   {
    "nombre": "INMET (Brasil)",
    "ok": true,
-   "avisos_en_el_corredor": 2
+   "avisos_en_el_corredor": 3
   },
   {
    "nombre": "Meteorología de Paraguay",
@@ -19,7 +19,7 @@
   {
    "nombre": "GDACS",
    "ok": true,
-   "avisos_en_el_corredor": 2
+   "avisos_en_el_corredor": 3
   }
  ],
  "avisos": [
@@ -29,19 +29,17 @@
    "fenomeno": "Tempestade",
    "severidad": "Perigo Potencial",
    "color": "#FFFE00",
-   "inicio": "2027-01-02 00:00",
+   "inicio": "2027-01-02 09:00",
    "fin": "2027-01-02 23:59",
    "lugares": [
     "Corumbá",
-    "Ladário",
     "Porto Murtinho",
-    "Cáceres",
     "Foz do Iguaçu",
     "Ponta Porã",
     "Guaíra"
    ],
    "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "id": "inmet-29033"
+   "id": "inmet-29041"
   },
   {
    "fuente": "INMET (Brasil)",
@@ -52,10 +50,33 @@
    "inicio": "2027-01-03 00:00",
    "fin": "2027-01-03 23:59",
    "lugares": [
-    "Corumbá"
+    "Corumbá",
+    "Porto Murtinho",
+    "Foz do Iguaçu",
+    "Ponta Porã",
+    "Guaíra"
    ],
    "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
-   "id": "inmet-29040"
+   "id": "inmet-29043"
+  },
+  {
+   "fuente": "INMET (Brasil)",
+   "pais": "BRA",
+   "fenomeno": "Tempestade",
+   "severidad": "Perigo Potencial",
+   "color": "#FFFE00",
+   "inicio": "2027-01-04 00:00",
+   "fin": "2027-01-05 23:59",
+   "lugares": [
+    "Corumbá",
+    "Ladário",
+    "Porto Murtinho",
+    "Foz do Iguaçu",
+    "Ponta Porã",
+    "Guaíra"
+   ],
+   "riesgos": "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.",
+   "id": "inmet-29046"
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
@@ -72,6 +93,22 @@
    "id": "gdacs-&amp;eventid=1585181",
    "lat": -23.9806,
    "lon": -66.7402
+  },
+  {
+   "fuente": "GDACS (ONU y Comisión Europea)",
+   "pais": "",
+   "fenomeno": "Green flood alert in Bolivia",
+   "severidad": "",
+   "color": "",
+   "inicio": "",
+   "fin": "",
+   "lugares": [
+    "-19.64, -65.28"
+   ],
+   "riesgos": "",
+   "id": "gdacs-&amp;eventid=1104324",
+   "lat": -19.6383679,
+   "lon": -65.2751332
   },
   {
    "fuente": "GDACS (ONU y Comisión Europea)",
